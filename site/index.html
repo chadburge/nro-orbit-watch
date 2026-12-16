@@ -337,6 +337,10 @@ body.cine footer .stats { display: none; }
   .model svg { height: 90px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+#map.sensor-thermal { filter: grayscale(1) contrast(1.4) brightness(1.1); } #map.sensor-ironbow { filter: grayscale(1) sepia(1) saturate(4) hue-rotate(-25deg) contrast(1.35); } #map.sensor-nvg { filter: grayscale(1) sepia(1) hue-rotate(60deg) saturate(4) brightness(0.9) contrast(1.25); } #map.sensor-crt { filter: contrast(1.25) saturate(1.4); } #map.sensor-noir { filter: grayscale(1) contrast(1.7); }
+body.sensor-thermal .pov-stage > canvas:first-of-type, body.sensor-thermal #povBox > canvas:first-of-type, body.sensor-noir .pov-stage > canvas:first-of-type, body.sensor-noir #povBox > canvas:first-of-type { filter: grayscale(1) contrast(1.45) brightness(1.1); }
+body.sensor-nvg .pov-stage > canvas:first-of-type, body.sensor-nvg #povBox > canvas:first-of-type { filter: grayscale(1) sepia(1) hue-rotate(60deg) saturate(4) contrast(1.25); }
+body.sensor-ironbow .pov-stage > canvas:first-of-type, body.sensor-ironbow #povBox > canvas:first-of-type { filter: grayscale(1) sepia(1) saturate(4) hue-rotate(-25deg) contrast(1.35); }
 </style>
 
 </head>
@@ -363,6 +367,15 @@ body.cine footer .stats { display: none; }
         <option value="mono">Monochrome</option>
         <option value="paper">Chart paper</option>
       </select>
+      <select id="sensorSel" class="ctl" aria-label="Sensor look" title="Sensor look: see the globe through a simulated sensor (V cycles)">
+        <option value="off">Sensor: off</option>
+        <option value="thermal">Thermal, white hot</option>
+        <option value="ironbow">Thermal, ironbow</option>
+        <option value="nvg">Night vision</option>
+        <option value="crt">CRT console</option>
+        <option value="noir">Noir</option>
+      </select>
+      <button class="btn" id="shareBtn" title="Copy a link that reopens this exact view (C)">Share</button>
       <button class="btn" id="railBtn" aria-pressed="true">Filters</button>
       <button class="btn" id="tableBtn">Table <span class="count" id="tableCount">0</span></button>
       <button class="btn" id="lobbyBtn" title="Full-screen cinematic view for a lobby monitor">Lobby</button>
@@ -386,6 +399,13 @@ body.cine footer .stats { display: none; }
         <details class="sec" open>
           <summary>Layers</summary>
           <div class="sec-body" id="layers"></div>
+          <div class="sec-body" id="liveLayers" style="padding-top:0">
+            <div class="legend-title">Live layers, present time only</div>
+            <label class="chk"><input type="checkbox" id="lyAir"> Military aircraft airborne worldwide<span class="n" id="nAir"></span></label>
+            <label class="chk"><input type="checkbox" id="lyCiv"> All aircraft within 250 nm of Roster-5 HQ<span class="n" id="nCiv"></span></label>
+            <label class="chk"><input type="checkbox" id="lyQuakes"> Earthquakes, past 24 hours (M2.5+)<span class="n" id="nQk"></span></label>
+            <div class="hint" id="liveNote">Aircraft from the adsb.lol ADS-B network, earthquakes from the USGS. Both show only while the deck runs at real time.</div>
+          </div>
         </details>
         <details class="sec" open>
           <summary>Color by</summary>
@@ -430,6 +450,8 @@ body.cine footer .stats { display: none; }
             <label class="chk"><input type="checkbox" id="cities" checked> Major cities</label>
             <label class="chk"><input type="checkbox" id="sites" checked> Launch site pins</label>
             <label class="chk"><input type="checkbox" id="terminator" checked> Day and night shading</label>
+            <label class="chk"><input type="checkbox" id="hudChk"> Tactical HUD: brackets, heading tape, telemetry (K)</label>
+            <label class="chk"><input type="checkbox" id="detectChk"> Detection boxes and IDs on everything in view (B)</label>
             <div class="row"><label>Orbit paths</label>
               <div class="seg" role="group" id="pathSeg">
                 <button data-v="none" aria-pressed="true">None</button>
@@ -491,6 +513,7 @@ body.cine footer .stats { display: none; }
       <button id="zoomOut" title="Zoom out" aria-label="Zoom out">−</button>
       <button id="spinBtn" title="Auto-rotate the globe" aria-label="Auto-rotate" aria-pressed="false">↻</button>
       <button id="resetView" title="Reset view" aria-label="Reset view">⌂</button>
+      <button id="locBtn" title="Lock the coverage view on my location (G)" aria-label="My location">⌖</button>
     </div>
     <button class="btn" id="cineExit" hidden>Exit timelapse</button>
     <button class="btn" id="lobbyExit" hidden>Exit lobby mode</button>
@@ -586,35 +609,41 @@ const FACETS = {
   status: { label: 'Status', colors: STATUS_COL }, kind: { label: 'Object type' }, tracked: { label: 'Tracking data' },
 };
 const ALT_BANDS = ['Under 500 km', '500 to 1,000 km', '1,000 to 2,000 km', '2,000 to 20,000 km', 'HEO / Molniya (apogee near 39,000 km)', 'Geosynchronous belt', 'Above the GEO belt', 'Unknown'];
-for (const o of OBJ) {
+function initBand(o) {
   const ap = o.apogee != null ? o.apogee : (o.rep ? o.rep[1] : null), pe = o.perigee != null ? o.perigee : (o.rep ? o.rep[0] : null);
   o.apoKm = ap; o.periKm = pe; const mean = ap != null ? (ap + pe) / 2 : null;
   o.altBand = ap == null ? 'Unknown' : (ap > 20000 && pe < 10000) ? ALT_BANDS[4] : mean < 500 ? ALT_BANDS[0] : mean < 1000 ? ALT_BANDS[1] : mean < 2000 ? ALT_BANDS[2] : mean < 20000 ? ALT_BANDS[3] : mean < 37000 ? ALT_BANDS[5] : ALT_BANDS[6];
 }
+for (const o of OBJ) initBand(o);
 const LAYERS = [
   ['nro', 'NRO payloads', true], ['hardware', 'NRO launch hardware (stages, debris)', false], ['usother', 'Other U.S. military and intelligence', false],
   ['allied', 'Allied and other nations', false], ['unknown', 'Unidentified tracked objects', false], ['rep', 'Satellites without public orbit data (representative)', true], ['program', 'Declassified film-return programs 1959 to 1986', true],
+  ['g:stations', 'Space stations and their visitors (CelesTrak)', false], ['g:weather', 'Weather and Earth-observation satellites (CelesTrak)', false], ['g:starlink', 'Starlink constellation (CelesTrak, large)', false],
 ];
 function layerOf(o) {
+  if (o.extra) return 'g:' + o.group;
   if (o.kind === 'program') return 'program';
   if (o.layer === 'nro' && o.kind !== 'payload') return 'hardware';
   if (o.nation === 'Unknown') return 'unknown';
   return o.layer;
 }
 const facetValues = {};
-for (const k in FACETS) {
-  const m = new Map();
-  for (const o of OBJ) for (const v of vals(o, k)) m.set(v, (m.get(v) || 0) + 1);
-  let keys = [...m.keys()];
-  keys.sort(FACETS[k].order || ((a, b) => m.get(b) - m.get(a) || String(a).localeCompare(String(b))));
-  const colors = {};
-  keys.forEach((v, i) => { colors[v] = (FACETS[k].colors && FACETS[k].colors[v]) || PAL[i % PAL.length]; });
-  facetValues[k] = { keys, counts: m, colors };
+function buildFacets() {   // rerun when a satellite group is loaded; values keep the colour they already had
+  for (const k in FACETS) {
+    const m = new Map(), prev = facetValues[k];
+    for (const o of OBJ) for (const v of vals(o, k)) m.set(v, (m.get(v) || 0) + 1);
+    let keys = [...m.keys()];
+    keys.sort(FACETS[k].order || ((a, b) => m.get(b) - m.get(a) || String(a).localeCompare(String(b))));
+    const colors = {}; const used = new Set(prev ? Object.values(prev.colors) : []); let pi = 0;
+    keys.forEach(v => { colors[v] = (FACETS[k].colors && FACETS[k].colors[v]) || (prev && prev.colors[v]) || (() => { while (used.has(PAL[pi % PAL.length]) && pi < PAL.length) pi++; return PAL[pi++ % PAL.length]; })(); });
+    facetValues[k] = { keys, counts: m, colors };
+  }
 }
+buildFacets();
 function vals(o, k) { const g = FACETS[k].get; const v = g ? g(o) : o[k]; return Array.isArray(v) ? v.map(x => x == null ? 'Unknown' : x) : [v == null ? 'Unknown' : v]; }
 
 /* ---------- state ---------- */
-let S = { view: '3d', style: 'realistic', colorBy: 'function', spacing: 'compressed', paths: 'none', labels: 'selected', fpMode: 'off', sites: true, terminator: true,
+let S = { sensor: 'off', hud: false, detect: false, view: '3d', style: 'realistic', colorBy: 'function', spacing: 'compressed', paths: 'none', labels: 'selected', fpMode: 'off', sites: true, terminator: true,
   layers: Object.fromEntries(LAYERS.map(l => [l[0], l[2]])), hidden: Object.fromEntries(Object.keys(FACETS).map(k => [k, new Set()])), search: '',
   selected: null, hovered: null, follow: false, orbitSel: false, altMin: 150, altMax: 45000, marker: 1, spin: false, coneOp: 1, trailH: 3, cine: false, hoverCov: true, ground: null, borders: true, cities: true, hq: true, groundLock: null, lobby: false };
 try { const s = JSON.parse(localStorage.getItem('now-settings') || '{}'); for (const k of ['view', 'style', 'colorBy', 'spacing', 'paths', 'labels', 'fpMode', 'sites', 'terminator', 'trailH', 'hoverCov', 'borders', 'cities', 'hq']) if (k in s) S[k] = s[k]; } catch (e) {}
@@ -627,7 +656,7 @@ const isLive = () => rate === 1 && !paused && Math.abs(liveOffset) < 3000;
 
 /* ---------- orbital mechanics ---------- */
 const ms = (iso) => iso ? Date.parse(iso.length === 10 ? iso + 'T00:00:00Z' : iso) : NaN;
-for (const o of OBJ) {
+function initOrbit(o) {
   o.t0 = ms(o.date); o.t1 = o.end ? ms(o.end) : Infinity; o.lyr = layerOf(o);
   if (o.tle) {
     try { o.satrec = satellite.twoline2satrec(o.tle[0], o.tle[1]); o.epochMs = (o.satrec.jdsatepoch - 2440587.5) * 86400000;
@@ -641,6 +670,7 @@ for (const o of OBJ) {
   }
   o.horizon = null; o.pos = null;
 }
+for (const o of OBJ) initOrbit(o);
 function hash(i) { let x = (i + 1) * 2654435761 % 4294967296; x = ((x >>> 16) ^ x) * 0x45d9f3b % 4294967296; return ((x >>> 16) ^ x) / 4294967296; }
 function kepler(k, t) {
   const dt = (t - k.t0) / 1000, p = k.a * (1 - k.e * k.e), f = J2 * (REQ / p) * (REQ / p) * k.n;
@@ -663,7 +693,7 @@ function eciToGeo(p, t) {
 // position at time t: SGP4 near the element epoch, Keplerian otherwise (historical scrubbing, representative orbits)
 function posAt(o, t) {
   let p = null, approx = true;
-  if (o.satrec) {
+  if (o.satrec && o.group !== 'starlink') {   // the ten-thousand-satellite constellation uses the Keplerian model: SGP4 for all of them every update would stall the page
     const age = Math.abs(t - o.epochMs) / 86400000, limit = o.orbit === 'LEO' ? 120 : 2000;
     if (age < limit) { try { const r = satellite.propagate(o.satrec, new Date(t)); if (r && r.position && isFinite(r.position.x)) { p = r.position; approx = age > 30; } } catch (e) {} }
   }
@@ -914,7 +944,7 @@ function applyStyle() {
   else { earth.material = new THREE.MeshBasicMaterial({ color: 0x0a1222 }); atmo.visible = false; outline.visible = false; coast.visible = true; coast.material.opacity = 0.75; grat.visible = true; stars.material.size = 1.2; renderer.setClearColor(0x03060d); }
   for (const k of ['solid', 'hollow']) { if (!sprites[k][st]) sprites[k][st] = spriteTex(k, st); }
   satMat.map = glowTex; repMat.map = glowTex; satMat.blending = repMat.blending = THREE.AdditiveBlending; satMat.needsUpdate = repMat.needsUpdate = true;
-  satPts.material = S.cine ? satMat : iconMat; repPts.material = S.cine ? repMat : iconMat; iconBase = S.lobby ? Math.max(26, lobbyUnit() * 1.8) : (st === 'cartoon' ? 30 : 24) * S.marker; iconMat.uniforms.size.value = iconBase; iconMat.uniforms.dpr.value = dpr;
+  satPts.material = S.cine ? satMat : iconMat; repPts.material = S.cine ? repMat : iconMat; iconBase = (S.lobby ? Math.max(26, lobbyUnit() * 1.8) : (st === 'cartoon' ? 30 : 24)) * S.marker; iconMat.uniforms.size.value = iconBase; iconMat.uniforms.dpr.value = dpr;
   pathLines.material.blending = S.cine ? THREE.AdditiveBlending : THREE.NormalBlending; pathLines.material.needsUpdate = true;
   const size = (S.cine ? 15 : st === 'cartoon' ? 16 : st === 'flat' ? 13 : 9) * S.marker; satBase = size * (dpr > 1.5 ? 1.25 : 1); satMat.size = repMat.size = satBase;
   pathLines.material.opacity = S.cine ? 0.22 : st === 'cartoon' ? 0.9 : 0.55;
@@ -926,6 +956,7 @@ function applyStyle() {
 /* ---------- position update ---------- */
 const sel3 = new THREE.Vector3();
 function updatePositions() {
+  ensureSatCapacity(shown.length);
   const pos = satGeo.attributes.position.array, col = satGeo.attributes.color.array, rpos = repGeo.attributes.position.array, rcol = repGeo.attributes.color.array, sicon = satGeo.attributes.icon.array, salpha = satGeo.attributes.alpha.array, ricon = repGeo.attributes.icon.array, ralpha = repGeo.attributes.alpha.array;
   let n = 0, m = 0;
   const fpPos = fpGeo.attributes.position.array, fpCol = fpGeo.attributes.color.array; let f = 0;
@@ -939,7 +970,7 @@ function updatePositions() {
     o.dim = false;
     if (g.rep) { o.slot = m; o.slotRep = true; rpos[m * 3] = v.x; rpos[m * 3 + 1] = v.y; rpos[m * 3 + 2] = v.z; rcol[m * 3] = c[0]; rcol[m * 3 + 1] = c[1]; rcol[m * 3 + 2] = c[2]; ricon[m] = iconIndex(o); ralpha[m] = 0.5; m++; }
     else { o.slot = n; o.slotRep = false; pos[n * 3] = v.x; pos[n * 3 + 1] = v.y; pos[n * 3 + 2] = v.z; col[n * 3] = c[0]; col[n * 3 + 1] = c[1]; col[n * 3 + 2] = c[2]; sicon[n] = iconIndex(o); salpha[n] = 1; n++; }
-    if (fp && S.view === '3d' && (S.fpMode !== 'selected' || hot)) {
+    if (fp && !o.extra && S.view === '3d' && (S.fpMode !== 'selected' || hot)) {
       const ring = footprint(g, 48); o.fp = ring; const pts = ring.map(a => xyz(a[0], a[1], 1.004));
       for (let i = 0; i < 48; i++) { const pa = pts[i], pb = pts[(i + 1) % 48];
         fpPos[f] = pa.x; fpPos[f + 1] = pa.y; fpPos[f + 2] = pa.z; fpPos[f + 3] = pb.x; fpPos[f + 4] = pb.y; fpPos[f + 5] = pb.z;
@@ -948,7 +979,7 @@ function updatePositions() {
           for (let q = 0; q < 3; q++) { cnCol[cn + q * 3] = hc[0]; cnCol[cn + q * 3 + 1] = hc[1]; cnCol[cn + q * 3 + 2] = hc[2]; } cn += 9; }
         if ((cones || hot) && i % 6 === 0) { edPos[ed] = v.x; edPos[ed + 1] = v.y; edPos[ed + 2] = v.z; edPos[ed + 3] = pa.x; edPos[ed + 4] = pa.y; edPos[ed + 5] = pa.z;
           for (let q = 0; q < 2; q++) { edCol[ed + q * 3] = hc[0]; edCol[ed + q * 3 + 1] = hc[1]; edCol[ed + q * 3 + 2] = hc[2]; } ed += 6; } }
-    } else if (fp && (S.fpMode !== 'selected' || hot)) o.fp = footprint(g, 72); else o.fp = null;
+    } else if (fp && !o.extra && (S.fpMode !== 'selected' || hot)) o.fp = footprint(g, 72); else o.fp = null;
   }
   const nCones = cn / (48 * 9); const ca = Math.min(0.2, Math.max(0.006, 0.14 * Math.sqrt(6 / Math.max(nCones, 1)) * S.coneOp)); coneMesh.material.opacity = ca; edgeLines.material.opacity = Math.min(0.6, Math.max(0.03, ca * 2.5)); fpLines.material.opacity = Math.min(0.85, Math.max(0.08, (S.style === 'cartoon' ? 0.8 : 0.55) * Math.sqrt(24 / Math.max(f / 288, 1)) * S.coneOp));
   coneGeo.setDrawRange(0, cn / 3); coneGeo.attributes.position.needsUpdate = true; coneGeo.attributes.color.needsUpdate = true; coneMesh.visible = cn > 0;
@@ -989,7 +1020,7 @@ function setGround(g) { const had = !!S.ground; S.ground = g; if (g || had) appl
    frame into staging buffers and swapped in only when complete, which is why they never flicker. */
 let pathsDirty = true, pathQueue = [], pathT = 0, pathCount = 0, lastPathBuild = 0;
 const stagePos = new Float32Array(PATH_FLOATS), stageCol = new Float32Array(PATH_FLOATS); let stagePath = new Map(), stageFloats = 0;
-function schedulePaths() { pathReuse = S.cine; pathQueue = (S.paths === 'none' && !S.orbitSel) ? [] : (S.paths === 'none' ? [S.selected].filter(o => o && shown.includes(o)) : shown.slice()); pathCount = 0; stageFloats = 0; pathT = TP; pathsDirty = false; lastPathBuild = performance.now(); stagePath = new Map(); if (!pathQueue.length) { pathGeo.setDrawRange(0, 0); for (const o of OBJ) o.path = null; } }
+function schedulePaths() { pathReuse = S.cine; pathQueue = (S.paths === 'none' && !S.orbitSel) ? [] : (S.paths === 'none' ? [S.selected].filter(o => o && shown.includes(o)) : shown.filter(o => !o.extra || o === S.selected)); pathCount = 0; stageFloats = 0; pathT = TP; pathsDirty = false; lastPathBuild = performance.now(); stagePath = new Map(); if (!pathQueue.length) { pathGeo.setDrawRange(0, 0); for (const o of OBJ) o.path = null; } }
 function workPaths(budgetMs) {
   const start = performance.now(); const pos = stagePos, col = stageCol;
   while (pathQueue.length && performance.now() - start < budgetMs) {
@@ -1116,6 +1147,7 @@ function drawOverlay() {
       const ls = S.lobby ? Math.max(28, lobbyUnit() * 2.2) : 28; if (hqLogo.complete && hqLogo.naturalWidth) { octx.shadowColor = 'rgba(0,0,0,0.7)'; octx.shadowBlur = 8; octx.drawImage(hqLogo, q[0] - ls / 2, q[1] - ls / 2, ls, ls); octx.shadowBlur = 0; } else { octx.fillStyle = '#4fd1c5'; octx.beginPath(); octx.arc(q[0], q[1], 6, 0, 7); octx.fill(); }
       octx.font = `700 ${S.lobby ? Math.round(Math.min(W / 100, H / 56) * 1.05) : 13}px "Barlow Condensed", sans-serif`; const w = octx.measureText(HQ.name).width + 10; const ly = placeLabel(q[0] + ls / 2 + 6, q[1], w); octx.fillStyle = 'rgba(6,10,18,0.8)'; octx.fillRect(q[0] + ls / 2 + 4, ly - 9, w, S.lobby ? Math.min(W / 100, H / 56) * 1.4 : 18); octx.fillStyle = '#4fd1c5'; octx.fillText(HQ.name, q[0] + ls / 2 + 9, ly);
       if (S.groundLock) { octx.font = '500 11px "IBM Plex Mono", monospace'; octx.fillStyle = 'rgba(232,237,247,0.9)'; octx.fillText(`${groundCount} overhead now`, q[0] + 15, ly + 15); } } }
+  drawLiveLayers(); drawMe();
   // launch pulses
   const now = performance.now(); octx.lineWidth = 1.5; for (let i = pulses.length - 1; i >= 0; i--) { const p = pulses[i], age = (now - p.t) / 1400; if (age > 1) { pulses.splice(i, 1); continue; } let sx, sy, ok = true; if (S.view === '3d') { const v = xyz(p.lat, p.lon, 1.004); tmpV.copy(v).project(camera); const dx = camera.position.x - v.x, dy = camera.position.y - v.y, dz = camera.position.z - v.z; ok = v.x * dx + v.y * dy + v.z * dz > 0; sx = (tmpV.x + 1) / 2 * W; sy = (1 - tmpV.y) / 2 * H; } else { const q = proj2(p.lat, p.lon, mapGeom()); sx = q[0]; sy = q[1]; } if (!ok) continue; octx.strokeStyle = `rgba(242,178,74,${1 - age})`; octx.beginPath(); octx.arc(sx, sy, 4 + age * 26, 0, 7); octx.stroke(); }
 }
@@ -1189,7 +1221,7 @@ const lobbyShift = { cur: 0, tgt: 0, cy: 0, cyT: 0 };   // horizontal and vertic
 function saveBlocked() { try { localStorage.setItem('now.lobbyHidden', JSON.stringify([...lobby.blocked])); } catch (e) {} }
 // minutes before the same slide may come back: the live, local and company material cycles quickly, the science explainers,
 // infographics, decades and statistics wait longer so the most relevant information is never two hours away
-const COOLDOWN = { 'info:': 16, 'ex:': 16, 'dec:': 16, 'num:': 14, manifest: 10, hq: 6, 'recent:': 6, 'up:': 6, 'ov:': 6, 'r5:': 6, 'soc:': 8, sky: 8, weather: 10, earth: 12, news: 10, 'pov:': 6 };
+const COOLDOWN = { 'air:': 6, quakes: 10, 'tac:': 8, iss: 10, starlink: 12, 'info:': 16, 'ex:': 16, 'dec:': 16, 'num:': 14, manifest: 10, hq: 6, 'recent:': 6, 'up:': 6, 'ov:': 6, 'r5:': 6, 'soc:': 8, sky: 8, weather: 10, earth: 12, news: 10, 'pov:': 6 };
 const SHOWEL = { root: $('#show'), slide: $('#showSlide'), card: $('#showCard'), full: $('#showFull'), bg: $('#showBg'), key: $('#showKey'), prog: $('#showProg'), povStage: $('#povStage'), ticker: $('#tickerTrack') };
 const KEY_LABEL = { optical: 'Optical imaging', radar: 'Radar imaging', 'sigint-geo': 'SIGINT dish (GEO)', 'elint-heo': 'ELINT (Molniya)', noss: 'Ocean-surveillance pair', relay: 'Data relay', starshield: 'Starshield', film: 'Film-return (historic)', 'elint-early': 'Early ELINT', ssa: 'Space surveillance', tech: 'Technology / undisclosed', rocket: 'Spent stage', debris: 'Debris', unknown: 'Unidentified' };
 function buildKey() { const have = new Set(shown.map(o => o.model)); const parts = ICONS.filter(k => have.has(k)).map(k => `<span class="kc">${modelSVG(k, '#dfe7f5')}<i>${KEY_LABEL[k] || k}</i></span>`); if (shown.some(o => o.pos && o.pos.rep)) parts.push('<span class="kc">◌ <i>hollow = no public orbit data</i></span>'); SHOWEL.key.innerHTML = '<span class="kt">Icon key</span>' + parts.join(''); }
@@ -1224,7 +1256,7 @@ function restoreFilters() { const b = lobby.base; S.layers = { ...b.layers }; fo
 function setLook(view, style) { if (S.view !== view) setView(view); if (S.style !== style) { S.style = style; $('#styleSel').value = style; applyStyle(); } if (view === '2d') { map2d.cx = 0; map2d.cy = 0; } }
 const pickLook = (opts) => opts[Math.floor(Math.random() * opts.length)];
 function resetScene() {
-  if (S.cine) exitCine(); setLook('3d', 'realistic'); lobby.traj = null; lobby.only = null; S.spacing = 'compressed'; setOblate(false); setGeoid(false); S.borders = true; S.cities = true; S.hq = true; if (pov.host === SHOWEL.povStage) povStop(); S.groundLock = null; setGround(null); S.selected = null; S.follow = false; S.orbitSel = false; renderDossier();
+  if (S.cine) exitCine(); S.marker = 1; setSensor('off'); S.hud = false; S.detect = false; AIR.on = AIR.civ = false; QK.on = false; AIR.sel = null; AIR.follow = false; setLook('3d', 'realistic'); lobby.traj = null; lobby.only = null; S.spacing = 'compressed'; setOblate(false); setGeoid(false); S.borders = true; S.cities = true; S.hq = true; if (pov.host === SHOWEL.povStage) povStop(); S.groundLock = null; setGround(null); S.selected = null; S.follow = false; S.orbitSel = false; renderDossier();
   S.paths = 'none'; S.fpMode = 'off'; S.spin = false; S.labels = 'selected'; S.sites = false; S.hq = true; restoreFilters(); rate = 1; paused = false; setT(Date.now()); hideShow(); setShowBg(null); lobby.artTgt = 0; lobby.caption = null;
 }
 const nroPayloads = () => OBJ.filter(o => o.layer === 'nro' && o.kind === 'payload');
@@ -1235,6 +1267,24 @@ function bars(pairs, color) { const max = Math.max(...pairs.map(p => p[1]), 1); 
 const isMil = (l) => /USSF|NROL|NRO|SDA|GPS|Yaogan|Kosmos|Cosmos|WGS|SBIRS|GSSAP|Silent|military|reconnaissance|Shiyan|Shijian|IGS|CSO|SARah|Ofek|Ofeq|Glonass|Tianlian/i.test((l.name || '') + ' ' + (l.desc || '') + ' ' + (l.type || ''));
 
 const SEGMENTS = [
+  ['air', 4, () => { if (!FEEDS_URL || !navigator.onLine || CAPTURE) return null; const variants = [['mil', 'Military aircraft airborne now'], ['hq', 'Air traffic over the Front Range']]; const vv = pickFresh(variants, x => 'air:' + x[0]); if (!vv) return null; remember('air:' + vv[0]); const mil = vv[0] === 'mil';
+    return { key: 'air:' + vv[0], R: 1.05, setup() { AIR.on = true; AIR.civ = !mil; S.hud = true; lobby.only = new Set(); S.labels = 'selected'; S.paths = 'none'; setLook('3d', mil ? pickLook(['night', 'realistic']) : 'hyper'); if (mil) { S.spin = true; cam.dist = 3.4; AIR.atMil = -1e9; } else { flyTo(HQ.lon * DEG, HQ.lat * DEG, 1.4); AIR.atCiv = -1e9; }
+      lobby.caption = { h: vv[1], s: () => mil ? `${fmtN(airCount('mil'))} military aircraft transmitting ADS-B worldwide right now, heard by the adsb.lol volunteer network` : `${fmtN(airCount('near'))} aircraft within 250 nautical miles of Roster-5 HQ` };
+      showCard(`<div class="show-eyebrow">Live air picture</div><h2 id="airN">listening…</h2><p>${mil ? 'Military transponders heard by volunteer ADS-B receivers in the last minute: tankers, transports, trainers, helicopters, patrol and surveillance aircraft. Aircraft flying without transponders do not appear.' : 'Every transponder within 250 nautical miles of Louisville: airliners into Denver, general aviation, medical helicopters and military traffic out of Buckley and Peterson.'}</p><dl id="airList"></dl>`); },
+    tick() { const n = airCount(mil ? 'mil' : 'near'); const el = document.getElementById('airN'); if (el) el.textContent = n ? fmtN(n) + ' airborne' : (AIR.err ? 'feed unavailable' : 'listening…'); const l = document.getElementById('airList'); if (l && (lobby.count++ % 90 === 0)) l.innerHTML = airTopTypes(mil ? 'mil' : 'near', 6).map(([t, c, nm]) => `<dt>${esc(nm)}</dt><dd>${c} airborne</dd>`).join(''); } }; }],
+  ['quakes', 3, () => { if (!navigator.onLine || CAPTURE) return null; if (!QK.list.length && !QK.busy) fetchQuakes(); if (QK.list.length < 3) return null; const top = QK.list[0];
+    return { key: 'quakes', R: 1.05, setup() { QK.on = true; lobby.only = new Set(); setLook('3d', pickLook(['realistic', 'hyper'])); flyTo(top.lon * DEG, top.lat * DEG, 2.4); lobby.caption = { h: 'Earthquakes, past 24 hours', s: () => `${QK.list.length} quakes of magnitude 2.5 or more reported by the USGS; strongest M${top.mag.toFixed(1)}, ${top.place}` };
+      showCard(`<div class="show-eyebrow">U.S. Geological Survey, past 24 hours</div><h2>${QK.list.length} earthquakes</h2><p>Magnitude 2.5 and above. Rings scale with magnitude, red for the last three hours, and pulse while an event is fresh.</p><dl>${QK.list.slice(0, 6).map(q => `<dt>M${q.mag.toFixed(1)} · ${esc(agoText(q.t))}</dt><dd>${esc(q.place)} · ${Math.round(q.depth)} km deep</dd>`).join('')}</dl>`); } }; }],
+  ['tactical', 3, () => { const looks = [['thermal', 'Thermal, white hot'], ['nvg', 'Night vision'], ['ironbow', 'Thermal, ironbow'], ['crt', 'Console']]; const lk = pickFresh(looks, x => 'tac:' + x[0]); if (!lk) return null; remember('tac:' + lk[0]);
+    return { key: 'tac:' + lk[0], R: 1.3, setup() { setSensor(lk[0]); S.hud = true; S.detect = true; S.paths = 'trail'; S.trailH = 0.12; S.spin = true; S.labels = 'selected'; setLook('3d', lk[0] === 'nvg' ? 'night' : 'hyper'); cam.dist = Math.max(cam.dist, 2.7); pathsDirty = true; lobby.caption = { h: 'Sensor view: ' + lk[1], s: () => `${shown.filter(o => o.vis).length} tracks boxed in view · a simulated ${lk[1].toLowerCase()} rendering of the live picture` }; } }; }],
+  ['iss', 2, () => { const iss = OBJ.find(o => o.extra && /^ISS \(ZARYA\)/.test(o.name)); if (!iss) return null; const css = OBJ.filter(o => o.extra && o.group === 'stations' && /^(CSS|TIANGONG)/.test(o.name));
+    return { key: 'iss', R: 1.15, setup() { S.layers['g:stations'] = true; lobby.only = new Set([iss.id].concat(css.map(o => o.id))); S.paths = 'trail'; S.trailH = 1.5; S.labels = 'all'; S.fpMode = 'circles'; S.selected = iss; S.follow = true; pathsDirty = true; setLook('3d', 'hyper'); cam.dist = 2.4;
+      lobby.caption = { h: 'International Space Station', s: () => iss.pos ? `${fmtN(Math.round(iss.pos.alt))} km up at ${speedKmS(iss).toFixed(2)} km/s, over ${nearestPlace(iss.pos.lat, iss.pos.lon)}` : '' };
+      showCard(`<div class="show-eyebrow">Crewed spaceflight, live</div><h2>ISS and Tiangong</h2><p>The International Space Station circles the Earth every 93 minutes at about 420 km, usually with seven aboard; China's Tiangong follows a similar orbit with a crew of three. Both are tracked openly and appear here from CelesTrak elements, with their current visitors.</p><dl><dt>Launched</dt><dd>ISS 1998, Tiangong 2021</dd><dt>Size</dt><dd>ISS 109 m across, about a football field</dd><dt>Seen from the ground</dt><dd>Brighter than any star at dusk or dawn</dd></dl>`); } }; }],
+  ['starlink', 2, () => { if (!EXTRA.starlink.loaded) return null; const n = EXTRA.starlink.count;
+    return { key: 'starlink', R: 1.12, setup() { S.layers['g:starlink'] = true; lobby.only = new Set(OBJ.filter(o => o.extra && o.group === 'starlink').map(o => o.id)); S.labels = 'selected'; S.paths = 'none'; S.spin = true; S.marker = 0.3; cam.dist = 3.1; setLook('3d', pickLook(['night', 'realistic']));
+      lobby.caption = { h: 'Starlink: ' + fmtN(n) + ' satellites', s: () => 'SpaceX\'s broadband constellation from CelesTrak elements; the NRO\'s Starshield satellites are built on the same bus' };
+      showCard(`<div class="show-eyebrow">The largest constellation ever flown</div><h2>${fmtN(n)} Starlink satellites</h2><p>Launched in batches of twenty or more since 2019 into shells around 550 km. The shimmer you see is the whole constellation moving at once on a Keplerian model. The NRO's Starshield satellites, drawn elsewhere in this show, ride the same bus with government payloads.</p></div>`); } }; }],
   ['overview', 4, () => { const facets = ['function', 'orbit', 'decade', 'family', 'altBand']; const f = pickFresh(facets, x => 'ov:' + x); remember('ov:' + f); return { key: 'ov:' + f, dur: 22000, legend: true, setup() { const lk = pickLook([['3d', 'realistic'], ['3d', 'realistic'], ['2d', 'realistic'], ['3d', 'flat'], ['2d', 'cartoon'], ['3d', 'neon'], ['2d', 'blueprint'], ['3d', 'night'], ['3d', 'mono']]); setLook(lk[0], lk[1]); S.colorBy = f; S.spin = true; S.paths = 'trail'; S.trailH = 0.12; pathsDirty = true; flyTo(cam.theta + 0.7, 0.3, 3.3); applyFilters();
       const cnt = new Map(); for (const o of shown) for (const v of vals(o, f)) cnt.set(v, (cnt.get(v) || 0) + 1); const rows = [...cnt.entries()].sort((a, b) => b[1] - a[1]).slice(0, 7);
       showCard(`<div class="show-eyebrow">What is up there · by ${esc(FACETS[f].label.toLowerCase())}</div><h2>${inOrbitCount} satellites in orbit right now</h2>` + bars(rows, v => facetValues[f].colors[v]) + `<p class="show-credit">Solid markers use amateur-observed orbits; hollow markers sit on representative orbits.</p>`);
@@ -1729,7 +1779,7 @@ function drawLobby(now) {
     octx.fillStyle = '#fff3d6'; octx.font = `700 ${Math.round(2.5 * v)}px "Barlow Condensed", sans-serif`; octx.fillText(lobby.caption.h, x, hy);
     octx.fillStyle = '#d6deeb'; octx.font = `400 ${Math.round(1.15 * v)}px "IBM Plex Sans", sans-serif`; octx.fillText(lobby.caption.s(), x, hy + 1.7 * v); octx.globalAlpha = 1; }
   const dark = 1 - a; if (dark > 0 && !S.cine) { octx.fillStyle = `rgba(3,6,13,${dark * 0.85})`; octx.fillRect(0, 0, W, H); }
-  octx.globalAlpha = 0.8; octx.textAlign = 'left'; octx.fillStyle = '#aab4c8'; octx.font = `400 ${Math.round(0.85 * v)}px "IBM Plex Sans", sans-serif`; octx.fillText('All satellite data on this display comes from publicly available sources: amateur observations, CelesTrak, Wikipedia, Launch Library 2, NOAA and the National Weather Service.', m, H - 3.45 * v); octx.globalAlpha = 1;
+  octx.globalAlpha = 0.8; octx.textAlign = 'left'; octx.fillStyle = '#aab4c8'; octx.font = `400 ${Math.round(0.85 * v)}px "IBM Plex Sans", sans-serif`; octx.fillText('Everything on this display comes from publicly available sources: amateur observations, CelesTrak, Wikipedia, Launch Library 2, NOAA, the National Weather Service, the USGS and the adsb.lol ADS-B network.', m, H - 3.45 * v); octx.globalAlpha = 1;
   octx.textBaseline = 'middle';
 }
 let buildStamp = null, buildNew = false;
@@ -1780,9 +1830,9 @@ function playSplash() { if (CAPTURE || /nosplash/.test(location.hash)) return; c
   vd.onended = end; vd.onerror = end; sp.onclick = end; try { vd.currentTime = 0; } catch (e) {} const pr = vd.play(); if (pr && pr.catch) pr.catch(end); setTimeout(end, 9000); }
 
 function enterLobby() {
-  if (S.lobby) return; if (S.cine) exitCine(); playSplash(); usage('lobby');
-  lobby.saved = { paths: S.paths, labels: S.labels, fpMode: S.fpMode, spin: S.spin, sites: S.sites, view: S.view, style: S.style, dist: cam.dist, phi: cam.phi, theta: cam.theta, hq: S.hq, rail: $('#rail').hidden, colorBy: S.colorBy, trailH: S.trailH, layers: { ...S.layers }, hidden: Object.fromEntries(Object.keys(FACETS).map(k => [k, new Set(S.hidden[k])])), altMin: S.altMin, altMax: S.altMax };
-  lobby.base = { layers: { ...S.layers, nro: true }, hidden: Object.fromEntries(Object.keys(FACETS).map(k => [k, new Set()])), altMin: 150, altMax: 45000 };
+  if (S.lobby) return; if (S.cine) exitCine(); playSplash(); usage('lobby'); lobbyPreload();
+  lobby.saved = { marker: S.marker, sensor: S.sensor, hud: S.hud, detect: S.detect, air: AIR.on, civ: AIR.civ, quakes: QK.on, paths: S.paths, labels: S.labels, fpMode: S.fpMode, spin: S.spin, sites: S.sites, view: S.view, style: S.style, dist: cam.dist, phi: cam.phi, theta: cam.theta, hq: S.hq, rail: $('#rail').hidden, colorBy: S.colorBy, trailH: S.trailH, layers: { ...S.layers }, hidden: Object.fromEntries(Object.keys(FACETS).map(k => [k, new Set(S.hidden[k])])), altMin: S.altMin, altMax: S.altMax };
+  lobby.base = { layers: { ...S.layers, nro: true, 'g:stations': false, 'g:weather': false, 'g:starlink': false }, hidden: Object.fromEntries(Object.keys(FACETS).map(k => [k, new Set()])), altMin: 150, altMax: 45000 };
   S.lobby = true; document.body.classList.add('lobby'); $('#lobbyExit').hidden = false; $('#rail').hidden = true; SHOWEL.root.hidden = false; setView('3d'); S.style = 'realistic'; applyStyle();
   try { const r = document.documentElement.requestFullscreen && document.documentElement.requestFullscreen(); if (r && r.catch) r.catch(() => {}); } catch (e) {}
   lobby.lastTimelapse = performance.now() - 6 * 60000; lobby.hist = []; lobby.pos = -1; lobbyShift.cur = lobbyShift.tgt = lobbyShift.cy = lobbyShift.cyT = 0; lobby.dimCur = lobby.dimTgt = 0; $('#lobbyCtl').hidden = false; SHOWEL.ticker.dataset.x = ''; buildTicker(); startPassJob(); resize(); S.spin = true; S.paths = 'trail'; S.trailH = 0.12; pathsDirty = true; applyStyle(); updatePositions();
@@ -1794,7 +1844,7 @@ function enterLobby() {
 }
 function exitLobby() {
   if (!S.lobby) return; if (S.cine) exitCine(); povStop(); $('#splash').classList.remove('on'); $('#splash').querySelector('video').pause(); if (AMB.on) { AMB.armed = true; AMB.on = false; ambStop(); if (AMB.ctx) AMB.master.gain.value = 0; } S.lobby = false; document.body.classList.remove('lobby', 'showcursor'); $('#lobbyExit').hidden = true; $('#lobbyCtl').hidden = true; lobbyShift.cur = lobbyShift.tgt = lobbyShift.cy = lobbyShift.cyT = 0; document.body.classList.remove('dock-bottom'); passes.gen = null; SHOWEL.root.hidden = true; hideShow(); camTarget.active = false; S.groundLock = null; setGround(null); S.selected = null; S.follow = false; S.orbitSel = false; renderDossier(); lobby.seg = null;
-  const v = lobby.saved; Object.assign(S, { paths: v.paths, labels: v.labels, fpMode: v.fpMode, spin: v.spin, sites: v.sites, hq: v.hq, colorBy: v.colorBy, trailH: v.trailH, layers: v.layers, altMin: v.altMin, altMax: v.altMax }); for (const k in FACETS) S.hidden[k] = v.hidden[k]; S.style = v.style; cam.dist = v.dist; cam.phi = v.phi; cam.theta = v.theta; $('#rail').hidden = v.rail; setView(v.view);
+  const v = lobby.saved; Object.assign(S, { paths: v.paths, labels: v.labels, fpMode: v.fpMode, spin: v.spin, sites: v.sites, hq: v.hq, colorBy: v.colorBy, trailH: v.trailH, layers: v.layers, altMin: v.altMin, altMax: v.altMax }); S.marker = v.marker; setSensor(v.sensor); S.hud = v.hud; S.detect = v.detect; AIR.on = v.air; AIR.civ = v.civ; QK.on = v.quakes; syncLiveUI(); for (const k in FACETS) S.hidden[k] = v.hidden[k]; S.style = v.style; cam.dist = v.dist; cam.phi = v.phi; cam.theta = v.theta; $('#rail').hidden = v.rail; setView(v.view);
   ['#pathSeg', '#labelSeg', '#fpSeg'].forEach((id, i) => { const key = ['paths', 'labels', 'fpMode'][i]; $(id).querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === S[key]))); });
   $('#spinBtn').setAttribute('aria-pressed', String(S.spin)); $('#hqMark').checked = S.hq; $('#colorBy').value = S.colorBy; rate = 1; paused = false; setT(Date.now()); buildLayers(); applyFilters(); applyStyle(); updatePositions(); pathsDirty = true; resize();
   if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
@@ -1825,16 +1875,18 @@ ov.addEventListener('pointermove', e => {
     if (S.view === '3d') { camTarget.active = false; const k = 0.005 * Math.min(1, (cam.dist - 1) / 2.4); cam.theta -= dx * k; cam.phi += dy * k; S.follow = false; $('#followBtn').setAttribute('aria-pressed', 'false'); }
     else { const G = mapGeom(); map2d.cx -= dx / G.s; map2d.cy += dy / G.s; clampMap(); }
     drag.x = e.clientX; drag.y = e.clientY; return; }
-  const o = pick(x, y); if (o !== S.hovered) { S.hovered = o; if (S.fpMode !== 'off') updatePositions(); } const hq = !o && pickHQ(x, y); const site = o || hq ? null : pickSite(x, y); ov.classList.toggle('pick', !!(o || site || hq));
-  if (S.groundLock) setGround(S.groundLock); else setGround(S.hoverCov && !o && !site ? (hq ? { lat: HQ.lat, lon: HQ.lon } : groundAt(x, y)) : null);
+  const o = pick(x, y); if (o !== S.hovered) { S.hovered = o; if (S.fpMode !== 'off') updatePositions(); } const air = o ? null : pickAir(x, y); AIR.hover = air; const qk = o || air ? null : pickQuake(x, y); QK.hover = qk; const hq = !o && !air && !qk && pickHQ(x, y); const site = o || hq || air || qk ? null : pickSite(x, y); ov.classList.toggle('pick', !!(o || site || hq || air || qk));
+  if (S.groundLock) setGround(S.groundLock); else setGround(S.hoverCov && !o && !site && !air && !qk ? (hq ? { lat: HQ.lat, lon: HQ.lon } : groundAt(x, y)) : null);
   const tip = $('#tip'); if (o) { tip.hidden = false; tip.innerHTML = `<b>${esc(o.name)}</b><div class="m">${esc(o.program)}${o.nrol ? ' · ' + esc(o.nrol) : ''}</div><div class="m">${o.pos ? fmtPos(o.pos) : ''}${o.pos && o.pos.rep ? ' · representative' : ''}</div>`; placeTip(x, y); }
+  else if (air) { tip.hidden = false; tip.innerHTML = airTip(air); placeTip(x, y); }
+  else if (qk) { tip.hidden = false; tip.innerHTML = quakeTip(qk); placeTip(x, y); }
   else if (hq) { tip.hidden = false; tip.innerHTML = `<b>${HQ.name}</b><div class="m">${HQ.addr}</div><div class="m">${groundCount} of ${shown.length} satellites overhead now · click to ${S.groundLock ? 'unlock' : 'lock'} this view</div>`; placeTip(x, y); }
   else if (site) { tip.hidden = false; const n = shown.filter(q => q.siteName === site).length; tip.innerHTML = `<b>${esc(site)}</b><div class="m">launch site · ${n} shown object${n === 1 ? '' : 's'} launched here</div>`; placeTip(x, y); }
   else if (S.ground) { tip.hidden = false; tip.innerHTML = `<b>${groundCount} of ${shown.length} can see this spot</b><div class="m">${S.ground.lat.toFixed(1)}°, ${S.ground.lon.toFixed(1)}° · above the horizon from here</div>`; placeTip(x, y); }
   else tip.hidden = true;
 });
 function placeTip(x, y) { const tip = $('#tip'); tip.style.left = Math.min(W - 250, x + 14) + 'px'; tip.style.top = Math.max(8, y - 10) + 'px'; }
-ov.addEventListener('pointerup', e => { if (S.lobby) return; ov.classList.remove('dragging'); if (drag && !moved) { const r = ov.getBoundingClientRect(); const o = pick(e.clientX - r.left, e.clientY - r.top); if (o) select(o); else if (pickHQ(e.clientX - r.left, e.clientY - r.top)) { S.groundLock = S.groundLock ? null : { lat: HQ.lat, lon: HQ.lon }; setGround(S.groundLock); toast(S.groundLock ? 'Locked on Roster-5 HQ: satellites that cannot see Lafayette are dimmed.' : 'Unlocked.'); } else { const site = pickSite(e.clientX - r.left, e.clientY - r.top); if (site) { S.hidden.siteName = new Set(facetValues.siteName.keys.filter(k => k !== site)); buildFilters(); applyFilters(); toast('Showing only launches from ' + site + '. Use Filters to reset.'); } else select(null); } } drag = null; });
+ov.addEventListener('pointerup', e => { if (S.lobby) return; ov.classList.remove('dragging'); if (drag && !moved) { const r = ov.getBoundingClientRect(); const o = pick(e.clientX - r.left, e.clientY - r.top); const air = o ? null : pickAir(e.clientX - r.left, e.clientY - r.top); const qk = o || air ? null : pickQuake(e.clientX - r.left, e.clientY - r.top); if (o) select(o); else if (air) selectAir(air); else if (qk) selectQuake(qk); else if (pickHQ(e.clientX - r.left, e.clientY - r.top)) { S.groundLock = S.groundLock ? null : { lat: HQ.lat, lon: HQ.lon }; setGround(S.groundLock); toast(S.groundLock ? 'Locked on Roster-5 HQ: satellites that cannot see Lafayette are dimmed.' : 'Unlocked.'); } else { const site = pickSite(e.clientX - r.left, e.clientY - r.top); if (site) { S.hidden.siteName = new Set(facetValues.siteName.keys.filter(k => k !== site)); buildFilters(); applyFilters(); toast('Showing only launches from ' + site + '. Use Filters to reset.'); } else select(null); } } drag = null; });
 ov.addEventListener('pointercancel', () => { drag = null; pinch = null; ov.classList.remove('dragging'); });
 ov.addEventListener('pointerleave', () => { if (!S.groundLock) setGround(null); S.hovered = null; $('#tip').hidden = true; });
 $('#hqMark').checked = S.hq; $('#hqMark').onchange = e => { S.hq = e.target.checked; if (!S.hq && S.groundLock) { S.groundLock = null; setGround(null); } persist(); };
@@ -1848,11 +1900,11 @@ ov.addEventListener('touchend', () => { pinch = null; });
 function clampMap() { const G = mapGeom(); const halfW = W / 2 / G.s, halfH = H / 2 / G.s; map2d.cx = Math.max(-180 + Math.min(halfW, 180), Math.min(180 - Math.min(halfW, 180), map2d.cx)); map2d.cy = Math.max(-90 + Math.min(halfH, 90), Math.min(90 - Math.min(halfH, 90), map2d.cy)); }
 
 /* ---------- selection & dossier ---------- */
-function select(o) { S.selected = o; S.orbitSel = S.orbitSel && !!o; renderDossier(); pathsDirty = true; updatePositions(); }
+function select(o) { if (o) { AIR.sel = null; AIR.follow = false; } S.selected = o; S.orbitSel = S.orbitSel && !!o; renderDossier(); pathsDirty = true; updatePositions(); }
 function statusClass(s) { if (/Active|^In orbit$/.test(s)) return 'status-good'; if (/unknown|Retired|Awaiting|Unidentified|Program/.test(s)) return 'status-warn'; return 'status-bad'; }
 function renderDossier() {
   if (pov.o && pov.host === $('#povBox') && pov.o !== S.selected) { if (S.selected && S.selected.pos) { pov.o = S.selected; $('#povName').textContent = S.selected.name; } else povStop(); }
-  const o = S.selected, d = $('#dossier'); if (!o) { d.hidden = true; return; } d.hidden = false;
+  const o = S.selected, d = $('#dossier'); if (!o) { if (AIR.sel) { renderAirCard(); return; } d.hidden = true; return; } d.hidden = false; $('#povBtn').hidden = false; $('#orbitBtn').hidden = false;
   $('#dName').textContent = o.name; $('#dAlias').textContent = [o.usa && o.usa !== o.name ? o.usa : null, o.catName && o.catName !== o.name ? o.catName : null, o.cospar, o.norad ? 'NORAD ' + o.norad : null].filter(Boolean).join(' · ');
   const dpic = pickImageFor(o); $('#dModel').innerHTML = (dpic ? `<img src="img/${dpic.file}" alt="" style="width:100%;max-height:150px;object-fit:cover;border-radius:4px;display:block;margin-bottom:6px">` : '') + modelSVG(o.model, colorOf(o)); $('#dModelCap').textContent = dpic ? `${KIND_LABEL[dpic.kind] || ''}: ${dpic.title.replace(/\.[a-z]+$/i, '')} (${dpic.license}, Wikimedia Commons)` : (MODEL_CAP[o.model] || '');
   const c = colorOf(o); $('#dPills').innerHTML = `<span class="pill c" style="background:${c}">${esc(vals(o, S.colorBy)[0])}</span><span class="pill">${esc(o.function)}</span><span class="pill">${esc(o.orbit)}</span><span class="pill ${statusClass(o.status)}">${esc(o.status)}</span>`;
@@ -1871,10 +1923,10 @@ function updateLive() { const o = S.selected; if (!o) return; const el = $('#dLi
 function fmtPos(p) { return `${p.lat.toFixed(1)}°, ${p.lon.toFixed(1)}° · ${fmtN(Math.round(p.alt))} km`; }
 function fmtN(n) { return n == null ? '' : Number(n).toLocaleString('en-US'); }
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
-$('#dosClose').onclick = () => select(null);
-$('#followBtn').onclick = () => { S.follow = !S.follow; $('#followBtn').setAttribute('aria-pressed', String(S.follow)); if (S.follow) centerOn(S.selected); };
+$('#dosClose').onclick = () => { AIR.sel = null; AIR.follow = false; select(null); };
+$('#followBtn').onclick = () => { if (AIR.sel && !S.selected) { AIR.follow = !AIR.follow; $('#followBtn').setAttribute('aria-pressed', String(AIR.follow)); return; } S.follow = !S.follow; $('#followBtn').setAttribute('aria-pressed', String(S.follow)); if (S.follow) centerOn(S.selected); };
 $('#orbitBtn').onclick = () => { S.orbitSel = !S.orbitSel; $('#orbitBtn').setAttribute('aria-pressed', String(S.orbitSel)); pathsDirty = true; };
-$('#flyBtn').onclick = () => centerOn(S.selected);
+$('#flyBtn').onclick = () => { if (AIR.sel && !S.selected) { const p = airPos(AIR.sel, Date.now()); if (S.view === '3d') flyTo(p.lon * DEG, p.lat * DEG, Math.min(cam.dist, 1.6)); else { map2d.cx = p.lon; map2d.cy = p.lat; clampMap(); } } else centerOn(S.selected); };
 
 /* ---------- representative models (SVG) ---------- */
 const MODEL_CAP = { optical: 'Representative model: electro-optical imaging satellite with a large telescope', radar: 'Representative model: synthetic-aperture radar satellite with a long antenna array', 'sigint-geo': 'Representative model: geosynchronous signals-intelligence satellite with an unfolding mesh antenna', 'elint-heo': 'Representative model: highly elliptical orbit ELINT satellite', noss: 'Representative model: ocean-surveillance pair flying in formation', relay: 'Representative model: data-relay satellite with twin dishes', starshield: 'Representative model: flat proliferated-architecture bus with a single solar array', film: 'Representative model: film-return satellite with recovery capsule and Agena stage', 'elint-early': 'Representative model: early ELINT microsatellite', ssa: 'Representative model: space-surveillance satellite with a wide-field telescope', tech: 'Representative model: undisclosed or technology payload', rocket: 'Representative model: spent upper stage', debris: 'Representative model: tracked fragment', unknown: 'Unidentified object tracked by observers' };
@@ -1903,7 +1955,7 @@ function modelSVG(key, col) {
 }
 
 /* ---------- UI: layers, color-by, filters ---------- */
-function buildLayers() { const el = $('#layers'); el.innerHTML = ''; for (const [k, label] of LAYERS) { const n = OBJ.filter(o => o.lyr === k || (k === 'rep' && o.kep.rep && o.kind !== 'program')).length; const l = document.createElement('label'); l.className = 'chk'; l.innerHTML = `<input type="checkbox" id="layer-${k}" ${S.layers[k] ? 'checked' : ''}> ${label}<span class="n">${n}</span>`; l.querySelector('input').onchange = e => { S.layers[k] = e.target.checked; applyFilters(); }; el.appendChild(l); } }
+function buildLayers() { const el = $('#layers'); el.innerHTML = ''; for (const [k, label] of LAYERS) { const grp = k.startsWith('g:') ? k.slice(2) : null; const n = grp ? (EXTRA[grp].loaded ? fmtN(EXTRA[grp].count) : (EXTRA[grp].busy ? 'loading…' : 'loads on demand')) : OBJ.filter(o => o.lyr === k || (k === 'rep' && o.kep.rep && o.kind !== 'program')).length; const l = document.createElement('label'); l.className = 'chk'; l.innerHTML = `<input type="checkbox" id="layer-${k.replace(':', '-')}" ${S.layers[k] ? 'checked' : ''}> ${label}<span class="n">${n}</span>`; l.querySelector('input').onchange = e => { S.layers[k] = e.target.checked; if (grp && e.target.checked && !EXTRA[grp].loaded) loadGroup(grp); applyFilters(); }; el.appendChild(l); } }
 function buildColorBy() { const sel = $('#colorBy'); sel.innerHTML = Object.keys(FACETS).map(k => `<option value="${k}">${FACETS[k].label}</option>`).join(''); sel.value = S.colorBy; sel.onchange = () => { S.colorBy = sel.value; persist(); buildLegend(); renderDossier(); }; }
 function buildLegend() {
   const k = S.colorBy, fv = facetValues[k], el = $('#legend'); el.innerHTML = '';
@@ -1991,6 +2043,8 @@ document.addEventListener('keydown', e => {
   else if (k === '1') setView('3d'); else if (k === '2') setView('2d');
   else if (k === 't') $('#tableBtn').click(); else if ((k === 'n' || k === 'arrowright') && S.lobby) nextSegment(); else if ((k === 'p' || k === 'arrowleft') && S.lobby) prevSegment(); else if (k === 'm' && S.lobby) soundSet(!AMB.on);
   else if (k === 'r') $('#resetView').click(); else if (k === 'h') $('#liveBtn').click();
+  else if (k === 'k') { S.hud = !S.hud; syncLiveUI(); } else if (k === 'b') { S.detect = !S.detect; syncLiveUI(); } else if (k === 'v') cycleSensor(); else if (k === 'c' && !S.lobby) shareLink(); else if (k === 'g' && !S.lobby) { if (S.groundLock === ME && ME) { S.groundLock = null; setGround(null); toast('Location lock released.'); } else $('#locBtn').click(); }
+  else if (k === 'a' && !S.lobby) { AIR.on = !AIR.on; AIR.atMil = -1e9; syncLiveUI(); toast(AIR.on ? 'Military aircraft layer on.' : 'Military aircraft layer off.'); } else if (k === 'q' && !S.lobby) { QK.on = !QK.on; QK.at = -1e9; syncLiveUI(); toast(QK.on ? 'Earthquake layer on.' : 'Earthquake layer off.'); }
 });
 
 /* ---------- about & data note ---------- */
@@ -2006,7 +2060,7 @@ $('#aboutBody').innerHTML = `
 <h3>End-of-mission dates</h3>
 <p>Classified re-entries are not in the public catalog either. Where a decay date is missing, the timeline uses an approximate year from observer reports, flagged in the dossier.</p>
 <h3>Sources</h3>
-<p>Everything here comes from publicly available sources; nothing classified or proprietary is used. Elements: ${D.meta.tleSource}. Identities and launch dates: ${D.meta.catalog}. Mission list: ${D.meta.launches}, Gunter's Space Page. Coastlines: Natural Earth via world-atlas. Built ${D.meta.built}. Rendered with three.js and satellite.js.</p>
+<p>Everything here comes from publicly available sources; nothing classified or proprietary is used. Live layers: adsb.lol (aircraft), the USGS earthquake feed, CelesTrak satellite groups. Elements: ${D.meta.tleSource}. Identities and launch dates: ${D.meta.catalog}. Mission list: ${D.meta.launches}, Gunter's Space Page. Coastlines: Natural Earth via world-atlas. Built ${D.meta.built}. Rendered with three.js and satellite.js.</p>
 <h3>Cinematic timelapse</h3>
 <p>The Timelapse button switches to a presentation view: gold glowing satellites with their orbit rings, a year counter, a growing graph of how many are in orbit, and an ascent path from each launch pad that lifts off vertically and pitches over downrange to the satellite it put up (the direction follows where the satellite is on its orbit at that moment, since the real insertion point is not public). Filters still apply, so you can run the film for one program or one launch site. Esc or Exit returns to the normal view at the same date.</p>
 <h3>Usage ping</h3>
@@ -2023,16 +2077,248 @@ $('#aboutBody').innerHTML = `
 <p>The lobby's weather slide shows the latest GOES-19 full-disk image from NOAA, the National Weather Service forecast and hourly chart for Louisville, active alerts, severe-weather warnings nationwide and a few public webcams along the Front Range; it falls back to the snapshot taken at build time when the page is offline. The headlines slide shows only stories that many outlets are covering on aviation, launches, severe weather or national emergencies, screened automatically against political or controversial topics, and only within 48 hours of publication. Explainer cards cover orbits, periapsis and apoapsis, inclination, sun-synchronous orbits, the oblate Earth, the lumpy geoid (EGM96, exaggerated on the globe), transfers and circularization, GPS and more, each with a diagram and a live demonstration on the globe.</p>
 <h3>Sound</h3>
 <p>Lobby mode can play a quiet generated ambience: seven presets (slow pads, a soft pulse, a warm drone, telemetry ticks, a brighter upbeat bed, marimba plucks, a deep-field drone) synthesised in the browser, so there is nothing to license and nothing repeats exactly. Soft cues mark slide changes. Toggle it with the Sound button in the control bar or the M key; the choice is remembered, and because browsers require a click before audio starts, a saved setting resumes on the first click or key press.</p>
+<h3>Live layers: aircraft and earthquakes</h3>
+<p>Two layers in the filter rail add what is happening in the air and under the ground right now. Military aircraft worldwide and every aircraft within 250 nautical miles of Roster-5 HQ come from the adsb.lol network of volunteer ADS-B receivers, through a small relay that adds the browser permissions the aggregator lacks; positions are dead-reckoned along each aircraft's track between refreshes, so they glide rather than jump. Click an aircraft for its card (type, registration, altitude, speed, heading, squawk, operator) and a fading trail of where it has been; Follow keeps the camera on it. Military aircraft only appear when they choose to transmit, so the picture is never complete. Earthquakes of magnitude 2.5 and up over the past day come straight from the U.S. Geological Survey, drawn as rings that scale with magnitude and pulse while fresh. Both layers show only while the deck runs at real time.</p>
+<h3>More satellites</h3>
+<p>Three CelesTrak groups load on demand from the Layers section: the crewed stations with their visiting vehicles, the weather and Earth-observation fleet, and the whole Starlink constellation. Each is fetched when first ticked and kept in this browser for a day. Starlink is large, so it moves on the Keplerian model rather than SGP4; its satellites get no footprints or orbit paths except the one you select.</p>
+<h3>Sensor looks, HUD and detection boxes</h3>
+<p>The Sensor menu in the header re-renders the globe through a simulated sensor: white-hot and ironbow thermal, night vision with phosphor noise, a curved CRT console with scanlines, or high-contrast noir. The looks are a post-processing pass over the 3D view (the 2D map uses a colour filter) and they are illustrations, not real sensor data. The tactical HUD adds corner brackets, a longitude tape under the camera, a telemetry block and a reticle; Detection boxes bracket every satellite, aircraft and earthquake in view with an ID tag. The lobby show mixes all of these in as slides.</p>
+<h3>Share a view, lock on your location</h3>
+<p>Share copies a link that reopens this exact view: camera, style, layers, sensor look, selection, filters and, when you have scrubbed, the time. The crosshair button under the zoom controls asks the browser for your location and locks the coverage view on it, so you can see which satellites have you above their horizon wherever the page is opened.</p>
 <h3>Keyboard</h3>
-<p>Space pauses time, H jumps back to live, 1 and 2 switch globe and map, F toggles full screen, L toggles lobby mode (move the mouse for Back, Next and Hide-this-slide buttons; N or the arrow keys step through segments; hidden slides are remembered on this device, Alt+click Hide restores them), T opens the table, R resets the view, Esc closes anything open.</p>
+<p>K toggles the tactical HUD, B the detection boxes, V cycles the sensor looks, A the military aircraft layer, Q the earthquake layer, C copies a share link, G locks on your location. Space pauses time, H jumps back to live, 1 and 2 switch globe and map, F toggles full screen, L toggles lobby mode (move the mouse for Back, Next and Hide-this-slide buttons; N or the arrow keys step through segments; hidden slides are remembered on this device, Alt+click Hide restores them), T opens the table, R resets the view, Esc closes anything open.</p>
 <h3>Reading the view</h3>
 <p>Recent trails cover the length set by the Trail length slider (10 minutes to 7 days) and brighten toward the present. Footprints are the geometric horizon circle, and the Cones option draws the volume between each satellite and its circle so you can tell which circle belongs to which satellite: everything inside it can see the satellite above the horizon and vice versa. Imaging satellites photograph a strip a few tens of kilometres wide inside that circle; SIGINT satellites in geosynchronous orbit genuinely listen to a third of the planet at once. Orbit paths are drawn relative to the rotating Earth, so a geosynchronous satellite's path collapses to a dot and a Molniya orbit traces its figure of eight.</p>`;
 $('#dataNote').innerHTML = `${OBJ.length} objects, ${D.meta.tleCount} with public elements (newest ${D.meta.tleNewest}, oldest ${D.meta.tleOldest}). Elements from ${D.meta.tleSource}; identities from ${D.meta.catalog}. Built ${D.meta.built}. Open About for what is live and what is representative.`;
 
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(t._h); t._h = setTimeout(() => { t.hidden = true; }, 4200); }
 
+/* ---------- live layers, sensor looks and the tactical overlay ----------
+   Inspired by the open-source God's Eye View project: the globe gains live aircraft (military worldwide and everything
+   near HQ, from the adsb.lol ADS-B network through a small relay), earthquakes (USGS, direct), extra satellite groups
+   loaded on demand from CelesTrak (stations, weather, Starlink), simulated sensor looks rendered as a post-process over
+   the 3D view (thermal, night vision, CRT, noir), a tactical HUD with detection boxes on everything in view, click-to-
+   track aircraft with fading trails, a link that reproduces the exact view, and a lock on the viewer's own location. */
+const FEEDS_URL = 'https://r5-viewer-feeds.chadburge.workers.dev';   // live feeds relay (tools/feeds-worker); empty = aircraft layer off
+const SENSOR_MODES = ['off', 'thermal', 'ironbow', 'nvg', 'crt', 'noir'];
+const SENSOR_LABEL = { off: 'Visible', thermal: 'Thermal, white hot', ironbow: 'Thermal, ironbow', nvg: 'Night vision', crt: 'CRT console', noir: 'Noir' };
+
+/* sensor looks: the scene renders into a texture, then a full-screen shader restyles it */
+const post = { rt: null, scene: new THREE.Scene(), cam: new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1) };
+post.mat = new THREE.ShaderMaterial({ uniforms: { tex: { value: null }, mode: { value: 0 }, time: { value: 0 }, res: { value: new THREE.Vector2(1, 1) } }, depthTest: false, depthWrite: false,
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }',
+  fragmentShader: `uniform sampler2D tex; uniform int mode; uniform float time; uniform vec2 res; varying vec2 vUv;
+float hash(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233))) * 43758.5453); }
+float lum(vec3 c){ return dot(c, vec3(0.299,0.587,0.114)); }
+vec3 ironbow(float t){ vec3 c = mix(vec3(0.0,0.0,0.06), vec3(0.36,0.0,0.58), smoothstep(0.0,0.25,t)); c = mix(c, vec3(0.86,0.1,0.1), smoothstep(0.25,0.5,t)); c = mix(c, vec3(1.0,0.62,0.0), smoothstep(0.5,0.75,t)); return mix(c, vec3(1.0,1.0,0.8), smoothstep(0.75,1.0,t)); }
+void main(){
+  vec2 uv = vUv;
+  if (mode == 4) { vec2 c = uv * 2.0 - 1.0; c *= 1.0 + 0.05 * dot(c, c); uv = c * 0.5 + 0.5; if (uv.x < 0.0 || uv.x > 1.0 || uv.y < 0.0 || uv.y > 1.0) { gl_FragColor = vec4(0.0, 0.0, 0.0, 1.0); return; } }
+  vec4 s = texture2D(tex, uv); float l = lum(s.rgb); float n = hash(uv * res * 0.5 + fract(time * 7.0) * vec2(17.0, 31.0)); vec3 col;
+  if (mode == 1) { float l2 = (l + lum(texture2D(tex, uv + vec2(1.5 / res.x, 0.0)).rgb) + lum(texture2D(tex, uv - vec2(1.5 / res.x, 0.0)).rgb)) / 3.0; float t = pow(clamp(l2 * 1.4, 0.0, 1.0), 0.8); col = vec3(t) * (0.9 + 0.1 * n); }
+  else if (mode == 2) { float t = pow(clamp(l * 1.35, 0.0, 1.0), 0.8); col = ironbow(t) * (0.93 + 0.07 * n); }
+  else if (mode == 3) { float t = pow(clamp(l * 1.7 + 0.04, 0.0, 1.0), 0.65); col = vec3(0.14, 1.0, 0.28) * t * (0.7 + 0.3 * n) + vec3(0.0, 0.05, 0.0); col *= 0.88 + 0.12 * sin(uv.y * res.y * 3.14159); }
+  else if (mode == 4) { vec3 c2 = vec3(texture2D(tex, uv + vec2(1.3 / res.x, 0.0)).r, s.g, texture2D(tex, uv - vec2(1.3 / res.x, 0.0)).b); float sl = 0.8 + 0.2 * sin(uv.y * res.y * 1.5708); float mk = mod(floor(uv.x * res.x), 3.0); vec3 m = mk < 1.0 ? vec3(1.12, 0.9, 0.9) : (mk < 2.0 ? vec3(0.9, 1.12, 0.9) : vec3(0.9, 0.9, 1.12)); col = c2 * sl * m * (0.97 + 0.03 * sin(time * 120.0)) * 1.08; }
+  else { float t = pow(clamp((l - 0.06) * 1.7, 0.0, 1.0), 0.9); col = vec3(t) * (0.88 + 0.12 * n); }
+  vec2 d = uv - 0.5; col *= 1.0 - 0.6 * dot(d, d) * (mode == 3 ? 2.4 : 1.0);
+  gl_FragColor = vec4(col, 1.0); }` });
+post.scene.add(new THREE.Mesh(new THREE.PlaneGeometry(2, 2), post.mat));
+function postResize() { if (!post.rt) post.rt = new THREE.WebGLRenderTarget(4, 4, { minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, depthBuffer: true }); post.rt.setSize(Math.max(4, Math.round(W * dpr)), Math.max(4, Math.round(H * dpr))); post.mat.uniforms.res.value.set(Math.round(W * dpr), Math.round(H * dpr)); }
+function renderScene() {
+  if (S.sensor === 'off' || !post.rt) { renderer.render(scene, camera); return; }
+  renderer.setRenderTarget(post.rt); renderer.render(scene, camera); renderer.setRenderTarget(null);
+  post.mat.uniforms.tex.value = post.rt.texture; post.mat.uniforms.mode.value = SENSOR_MODES.indexOf(S.sensor); post.mat.uniforms.time.value = (performance.now() / 1000) % 1000; renderer.render(post.scene, post.cam);
+}
+function setSensor(v) { S.sensor = SENSOR_MODES.includes(v) ? v : 'off'; const sel = $('#sensorSel'); if (sel) sel.value = S.sensor; mapCanvas.className = S.sensor === 'off' ? '' : 'sensor-' + S.sensor; for (const m of SENSOR_MODES) document.body.classList.toggle('sensor-' + m, m !== 'off' && S.sensor === m); }
+function hudColor() { return S.sensor === 'thermal' || S.sensor === 'noir' ? 'rgba(255,255,255,' : S.sensor === 'nvg' ? 'rgba(150,255,130,' : S.sensor === 'ironbow' ? 'rgba(255,225,140,' : 'rgba(79,209,197,'; }
+
+/* aircraft: military worldwide and everything within 250 nm of HQ, dead-reckoned between fetches */
+const AIR = { on: false, civ: false, list: new Map(), atMil: -1e9, atCiv: -1e9, busy: 0, sel: null, hover: null, follow: false, err: '', draw: [], lastUi: 0 };
+const AIR_TYPES = { H60: 'Sikorsky H-60 Black Hawk', MH60: 'Sikorsky MH-60', C17: 'Boeing C-17 Globemaster III', K35R: 'Boeing KC-135R Stratotanker', K35E: 'Boeing KC-135E', KC46: 'Boeing KC-46 Pegasus', C30J: 'Lockheed C-130J Super Hercules', C130: 'Lockheed C-130 Hercules', TEX2: 'Beechcraft T-6 Texan II', EC45: 'Airbus H145', HAWK: 'BAE Hawk', T38: 'Northrop T-38 Talon', H47: 'Boeing CH-47 Chinook', A400: 'Airbus A400M Atlas', V22: 'Bell Boeing V-22 Osprey', P8: 'Boeing P-8 Poseidon', E3: 'Boeing E-3 Sentry (AWACS)', E6: 'Boeing E-6 Mercury', R135: 'Boeing RC-135', E8: 'E-8 Joint STARS', E2: 'Northrop E-2 Hawkeye', C2: 'Grumman C-2 Greyhound', A10: 'Fairchild A-10 Thunderbolt II', F16: 'Lockheed F-16 Fighting Falcon', F15: 'Boeing F-15 Eagle', F18: 'Boeing F/A-18 Hornet', F18S: 'Boeing F/A-18 Super Hornet', F35: 'Lockheed F-35 Lightning II', F22: 'Lockheed F-22 Raptor', B52: 'Boeing B-52 Stratofortress', B1: 'Rockwell B-1 Lancer', B2: 'Northrop B-2 Spirit', U2: 'Lockheed U-2', Q4: 'Northrop RQ-4 Global Hawk', MQ9: 'General Atomics MQ-9 Reaper', C5M: 'Lockheed C-5M Super Galaxy', C5: 'Lockheed C-5 Galaxy', UH1: 'Bell UH-1 Huey', H64: 'Boeing AH-64 Apache', AH64: 'Boeing AH-64 Apache', H1: 'Bell AH-1 Cobra / UH-1Y', GLF5: 'Gulfstream V (C-37)', GLF4: 'Gulfstream IV', B742: 'Boeing 747-200 (VC-25)', B762: 'Boeing 767 tanker', A332: 'Airbus A330 MRTT', C27J: 'Leonardo C-27J Spartan', EUFI: 'Eurofighter Typhoon', RFAL: 'Dassault Rafale', TOR: 'Panavia Tornado', GRIP: 'Saab Gripen', BE20: 'Beechcraft King Air 200 (C-12)', B350: 'Beechcraft King Air 350', BE9L: 'Beechcraft King Air 90', SR20: 'Cirrus SR20', DH8D: 'Bombardier Dash 8 Q400', A119: 'Leonardo AW119', AS65: 'Airbus AS565 Panther', B212: 'Bell 212', LJ35: 'Learjet 35 (C-21)', C560: 'Cessna Citation (UC-35)', S92: 'Sikorsky S-92', PC12: 'Pilatus PC-12 (U-28)', PC21: 'Pilatus PC-21', M346: 'Leonardo M-346', C295: 'Airbus C295', CN35: 'Airbus CN-235', B737: 'Boeing 737 (C-40 / P-8 family)', B738: 'Boeing 737-800', B739: 'Boeing 737-900', B38M: 'Boeing 737 MAX 8', B39M: 'Boeing 737 MAX 9', A320: 'Airbus A320', A321: 'Airbus A321', A319: 'Airbus A319', A20N: 'Airbus A320neo', A21N: 'Airbus A321neo', B752: 'Boeing 757-200', B763: 'Boeing 767-300', B772: 'Boeing 777-200', B77W: 'Boeing 777-300ER', B788: 'Boeing 787-8', B789: 'Boeing 787-9', A359: 'Airbus A350-900', E75L: 'Embraer 175', E170: 'Embraer 170', CRJ9: 'Bombardier CRJ900', CRJ7: 'Bombardier CRJ700', C172: 'Cessna 172', C182: 'Cessna 182', PA28: 'Piper Cherokee', PA46: 'Piper Malibu', SR22: 'Cirrus SR22', C25A: 'Cessna Citation CJ2', C56X: 'Cessna Citation Excel', C68A: 'Cessna Citation Latitude', CL35: 'Bombardier Challenger 350', GLEX: 'Bombardier Global Express', GL7T: 'Bombardier Global 7500', GLF6: 'Gulfstream G650', EC35: 'Airbus H135', EC30: 'Airbus H130', AS50: 'Airbus H125', B06: 'Bell 206', B407: 'Bell 407', B429: 'Bell 429', R44: 'Robinson R44', TWR: 'ground station', GND: 'ground vehicle' };
+function airActive() { return !CAPTURE && (AIR.on || AIR.civ) && rate === 1 && !paused && Math.abs(liveOffset) < 600000; }
+async function fetchAir(kind) {
+  if (!FEEDS_URL) return; const url = kind === 'mil' ? FEEDS_URL + '/air/mil' : `${FEEDS_URL}/air/near/${HQ.lat.toFixed(3)}/${HQ.lon.toFixed(3)}/250`;
+  AIR.busy++; try { const ctl = new AbortController(); setTimeout(() => ctl.abort(), 12000); const r = await fetch(url, { signal: ctl.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); const j = await r.json(); ingestAir(j.ac || [], kind, j.now || Date.now()); AIR.err = ''; }
+  catch (e) { AIR.err = /abort/i.test(String(e)) ? 'timed out' : String(e.message || e); } finally { AIR.busy--; }
+}
+function ingestAir(ac, kind, now) {
+  const seen = new Set();
+  for (const a of ac) { if (a.lat == null || a.lon == null || !a.hex) continue; const hex = a.hex; seen.add(hex); let t = AIR.list.get(hex); if (!t) { t = { hex, hist: [] }; AIR.list.set(hex, t); }
+    t.call = (a.flight || '').trim(); t.reg = a.r || ''; t.type = a.t || ''; t.desc = a.desc || ''; t.op = a.ownOp || ''; t.lat = a.lat; t.lon = a.lon; t.ground = a.alt_baro === 'ground'; t.altFt = t.ground ? 0 : (a.alt_baro != null ? +a.alt_baro : (a.alt_geom != null ? +a.alt_geom : null)); t.gs = +a.gs || 0; t.trk = a.track != null ? +a.track : (a.nav_heading != null ? +a.nav_heading : (t.trk || 0)); t.vr = +a.baro_rate || 0; t.sq = a.squawk || ''; t.mil = !!(a.dbFlags & 1) || kind === 'mil'; t.cat = a.category || ''; t.emer = a.emergency && a.emergency !== 'none' ? a.emergency : ''; t.t = now - (+a.seen_pos || 0) * 1000; if (kind === 'near' || !t.src) t.src = kind; t.seenAt = performance.now();
+    const h = t.hist[t.hist.length - 1]; if (!h || Math.abs(h[0] - t.lat) + Math.abs(h[1] - t.lon) > 1e-4) { t.hist.push([t.lat, t.lon, Date.now()]); if (t.hist.length > 120) t.hist.shift(); } }
+  const cut = performance.now() - 90000; for (const [hex, t] of AIR.list) if (!seen.has(hex) && t.seenAt < cut && (kind === 'mil' ? t.mil : t.src === 'near')) AIR.list.delete(hex);
+  if (AIR.sel && !AIR.list.has(AIR.sel.hex)) { AIR.sel = null; AIR.follow = false; renderDossier(); }
+}
+function advance(lat, lon, brg, km) { const b = brg * DEG, la = lat * DEG, ang = km / RE; const lat2 = Math.asin(Math.sin(la) * Math.cos(ang) + Math.cos(la) * Math.sin(ang) * Math.cos(b)); const lon2 = lon * DEG + Math.atan2(Math.sin(b) * Math.sin(ang) * Math.cos(la), Math.cos(ang) - Math.sin(la) * Math.sin(lat2)); return { lat: lat2 / DEG, lon: ((lon2 / DEG + 540) % 360) - 180 }; }
+function airPos(t, now) { const dt = Math.max(0, Math.min(150, (now - t.t) / 1000)); const km = t.gs * 0.514444 * dt / 1000; const p = km > 0.01 ? advance(t.lat, t.lon, t.trk, km) : { lat: t.lat, lon: t.lon }; p.alt = (t.altFt || 0) * 0.0003048; return p; }
+function airIs(t, kind) { return kind === 'mil' ? t.mil : t.src === 'near'; }
+function airCount(kind) { let n = 0; for (const t of AIR.list.values()) if (airIs(t, kind) && !t.ground) n++; return n; }
+function airTopTypes(kind, n) { const m = new Map(); for (const t of AIR.list.values()) if (airIs(t, kind) && !t.ground && t.type) m.set(t.type, (m.get(t.type) || 0) + 1); return [...m.entries()].sort((a, b) => b[1] - a[1]).slice(0, n).map(([k, c]) => [k, c, AIR_TYPES[k] || k]); }
+function airName(t) { return t.call || t.reg || t.hex.toUpperCase(); }
+function airKind(t) { return AIR_TYPES[t.type] || t.desc || (t.type ? 'Type ' + t.type : (t.mil ? 'Military aircraft' : 'Aircraft')); }
+function planeGlyph(x, y, ang, s, fill, stroke) { octx.save(); octx.translate(x, y); octx.rotate(ang + Math.PI / 2); octx.beginPath(); octx.moveTo(0, -s); octx.lineTo(0.26 * s, 0.05 * s); octx.lineTo(0.95 * s, 0.45 * s); octx.lineTo(0.95 * s, 0.62 * s); octx.lineTo(0.2 * s, 0.4 * s); octx.lineTo(0.28 * s, 0.86 * s); octx.lineTo(0, 0.74 * s); octx.lineTo(-0.28 * s, 0.86 * s); octx.lineTo(-0.2 * s, 0.4 * s); octx.lineTo(-0.95 * s, 0.62 * s); octx.lineTo(-0.95 * s, 0.45 * s); octx.lineTo(-0.26 * s, 0.05 * s); octx.closePath(); octx.fillStyle = fill; octx.fill(); octx.strokeStyle = stroke; octx.lineWidth = 1; octx.stroke(); octx.restore(); }
+function screenOf(lat, lon, G, cp) { if (G) { const q = proj2(lat, lon, G); return [q[0], q[1], true]; } const v = xyz(lat, lon, 1.0035); const vis = v.x * (cp.x - v.x) + v.y * (cp.y - v.y) + v.z * (cp.z - v.z) > 0; tmpV.copy(v).project(camera); return [(tmpV.x + 1) / 2 * W, (1 - tmpV.y) / 2 * H, vis && tmpV.z < 1]; }
+function drawAir() {
+  AIR.draw = []; if (!airActive()) return; const now = Date.now(), G = S.view === '2d' ? mapGeom() : null, cp = camera.position, lob = S.lobby;
+  const s = (lob ? lobbyUnit() * 0.8 : 7.5) * (S.view === '3d' ? Math.min(1.7, Math.max(0.7, 2.6 / cam.dist)) : Math.min(2, Math.max(0.8, map2d.zoom * 0.5))); const close = S.view === '3d' ? cam.dist < 1.9 : map2d.zoom > 2.5;
+  for (const t of AIR.list.values()) { if (!((t.mil && AIR.on) || (t.src === 'near' && AIR.civ))) continue; if (t.ground && !close) continue; const p = airPos(t, now); const q = screenOf(p.lat, p.lon, G, cp); if (!q[2] || q[0] < -20 || q[0] > W + 20 || q[1] < -20 || q[1] > H + 20) { t.vis = false; continue; } t.sx = q[0]; t.sy = q[1]; t.vis = true; t.p = p; AIR.draw.push(t); }
+  octx.font = `500 ${lob ? Math.round(lobbyUnit() * 0.95) : 11}px "IBM Plex Mono", monospace`; octx.textBaseline = 'middle'; octx.textAlign = 'left';
+  const labelAll = AIR.draw.length < 70;
+  for (const t of AIR.draw) { const ah = advance(t.p.lat, t.p.lon, t.trk, 40); const q = screenOf(ah.lat, ah.lon, G, cp); const ang = Math.atan2(q[1] - t.sy, q[0] - t.sx); const hot = t === AIR.sel || t === AIR.hover; const base = S.sensor !== 'off' ? hudColor() + '0.95)' : t.mil ? '#ff8a65' : '#9fd3ff';
+    if (hot) { octx.strokeStyle = '#ffd58a'; octx.lineWidth = 1.5; octx.beginPath(); octx.arc(t.sx, t.sy, s * 1.9, 0, 7); octx.stroke(); octx.lineWidth = 1; }
+    if (!t.mil && !hot && !close && (S.view === '3d' ? cam.dist > 1.6 : map2d.zoom < 3)) { octx.fillStyle = base; octx.globalAlpha = 0.75; octx.beginPath(); octx.arc(t.sx, t.sy, Math.max(1.2, s * 0.22), 0, 7); octx.fill(); octx.globalAlpha = 1; continue; }   // a dense cluster reads as a dot map until you zoom in
+    planeGlyph(t.sx, t.sy, ang, s * (hot ? 1.3 : 1), hot ? '#fff3d6' : base, 'rgba(6,10,18,0.85)');
+    if (close || hot || (t.mil && labelAll)) { const txt = airName(t); const w = octx.measureText(txt).width + 6; octx.fillStyle = 'rgba(6,10,18,0.7)'; octx.fillRect(t.sx + s + 3, t.sy - 8, w, 16); octx.fillStyle = hot ? '#ffd58a' : base; octx.fillText(txt, t.sx + s + 6, t.sy); } }
+  for (const t of [AIR.sel, AIR.hover]) { if (!t || t.hist.length < 2 || !((t.mil && AIR.on) || (t.src === 'near' && AIR.civ))) continue; octx.lineWidth = 2; const n = t.hist.length; let prev = null;
+    for (let i = 0; i < n; i++) { const h = t.hist[i]; const q = screenOf(h[0], h[1], G, cp); if (!q[2]) { prev = null; continue; } if (prev) { octx.strokeStyle = `rgba(255,213,138,${(0.12 + 0.88 * i / n).toFixed(2)})`; octx.beginPath(); octx.moveTo(prev[0], prev[1]); octx.lineTo(q[0], q[1]); octx.stroke(); } prev = q; }
+    if (prev && t.vis) { octx.beginPath(); octx.moveTo(prev[0], prev[1]); octx.lineTo(t.sx, t.sy); octx.stroke(); } octx.lineWidth = 1; }
+}
+function pickAir(x, y) { let best = null, bd = 13 * 13; for (const t of AIR.draw) { const d = (t.sx - x) ** 2 + (t.sy - y) ** 2; if (d < bd) { bd = d; best = t; } } return best; }
+function airTip(t) { const alt = t.ground ? 'on the ground' : t.altFt != null ? fmtN(t.altFt) + ' ft' : 'altitude unknown'; return `<b>${esc(airName(t))}</b><div class="m">${esc(airKind(t))}${t.reg ? ' · ' + esc(t.reg) : ''}</div><div class="m">${alt} · ${Math.round(t.gs)} kt · heading ${Math.round(t.trk)}°${t.mil ? ' · military' : ''}</div>`; }
+function selectAir(t) { S.selected = null; S.follow = false; $('#followBtn').setAttribute('aria-pressed', 'false'); AIR.sel = t; AIR.follow = false; renderAirCard(); updatePositions(); }
+function planeSVG(color) { return `<svg viewBox="0 0 120 120" width="100%" height="100%" aria-hidden="true"><g transform="translate(60,62)" fill="${color}" stroke="#0b1626" stroke-width="3" stroke-linejoin="round"><path d="M0 -44 L10 -22 L48 -2 L48 8 L8 -2 L11 30 L0 24 L-11 30 L-8 -2 L-48 8 L-48 -2 L-10 -22 Z"/></g></svg>`; }
+function renderAirCard() {
+  const t = AIR.sel, d = $('#dossier'); if (!t) { d.hidden = true; return; } d.hidden = false; $('#povBtn').hidden = true; $('#orbitBtn').hidden = true;
+  $('#dName').textContent = airName(t); $('#dAlias').textContent = [t.reg, t.type, 'ICAO ' + t.hex.toUpperCase()].filter(Boolean).join(' · ');
+  $('#dModel').innerHTML = planeSVG(t.mil ? '#ff8a65' : '#9fd3ff'); $('#dModelCap').textContent = airKind(t);
+  const cat = { A1: 'light aircraft', A2: 'small aircraft', A3: 'large aircraft', A4: 'high-vortex large', A5: 'heavy aircraft', A6: 'high performance', A7: 'rotorcraft', B1: 'glider', B2: 'lighter than air', B4: 'ultralight', B6: 'drone', C1: 'emergency vehicle', C2: 'service vehicle' }[t.cat];
+  $('#dPills').innerHTML = `<span class="pill c" style="background:${t.mil ? '#ff8a65' : '#9fd3ff'};color:#06090f">${t.mil ? 'Military' : 'Civil'}</span>${cat ? `<span class="pill">${esc(cat)}</span>` : ''}${t.emer ? `<span class="pill status-bad">emergency: ${esc(t.emer)}</span>` : ''}${t.ground ? '<span class="pill status-warn">on the ground</span>' : ''}`;
+  const p = airPos(t, Date.now()); const age = Math.max(0, Math.round((Date.now() - t.t) / 1000));
+  $('#dLive').innerHTML = `<div><b>${p.lat.toFixed(2)}°</b><span>lat</span></div><div><b>${p.lon.toFixed(2)}°</b><span>lon</span></div><div><b>${t.altFt != null ? fmtN(t.altFt) : '—'}</b><span>alt ft</span></div><div><b>${Math.round(t.gs)}</b><span>knots</span></div><div style="grid-column:1/-1"><b>heading ${Math.round(t.trk)}° · ${t.vr ? (t.vr > 0 ? 'climbing ' : 'descending ') + fmtN(Math.abs(t.vr)) + ' ft/min' : 'level'}</b><span>last report ${age} s ago, position dead-reckoned since</span></div>`;
+  const facts = [['Callsign', t.call || null], ['Registration', t.reg || null], ['Type', t.type ? `${t.type}${AIR_TYPES[t.type] ? ' · ' + AIR_TYPES[t.type] : ''}` : null], ['Operator', t.op || null], ['Squawk', t.sq || null], ['Ground speed', t.gs ? `${Math.round(t.gs)} kt (${Math.round(t.gs * 1.852)} km/h)` : null], ['Near', nearestPlace(p.lat, p.lon)], ['Source', 'adsb.lol volunteer ADS-B receivers' + (t.mil ? ', military database flag' : '')]];
+  $('#dFacts').innerHTML = facts.filter(f => f[1]).map(f => `<dt>${f[0]}</dt><dd>${esc(String(f[1]))}</dd>`).join('');
+  $('#dNotes').textContent = t.mil ? 'Military aircraft transmit ADS-B at their own discretion; what is shown is what volunteer receivers heard in the last minute, so this is never the whole picture.' : 'Positions come from the aircraft\'s own ADS-B transponder, relayed by volunteer receivers, typically within a few seconds.';
+  $('#dLinks').innerHTML = [[`https://adsb.lol/?icao=${t.hex}`, 'adsb.lol'], t.call ? [`https://flightaware.com/live/flight/${encodeURIComponent(t.call)}`, 'FlightAware'] : null, t.reg ? [`https://www.planespotters.net/search?q=${encodeURIComponent(t.reg)}`, 'Planespotters'] : null].filter(Boolean).map(l => `<a href="${l[0]}" target="_blank" rel="noopener">${l[1]} ↗</a>`).join('');
+  $('#followBtn').setAttribute('aria-pressed', String(AIR.follow));
+}
+
+/* earthquakes: USGS feed of the past day, magnitude 2.5 and up */
+const QK = { on: false, list: [], at: -1e9, busy: false, err: '', hover: null, sel: null, draw: [] };
+async function fetchQuakes() { QK.busy = true; try { const r = await fetch('https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson', { cache: 'no-store' }); if (!r.ok) throw new Error('HTTP ' + r.status); const j = await r.json(); QK.list = (j.features || []).map(f => ({ id: f.id, mag: f.properties.mag, place: f.properties.place || 'unnamed location', t: f.properties.time, lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1], depth: f.geometry.coordinates[2] || 0, tsunami: !!f.properties.tsunami, url: f.properties.url })).filter(q => q.mag != null).sort((a, b) => b.mag - a.mag); QK.err = ''; } catch (e) { QK.err = String(e.message || e); } finally { QK.busy = false; } const n = $('#nQk'); if (n) n.textContent = QK.list.length; }
+function agoText(t) { const m = Math.max(0, Math.round((Date.now() - t) / 60000)); return m < 60 ? m + ' min ago' : m < 1440 ? (m / 60).toFixed(m < 180 ? 1 : 0) + ' h ago' : Math.round(m / 1440) + ' d ago'; }
+function quakeColor(q, a) { const h = (Date.now() - q.t) / 3600000; return (h < 3 ? 'rgba(255,90,74,' : h < 12 ? 'rgba(255,162,60,' : 'rgba(255,214,107,') + a + ')'; }
+function drawQuakes() {
+  QK.draw = []; if (!QK.on || !QK.list.length || CAPTURE || !(rate === 1 && Math.abs(liveOffset) < 86400000)) return; const G = S.view === '2d' ? mapGeom() : null, cp = camera.position, k = S.lobby ? lobbyUnit() / 9 : 1, now = Date.now();
+  octx.font = `600 ${S.lobby ? Math.round(lobbyUnit() * 1.0) : 11}px "IBM Plex Mono", monospace`; octx.textBaseline = 'middle'; octx.textAlign = 'left'; octx.lineWidth = Math.max(1, 1.2 * k);
+  for (const q of QK.list) { const s = screenOf(q.lat, q.lon, G, cp); if (!s[2] || s[0] < -30 || s[0] > W + 30 || s[1] < -30 || s[1] > H + 30) { q.vis = false; continue; } q.sx = s[0]; q.sy = s[1]; q.vis = true; QK.draw.push(q);
+    const r = (2.5 + q.mag * q.mag * 0.55) * k, hot = q === QK.hover || q === QK.sel, age = (now - q.t) / 3600000; const col = S.sensor !== 'off' ? hudColor() : null;
+    octx.fillStyle = col ? col + '0.9)' : quakeColor(q, 0.9); octx.beginPath(); octx.arc(q.sx, q.sy, Math.max(1.5, r * 0.3), 0, 7); octx.fill();
+    octx.strokeStyle = col ? col + '0.7)' : quakeColor(q, hot ? 1 : 0.7); octx.beginPath(); octx.arc(q.sx, q.sy, r, 0, 7); octx.stroke();
+    if (age < 2 || hot) { const ph = ((performance.now() / 1800) + q.mag) % 1; octx.strokeStyle = col ? col + (0.6 * (1 - ph)).toFixed(2) + ')' : quakeColor(q, 0.6 * (1 - ph)); octx.beginPath(); octx.arc(q.sx, q.sy, r + ph * r * 2.2, 0, 7); octx.stroke(); }
+    if (q.mag >= 5 || hot) { const txt = 'M' + q.mag.toFixed(1); octx.fillStyle = 'rgba(6,10,18,0.7)'; const w = octx.measureText(txt).width + 6; octx.fillRect(q.sx + r + 3, q.sy - 8, w, 16); octx.fillStyle = col ? col + '0.95)' : quakeColor(q, 1); octx.fillText(txt, q.sx + r + 6, q.sy); } }
+}
+function pickQuake(x, y) { let best = null, bd = 14 * 14; for (const q of QK.draw) { const d = (q.sx - x) ** 2 + (q.sy - y) ** 2; if (d < bd) { bd = d; best = q; } } return best; }
+function quakeTip(q) { return `<b>M ${q.mag.toFixed(1)} · ${esc(q.place)}</b><div class="m">${agoText(q.t)} · ${Math.round(q.depth)} km deep${q.tsunami ? ' · tsunami advisory' : ''}</div><div class="m">USGS · click to centre</div>`; }
+function selectQuake(q) { QK.sel = q; if (S.view === '3d') flyTo(q.lon * DEG, q.lat * DEG, Math.min(cam.dist, 2.0)); else { map2d.cx = q.lon; map2d.cy = q.lat; clampMap(); } toast(`M ${q.mag.toFixed(1)} ${q.place}, ${agoText(q.t)}, ${Math.round(q.depth)} km deep (USGS).`); }
+
+/* extra satellite groups from CelesTrak, loaded on demand and cached in this browser for a day */
+const EXTRA = {
+  stations: { group: 'stations', label: 'Space stations and visitors', fn: 'Crewed station', icon: 'tech', owner: 'NASA, Roscosmos, ESA, JAXA, CSA and CMSA', nation: 'International', note: 'The CelesTrak "stations" group: the International Space Station and China\'s Tiangong with the crew and cargo vehicles docked to or flying near them.' },
+  weather: { group: 'weather', label: 'Weather and Earth-observation satellites', fn: 'Weather and Earth observation', icon: 'optical', owner: 'NOAA, EUMETSAT, JMA, CMA, ISRO, Roscosmos and others', nation: 'Various', note: 'The CelesTrak "weather" group: geostationary imagers such as GOES, Himawari and Meteosat, and the polar orbiters that feed the forecast models.' },
+  starlink: { group: 'starlink', label: 'Starlink constellation (large, loads on demand)', fn: 'Starlink broadband', icon: 'starshield', owner: 'SpaceX', nation: 'USA', note: 'The CelesTrak "starlink" group. Positions use a Keplerian model with J2 precession rather than SGP4 so the whole constellation can move at once; the NRO\'s Starshield satellites ride the same buses.' },
+};
+function tleEpochJs(l1) { const yy = parseInt(l1.slice(18, 20)); const yr = yy > 56 ? 1900 + yy : 2000 + yy; const doy = parseFloat(l1.slice(20, 32)); return new Date(Date.UTC(yr, 0, 1) + (doy - 1) * 86400000).toISOString().slice(0, 10); }
+function orbitClassJs(l2) { const ecc = parseFloat('0.' + l2.slice(26, 33).trim()), mm = parseFloat(l2.slice(52, 63)), period = 1440 / mm; if (ecc > 0.5) return 'HEO / Molniya'; if (period > 1380 && period < 1500) return 'GEO'; if (period > 1500) return 'High orbit'; if (period < 225) return 'LEO'; return 'MEO'; }
+async function loadGroup(g) {
+  const E = EXTRA[g]; if (!E || E.loaded || E.busy) return; E.busy = true; buildLayers(); let txt = null; const ck = 'now.grp.' + g;
+  try { const c = JSON.parse(localStorage.getItem(ck) || 'null'); if (c && Date.now() - c.t < 20 * 3600000) txt = c.txt; } catch (e) {}
+  if (!txt) { try { const r = await fetch(`groups/${E.group}.tle`, { cache: 'no-cache' }); if (r.ok) { const t = await r.text(); if (/^1 /m.test(t)) txt = t; } } catch (e) {} }   // nightly mirror served with the site
+  if (!txt) { try { const r = await fetch(`https://celestrak.org/NORAD/elements/gp.php?GROUP=${E.group}&FORMAT=tle`); if (!r.ok) throw new Error(r.status === 403 ? 'CelesTrak limits repeat downloads from one address; try again in a few hours' : 'HTTP ' + r.status); txt = await r.text(); } catch (e) { E.busy = false; buildLayers(); toast(`Could not load ${E.label.replace(/ \(.*\)/, '')}: ${e.message}`); return; } }
+  try { localStorage.setItem(ck, JSON.stringify({ t: Date.now(), txt })); } catch (e) {}
+  const lines = txt.split(/\r?\n/).filter(l => l.trim()), added = [];
+  for (let i = 0; i + 2 < lines.length; i += 3) { const name = lines[i].trim(), l1 = lines[i + 1], l2 = lines[i + 2]; if (l1[0] !== '1' || l2[0] !== '2') continue; const norad = parseInt(l1.slice(2, 7)); const des = l1.slice(9, 17).trim(); const yy = parseInt(des.slice(0, 2)); const yr = isNaN(yy) ? null : (yy > 56 ? 1900 + yy : 2000 + yy);
+    const o = { id: 1000000 + norad, name, extra: true, group: g, layer: 'extra', kind: 'payload', program: E.label, family: E.label, function: E.fn, owner: E.owner, nation: E.nation, siteName: 'Unknown', status: 'In orbit', model: E.icon, tle: [l1, l2], norad, cospar: yr ? `${yr}-${des.slice(2)}` : null, date: yr ? `${yr}-01-01` : '1957-10-04', dateApprox: true, decades: [yr ? `${Math.floor(yr / 10) * 10}s` : 'Unknown'], tracked: 'CelesTrak public elements', orbit: orbitClassJs(l2), epoch: tleEpochJs(l1), notes: E.note, links: { n2yo: `https://www.n2yo.com/satellite/?s=${norad}`, heavens: `https://www.heavens-above.com/orbit.aspx?satid=${norad}` } };
+    try { const sr = satellite.twoline2satrec(l1, l2); const n = sr.no / 60, a = Math.cbrt(MU / (n * n)); o.apogee = Math.round(a * (1 + sr.ecco) - REQ); o.perigee = Math.round(a * (1 - sr.ecco) - REQ); o.inc = +(sr.inclo / DEG).toFixed(1); o.period = +(2 * Math.PI / n / 60).toFixed(1); } catch (e) { continue; }
+    initBand(o); initOrbit(o); if (!o.satrec) continue; added.push(o); }
+  for (const o of added) OBJ.push(o); E.loaded = true; E.busy = false; E.count = added.length; buildFacets(); buildLayers(); applyFilters(); if (!S.lobby) toast(`${E.label.replace(/ \(.*\)/, '')}: ${fmtN(added.length)} satellites loaded from CelesTrak.`);
+}
+let satCap = MAXN;
+function ensureSatCapacity(n) { if (n <= satCap) return; satCap = Math.ceil(n * 1.2) + 64; for (const g of [satGeo, repGeo]) { g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(satCap * 3), 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(satCap * 3), 3)); g.setAttribute('icon', new THREE.Float32BufferAttribute(new Float32Array(satCap), 1)); g.setAttribute('alpha', new THREE.Float32BufferAttribute(new Float32Array(satCap), 1)); } }
+
+/* detection boxes and the tactical HUD */
+function drawDetections() {
+  const col = hudColor(), items = [];
+  for (const o of shown) if (o.vis) items.push({ x: o.sx, y: o.sy, id: o.usa || o.nrol || o.name, sub: o.pos ? fmtN(Math.round(o.pos.alt)) + ' KM' : '', tag: o.extra ? 'SAT' : o.lyr === 'nro' ? 'NRO' : o.lyr === 'program' ? 'PRG' : 'SAT', c: colorOf(o) });
+  for (const t of AIR.draw) items.push({ x: t.sx, y: t.sy, id: airName(t), sub: t.altFt != null ? fmtN(t.altFt) + ' FT' : '', tag: t.mil ? 'MIL' : 'AIR', c: t.mil ? '#ff8a65' : '#9fd3ff' });
+  for (const q of QK.draw) items.push({ x: q.sx, y: q.sy, id: 'M' + q.mag.toFixed(1), sub: Math.round(q.depth) + ' KM DEEP', tag: 'EQ', c: '#ffa23c' });
+  const cap = S.lobby ? 64 : 150; if (items.length > cap) { const f = S.lobby ? lobbyFree() : null, cx = f ? (f.x0 + f.x1) / 2 : W / 2, cy = f ? (f.y0 + f.y1) / 2 : H / 2; items.sort((a, b) => ((a.x - cx) ** 2 + (a.y - cy) ** 2) - ((b.x - cx) ** 2 + (b.y - cy) ** 2)); items.length = cap; }   // box the tracks nearest the centre of attention; boxing hundreds reads as noise
+  const u = S.lobby ? lobbyUnit() * 0.9 : 9, bs = Math.max(9, u * 1.15), L = bs * 0.6; octx.lineWidth = 1; octx.font = `500 ${Math.round(u)}px "IBM Plex Mono", monospace`; octx.textBaseline = 'top'; octx.textAlign = 'left';
+  for (const it of items) { const c = S.sensor === 'off' ? it.c : col + '0.9)'; octx.strokeStyle = c; const x0 = it.x - bs, y0 = it.y - bs, x1 = it.x + bs, y1 = it.y + bs; octx.beginPath(); octx.moveTo(x0, y0 + L); octx.lineTo(x0, y0); octx.lineTo(x0 + L, y0); octx.moveTo(x1 - L, y0); octx.lineTo(x1, y0); octx.lineTo(x1, y0 + L); octx.moveTo(x0, y1 - L); octx.lineTo(x0, y1); octx.lineTo(x0 + L, y1); octx.moveTo(x1 - L, y1); octx.lineTo(x1, y1); octx.lineTo(x1, y1 - L); octx.stroke();
+    octx.fillStyle = c; octx.fillText(it.tag + ' ' + it.id, x1 + 4, y0); if (it.sub) { octx.globalAlpha = 0.7; octx.fillText(it.sub, x1 + 4, y0 + u * 1.15); octx.globalAlpha = 1; } }
+  octx.textBaseline = 'middle';
+}
+function drawLiveLayers() { drawQuakes(); drawAir(); if (S.detect) drawDetections(); }
+function drawTacHud(now) {
+  if (!S.hud) return; const col = hudColor(), v = S.lobby ? lobbyUnit() : Math.max(8, Math.min(W, H) / 72); let f;
+  if (S.lobby) f = lobbyFree(); else { const railW = (!$('#rail').hidden && W > 900) ? $('#rail').offsetWidth + 8 : 0, dosW = (!$('#dossier').hidden && W > 900) ? $('#dossier').offsetWidth + 8 : 0; f = { x0: 8 + railW, x1: W - 8 - dosW - 50, y0: 8, y1: H - 8 }; }
+  octx.save(); octx.lineWidth = Math.max(1, v * 0.1); octx.strokeStyle = col + '0.8)'; octx.fillStyle = col + '0.9)'; octx.font = `500 ${Math.round(v * 1.05)}px "IBM Plex Mono", monospace`; octx.textBaseline = 'top'; octx.textAlign = 'left';
+  const m = v * 1.4, L = v * 3, mx = (f.x0 + f.x1) / 2, my = (f.y0 + f.y1) / 2;
+  for (const [sx, sy] of [[f.x0 + m, f.y0 + m], [f.x1 - m, f.y0 + m], [f.x0 + m, f.y1 - m], [f.x1 - m, f.y1 - m]]) { const dx = sx < mx ? 1 : -1, dy = sy < my ? 1 : -1; octx.beginPath(); octx.moveTo(sx, sy + dy * L); octx.lineTo(sx, sy); octx.lineTo(sx + dx * L, sy); octx.stroke(); }
+  const lon0 = ((cam.theta / DEG) % 360 + 540) % 360 - 180, lat0 = cam.phi / DEG;
+  if (S.view === '3d') { const ty = f.y0 + m + v * 0.3, half = Math.min((f.x1 - f.x0) * 0.26, 20 * v), ppd = half / 45; octx.beginPath(); octx.moveTo(mx - half, ty + v * 1.7); octx.lineTo(mx + half, ty + v * 1.7); octx.stroke(); octx.textAlign = 'center';
+    for (let d = -45; d <= 45; d += 5) { const lon = Math.round(lon0 + d), x = mx + d * ppd, big = ((lon % 15) + 15) % 15 === 0; octx.beginPath(); octx.moveTo(x, ty + v * 1.7); octx.lineTo(x, ty + v * (big ? 0.95 : 1.3)); octx.stroke(); if (big) { const ll = ((lon + 540) % 360) - 180; octx.fillText((ll < 0 ? 'W' : 'E') + String(Math.abs(ll)).padStart(3, '0'), x, ty - v * 0.15); } }
+    octx.beginPath(); octx.moveTo(mx, ty + v * 1.7); octx.lineTo(mx - v * 0.5, ty + v * 2.4); octx.lineTo(mx + v * 0.5, ty + v * 2.4); octx.closePath(); octx.fill(); octx.textAlign = 'left'; }
+  let inView = 0; for (const o of shown) if (o.vis) inView++;
+  const lines = [['MODE', (SENSOR_LABEL[S.sensor] || 'Visible').toUpperCase()], ['TRACKS', fmtN(shown.length) + ' SAT · ' + fmtN(AIR.draw.length) + ' AIR'], ['IN VIEW', fmtN(inView) + (S.detect ? ' BOXED' : '')], ['QUAKES', QK.on ? fmtN(QK.list.length) + ' IN 24 H' : 'LAYER OFF'], ['CAMERA', (lat0 >= 0 ? 'N' : 'S') + Math.abs(lat0).toFixed(1) + '° ' + (lon0 >= 0 ? 'E' : 'W') + Math.abs(lon0).toFixed(1) + '° · ' + fmtN(Math.round((cam.dist - 1) * RE)) + ' KM'], ['TIME', new Date(T).toISOString().replace('T', ' ').slice(0, 19) + 'Z']];
+  const bw = v * 23, bh = lines.length * v * 1.45 + v * 0.8, bx = f.x0 + m + v * 0.6, by = f.y0 + m + v * 0.6; octx.fillStyle = 'rgba(3,6,13,0.42)'; octx.fillRect(bx - v * 0.5, by - v * 0.4, bw, bh);
+  lines.forEach((ln, i) => { octx.fillStyle = col + '0.65)'; octx.fillText(ln[0], bx, by + i * v * 1.45); octx.fillStyle = col + '0.95)'; octx.fillText(ln[1], bx + v * 5.4, by + i * v * 1.45); });
+  octx.textAlign = 'right'; const blink = Math.floor(now / 600) % 2 === 0, rx = f.x1 - m - v * 0.6, ry = f.y0 + m + v * 0.6; octx.fillStyle = col + '0.9)'; octx.fillText(isLive() ? 'LIVE · PUBLIC DATA' : 'ARCHIVE · ' + $('#rate').selectedOptions[0].textContent.toUpperCase(), rx, ry);
+  const sw = octx.measureText('SIMULATED DISPLAY').width; octx.fillStyle = blink ? 'rgba(239,68,68,0.95)' : 'rgba(239,68,68,0.35)'; octx.beginPath(); octx.arc(rx - sw - v * 0.9, ry + v * 2.0, v * 0.33, 0, 7); octx.fill(); octx.fillStyle = col + '0.9)'; octx.fillText('SIMULATED DISPLAY', rx, ry + v * 1.45);
+  const r = v * 2.2; octx.strokeStyle = col + '0.45)'; octx.beginPath(); octx.arc(mx, my, r, 0, 7); octx.stroke(); octx.beginPath(); for (const [a, b] of [[-r * 1.7, -r * 0.6], [r * 0.6, r * 1.7]]) { octx.moveTo(mx + a, my); octx.lineTo(mx + b, my); octx.moveTo(mx, my + a); octx.lineTo(mx, my + b); } octx.stroke();
+  octx.restore(); octx.textAlign = 'left'; octx.textBaseline = 'middle';
+}
+
+/* polling, controls, share links, my location */
+function livePoll(now) {
+  if (airActive() && FEEDS_URL) { if (AIR.on && now - AIR.atMil > 20000 && !AIR.busy) { AIR.atMil = now; fetchAir('mil'); } if (AIR.civ && now - AIR.atCiv > 12000 && !AIR.busy) { AIR.atCiv = now; fetchAir('near'); } }
+  if (QK.on && !CAPTURE && now - QK.at > 600000 && !QK.busy) { QK.at = now; fetchQuakes(); }
+  if (now - AIR.lastUi > 1000) { AIR.lastUi = now; const a = $('#nAir'), c = $('#nCiv'), note = $('#liveNote'); if (a) a.textContent = AIR.on ? fmtN(airCount('mil')) : ''; if (c) c.textContent = AIR.civ ? fmtN(airCount('near')) : ''; if (note) note.textContent = !FEEDS_URL ? 'No feeds relay is configured, so the aircraft layers are off; earthquakes come straight from the USGS.' : AIR.err && (AIR.on || AIR.civ) ? 'Aircraft feed: ' + AIR.err + '. Retrying.' : (AIR.on || AIR.civ) && !isLive() ? 'Aircraft and earthquakes show at real time only; press H to jump back to live.' : 'Aircraft from the adsb.lol ADS-B network (volunteer receivers, refreshed every 10 to 20 seconds), earthquakes from the USGS (every 10 minutes). Both show only while the deck runs at real time.'; }
+}
+function syncLiveUI() { const set = (id, v) => { const e = $(id); if (e) e.checked = !!v; }; set('#lyAir', AIR.on); set('#lyCiv', AIR.civ); set('#lyQuakes', QK.on); set('#hudChk', S.hud); set('#detectChk', S.detect); const s = $('#sensorSel'); if (s) s.value = S.sensor; }
+$('#sensorSel').onchange = e => setSensor(e.target.value);
+$('#lyAir').onchange = e => { AIR.on = e.target.checked; AIR.atMil = -1e9; if (AIR.on && !isLive()) toast('Aircraft show at real time only. Press H to jump back to live.'); };
+$('#lyCiv').onchange = e => { AIR.civ = e.target.checked; AIR.atCiv = -1e9; if (AIR.civ && !isLive()) toast('Aircraft show at real time only. Press H to jump back to live.'); };
+$('#lyQuakes').onchange = e => { QK.on = e.target.checked; QK.at = -1e9; };
+$('#hudChk').onchange = e => { S.hud = e.target.checked; };
+$('#detectChk').onchange = e => { S.detect = e.target.checked; };
+function shareState() {
+  const p = new URLSearchParams(); p.set('view', S.view); p.set('style', S.style);
+  if (S.view === '3d') p.set('cam', [cam.theta.toFixed(3), cam.phi.toFixed(3), cam.dist.toFixed(2)].join(',')); else p.set('map', [map2d.cx.toFixed(2), map2d.cy.toFixed(2), map2d.zoom.toFixed(2)].join(','));
+  p.set('layers', LAYERS.filter(l => S.layers[l[0]]).map(l => l[0]).join(',')); if (S.selected) p.set('sel', S.selected.id); if (S.follow) p.set('follow', '1'); if (S.sensor !== 'off') p.set('sensor', S.sensor); if (S.hud) p.set('hud', '1'); if (S.detect) p.set('boxes', '1'); if (AIR.on) p.set('air', '1'); if (AIR.civ) p.set('civ', '1'); if (QK.on) p.set('quakes', '1');
+  if (S.paths !== 'none') p.set('paths', S.paths); if (S.fpMode !== 'off') p.set('fp', S.fpMode); if (S.colorBy !== 'function') p.set('color', S.colorBy); if (S.labels !== 'selected') p.set('labels', S.labels); if (S.spacing !== 'compressed') p.set('spacing', S.spacing); if (!isLive()) p.set('t', new Date(T).toISOString()); if (S.groundLock) p.set('lock', S.groundLock.lat.toFixed(3) + ',' + S.groundLock.lon.toFixed(3));
+  return location.href.split('#')[0] + '#' + p.toString();
+}
+function applyShare(h) {
+  const p = new URLSearchParams(h.slice(1)); if (!p.has('view')) return false;
+  try {
+    if (p.get('view') === '2d' || p.get('view') === '3d') setView(p.get('view')); if (p.get('style') && [...$('#styleSel').options].some(o => o.value === p.get('style'))) S.style = p.get('style');
+    if (p.get('cam')) { const [t, ph, d] = p.get('cam').split(',').map(Number); if ([t, ph, d].every(isFinite)) { cam.theta = t; cam.phi = ph; cam.dist = d; } } if (p.get('map')) { const [cx, cy, z] = p.get('map').split(',').map(Number); if ([cx, cy, z].every(isFinite)) { map2d.cx = cx; map2d.cy = cy; map2d.zoom = z; } }
+    if (p.has('layers')) { const on = new Set(p.get('layers').split(',')); for (const l of LAYERS) S.layers[l[0]] = on.has(l[0]); for (const l of LAYERS) if (l[0].startsWith('g:') && on.has(l[0])) loadGroup(l[0].slice(2)); }
+    if (p.get('sensor')) setSensor(p.get('sensor')); S.hud = p.get('hud') === '1'; S.detect = p.get('boxes') === '1'; AIR.on = p.get('air') === '1'; AIR.civ = p.get('civ') === '1'; QK.on = p.get('quakes') === '1';
+    if (p.get('paths')) S.paths = p.get('paths'); if (p.get('fp')) S.fpMode = p.get('fp'); if (p.get('color') && FACETS[p.get('color')]) S.colorBy = p.get('color'); if (p.get('labels')) S.labels = p.get('labels'); if (p.get('spacing')) S.spacing = p.get('spacing');
+    if (p.get('t')) { const t = Date.parse(p.get('t')); if (isFinite(t)) { setT(t); paused = true; $('#playBtn').textContent = '▶'; } }
+    if (p.get('lock')) { const [la, lo] = p.get('lock').split(',').map(Number); if (isFinite(la) && isFinite(lo)) { S.groundLock = { lat: la, lon: lo }; setGround(S.groundLock); } }
+    ['#pathSeg', '#labelSeg', '#fpSeg', '#spaceSeg'].forEach((id, i) => { const key = ['paths', 'labels', 'fpMode', 'spacing'][i]; $(id).querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === S[key]))); }); $('#colorBy').value = S.colorBy;
+    buildLayers(); applyStyle(); applyFilters(); syncLiveUI();
+    if (p.get('sel')) { const o = OBJ.find(x => String(x.id) === p.get('sel')); if (o) { select(o); S.follow = p.get('follow') === '1'; $('#followBtn').setAttribute('aria-pressed', String(S.follow)); } }
+    toast('View restored from the link.');
+  } catch (e) { console.warn('share link', e); }
+  return true;
+}
+function shareLink() { const url = shareState(); const done = () => toast('Link copied. It reopens this exact view: camera, layers, look and time.'); if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, () => prompt('Copy this link', url)); else prompt('Copy this link', url); try { history.replaceState(null, '', url); } catch (e) {} }
+$('#shareBtn').onclick = shareLink;
+let ME = null;
+$('#locBtn').onclick = () => {
+  if (!navigator.geolocation) { toast('This browser has no location service.'); return; } toast('Asking the browser for your location…');
+  navigator.geolocation.getCurrentPosition(p => { ME = { lat: p.coords.latitude, lon: p.coords.longitude }; S.groundLock = ME; setGround(ME); if (S.view === '3d') flyTo(ME.lon * DEG, ME.lat * DEG, Math.min(cam.dist, 2.2)); else { map2d.cx = ME.lon; map2d.cy = ME.lat; clampMap(); } toast(`Locked on your location (${ME.lat.toFixed(2)}°, ${ME.lon.toFixed(2)}°): satellites that cannot see you are dimmed. Click the HQ marker or press G again to release.`); }, e => toast('Location unavailable: ' + (e.message || 'permission denied')), { timeout: 12000, maximumAge: 600000 });
+};
+function drawMe() { if (!ME || !S.groundLock || S.groundLock !== ME) return; const q = padScreen(ME.lat, ME.lon); if (!q) return; const pulse = 0.5 + 0.5 * Math.sin(performance.now() / 500); octx.strokeStyle = `rgba(255,213,138,${0.5 + 0.4 * pulse})`; octx.lineWidth = 1.5; octx.beginPath(); octx.arc(q[0], q[1], 9 + 4 * pulse, 0, 7); octx.moveTo(q[0] - 14, q[1]); octx.lineTo(q[0] + 14, q[1]); octx.moveTo(q[0], q[1] - 14); octx.lineTo(q[0], q[1] + 14); octx.stroke(); octx.font = '700 12px "Barlow Condensed", sans-serif'; octx.fillStyle = '#ffd58a'; octx.textBaseline = 'middle'; octx.fillText('YOU', q[0] + 17, q[1]); }
+function lobbyPreload() { if (!navigator.onLine || CAPTURE) return; loadGroup('stations'); if (!QK.list.length && !QK.busy) fetchQuakes(); setTimeout(() => { if (S.lobby) loadGroup('starlink'); }, 60000); }
+window.__live = () => ({ air: AIR.list.size, drawn: AIR.draw.length, err: AIR.err, quakes: QK.list.length, groups: Object.fromEntries(Object.keys(EXTRA).map(k => [k, EXTRA[k].count || 0])), sensor: S.sensor, hud: S.hud, detect: S.detect, shown: shown.length });
+function cycleSensor() { setSensor(SENSOR_MODES[(SENSOR_MODES.indexOf(S.sensor) + 1) % SENSOR_MODES.length]); toast('Sensor look: ' + SENSOR_LABEL[S.sensor]); }
+
 /* ---------- resize & loop ---------- */
-function resize() { const r = stage.getBoundingClientRect(); W = Math.max(10, r.width); H = Math.max(10, r.height); lastCW = stage.clientWidth; lastCH = stage.clientHeight; lastDpr = devicePixelRatio || 1; dpr = Math.min(2, devicePixelRatio || 1); renderer.setPixelRatio(dpr); renderer.setSize(W, H, false); camera.aspect = W / H; camera.updateProjectionMatrix(); for (const c of [mapCanvas, ov]) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); } clampMap(); }
+function resize() { const r = stage.getBoundingClientRect(); W = Math.max(10, r.width); H = Math.max(10, r.height); lastCW = stage.clientWidth; lastCH = stage.clientHeight; lastDpr = devicePixelRatio || 1; dpr = Math.min(2, devicePixelRatio || 1); renderer.setPixelRatio(dpr); renderer.setSize(W, H, false); camera.aspect = W / H; camera.updateProjectionMatrix(); for (const c of [mapCanvas, ov]) { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); } clampMap(); postResize(); }
 let lastCW = 0, lastCH = 0, lastDpr = 0;
 function fitCheck() { // runs every frame: re-fit whenever the stage size or the display scale changed, whether or not an event fired
   const cw = stage.clientWidth, ch = stage.clientHeight, d = devicePixelRatio || 1;
@@ -2051,19 +2337,21 @@ function loop(ts) {
     if (S.cine && rate !== 1 && T > Date.now()) { T = Date.now(); liveOffset = 0; if (!S.lobby) { paused = true; $('#playBtn').textContent = '▶'; } } }
   if (!paused && rate >= 3600) { if (!visOn) { visOn = true; visT = T; } visT += dt * 1000 * visRate(); TP = visT; } else { visOn = false; TP = T; }
   const timeJump = rate >= 3600;
-  if (now - lastPos > (timeJump ? (S.lobby || S.cine ? 0 : 40) : 250) || frame === 0) { lastPos = now; const tU = performance.now(); refilter(); checkLaunches(); updatePositions(); updMs = updMs * 0.9 + (performance.now() - tU) * 0.1; if (S.selected) updateLive(); }
+  if (now - lastPos > (timeJump ? (S.lobby || S.cine ? 0 : 40) : 250) || frame === 0) { lastPos = now; const tU = performance.now(); refilter(); checkLaunches(); updatePositions(); updMs = updMs * 0.9 + (performance.now() - tU) * 0.1; if (S.selected) updateLive(); else if (AIR.sel && frame % 20 === 0) renderAirCard(); }
   if (now - lastClock > 200) { lastClock = now; updateClock(); if (frame % 10 === 0) buildLegendCountsOnly(); }
   if (pathsDirty || (!S.cine && pathQueue.length === 0 && (S.paths !== 'none' || S.orbitSel) && now - lastPathBuild > (S.paths === 'trail' ? 1200 : 2500) && Math.abs(TP - pathT) > (S.paths === 'trail' ? Math.max(3000, S.trailH * 3600000 / 400) : 300000))) schedulePaths();
   if (pathQueue.length) workPaths(7);
+  if (AIR.follow && AIR.sel && !S.selected) { const p = airPos(AIR.sel, Date.now()); if (S.lobby) { camTarget.active = true; camTarget.theta = p.lon * DEG; camTarget.phi = p.lat * DEG; } else if (S.view === '3d') flyTo(p.lon * DEG, p.lat * DEG, cam.dist); else { map2d.cx = p.lon; map2d.cy = p.lat; clampMap(); } }
   if (S.follow && S.selected && S.selected.pos) { if (S.lobby) { camTarget.active = true; camTarget.theta = S.selected.pos.lon * DEG; camTarget.phi = S.selected.pos.lat * DEG; } else centerOn(S.selected); }
   if (S.spin && !drag && S.view === '3d') cam.theta += dt * (S.cine ? 0.08 : 0.12);
   if (clouds.visible) clouds.rotation.y += dt * 0.004;
   easeCam(dt); lobbyTick(now, dt);
   const sunPos = subsolar(TP); const sv = xyz(sunPos.lat, sunPos.lon, 50); sun.position.copy(sv); earthUniforms.sunDir.value.copy(sv).normalize();
   if (S.lobby) pumpJobs(3);
-  if (S.view === '3d') { updateCamera(); renderer.render(scene, camera); project3(); } else { drawMap(); }
+  livePoll(now);
+  if (S.view === '3d') { updateCamera(); renderScene(); project3(); } else { drawMap(); }
   povRender();
-  drawOverlay(); if (S.cine) drawCine(); drawLobby(now); frame++;
+  drawOverlay(); if (S.cine) drawCine(); drawLobby(now); drawTacHud(now); frame++;
 }
 function buildLegendCountsOnly() { const k = S.colorBy, cnt = new Map(); for (const o of shown) for (const v of vals(o, k)) cnt.set(v, (cnt.get(v) || 0) + 1); const items = $('#legend').querySelectorAll('.chk'); facetValues[k].keys.forEach((v, i) => { const n = items[i] && items[i].querySelector('.n'); if (n) n.textContent = cnt.get(v) || 0; }); }
 
@@ -2071,6 +2359,7 @@ function buildLegendCountsOnly() { const k = S.colorBy, cnt = new Map(); for (co
 if (innerWidth < 900) { $('#rail').hidden = true; $('#railBtn').setAttribute('aria-pressed', 'false'); }
 buildLayers(); buildColorBy(); buildFilters(); setView(S.view); applyStyle(); refilter(); buildLegend(); updatePositions(); sitePts.visible = S.sites;
 if (S.spacing === 'true') cam.dist = 4.5;
+if (/^#.*\bview=/.test(location.hash) && !/^#lobby/.test(location.hash)) setTimeout(() => applyShare(location.hash), 300);
 requestAnimationFrame(loop);
 })();
 </script>

@@ -20,7 +20,21 @@ Chad Burge, 2026. All rights reserved; see [LICENSE](LICENSE).
   passes, weather from orbit with the local forecast, screened headlines, company and visitor slides, the cinematic
   timelapse, and a satellite's-eye view with a sensor HUD. Panels take one third of the screen and the globe the rest,
   on any aspect ratio. Optional synthesised ambience with transition cues.
+- **Live layers.** Military aircraft worldwide and every aircraft within 250 nautical miles of HQ (adsb.lol ADS-B
+  network, through a small relay), dead-reckoned between refreshes, with click-to-track cards and fading trails;
+  earthquakes of the past day (USGS); and three CelesTrak satellite groups loaded on demand: crewed stations, the
+  weather fleet and the whole Starlink constellation.
+- **Sensor looks and a tactical overlay.** The globe can be rendered through simulated thermal (white hot or ironbow),
+  night vision, CRT console or noir looks; a tactical HUD adds brackets, a longitude tape, telemetry and a reticle, and
+  detection boxes tag everything in view. Share copies a link that reopens the exact view; a crosshair button locks the
+  coverage view on your own location. These ideas come from the open-source God's Eye View project.
 - **Self-maintaining.** The server refreshes the data every night and the page reloads itself when a new build appears.
+
+## Public copy
+
+The viewer is published at **https://chadburge.github.io/nro-orbit-watch/** (add `#lobby` for the show). A GitHub Actions
+workflow refreshes the public data every night at 03:30 Mountain time and on every push, then redeploys the site, so
+the hosted copy never needs this machine. Nothing is committed back by the workflow.
 
 ## Quick start
 
@@ -72,7 +86,8 @@ build/*.py             pipeline (see docs/ARCHITECTURE.md)
 data/                  inputs and the merged data.json; curated hist.json; snapshots (launches, weather, news, social)
 site/                  what gets served: index.html, Earth imagery, img/ (credited Commons images), vendor/ libraries
 dist/                  the hosted build (CDN libraries instead of vendored ones)
-tools/                 capture_lobby.py (4K60 recording), play_on_tv.py (DLNA push)
+tools/                 capture_lobby.py (4K60 recording), play_on_tv.py (DLNA push), build_exe.py, usage-worker/ and feeds-worker/ (Cloudflare relays)
+.github/workflows/     site.yml: nightly refresh and GitHub Pages deployment
 docs/                  architecture, data sources, getting started
 ```
 
@@ -80,4 +95,4 @@ docs/                  architecture, data sources, getting started
 
 Mike McCants' classified-objects elements, CelesTrak, Wikipedia's list of NRO launches, Gunter's Space Page, Natural
 Earth, NASA Blue Marble, Wikimedia Commons, Launch Library 2, NOAA and the National Weather Service, EGM96, Esri World
-Imagery. Rendering: three.js and satellite.js. Nothing classified or proprietary is used anywhere.
+Imagery, adsb.lol, the USGS earthquake feed, CelesTrak satellite groups. Rendering: three.js and satellite.js. Nothing classified or proprietary is used anywhere.

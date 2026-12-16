@@ -28,3 +28,13 @@ Everything on the display comes from publicly available sources. Nothing classif
   characters. Rejected posts are kept with a reason and never shown.
 - Images: only files whose license is public domain or Creative Commons attribution; a handful of poor matches were
   removed by hand and the search keys retired.
+
+## Live layers (added December 2026)
+
+| source | what | how |
+|---|---|---|
+| adsb.lol (fallbacks adsb.fi, airplanes.live) | military aircraft worldwide; everything within 250 nm of HQ | fetched by the page every 10 to 20 s through `tools/feeds-worker`, a Cloudflare Worker that adds CORS headers and caches each answer for ten seconds; volunteer ADS-B receivers, positions dead-reckoned between refreshes |
+| USGS earthquake feed | magnitude 2.5+ events of the past day | fetched by the page directly every ten minutes |
+| CelesTrak groups `stations`, `weather`, `starlink` | extra satellite layers, loaded on demand | mirrored nightly into `site/groups/` by `fetch_inputs.py` (not committed); the page falls back to CelesTrak directly and keeps a copy in the browser for a day |
+
+The sensor looks (thermal, night vision, CRT, noir) are shaders over the normal rendering and carry no data of their own.

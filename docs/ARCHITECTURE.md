@@ -70,3 +70,21 @@ cues) from a handful of presets, so there are no audio files and nothing to lice
 `run.py` serves `site/`, refreshes the data at startup when it is more than a day old, repeats the daily refresh every
 night at 03:30, and writes `site/build.json`. The page polls that file every ten minutes and reloads itself between
 lobby segments when a new build appears. A Windows scheduled task can run `run.py --refresh-data` independently.
+
+## Public hosting
+
+`.github/workflows/site.yml` publishes `site/` plus the logo gallery to GitHub Pages at
+https://chadburge.github.io/nro-orbit-watch/ on every push to main, every night at 10:30 UTC and on demand. The job runs
+the daily refresh first so the hosted copy carries fresh elements, launches, weather and headlines, and falls back to the
+committed snapshot if a download fails. Nothing is committed by the workflow, so the repository does not grow with the
+data.
+
+## Live layers and sensor looks
+
+Aircraft, earthquakes and the on-demand satellite groups live in one block of `template.html` ("live layers, sensor looks
+and the tactical overlay"). Aircraft are drawn on the overlay canvas as rotated glyphs (a dense civil cluster becomes a dot
+map until you zoom in), earthquakes as magnitude-scaled rings, both only while the deck runs at real time. Extra satellite
+groups are parsed from TLE text into ordinary objects (`extra: true`) and pushed into the same array as the rest, with
+the point buffers grown on demand; they get no footprints or paths and the Starlink group moves on the Keplerian model so
+ten thousand satellites can update together. Sensor looks render the scene into a texture and restyle it with one
+full-screen shader; the HUD and detection boxes are overlay drawings, and the lobby mixes all of these in as slides.

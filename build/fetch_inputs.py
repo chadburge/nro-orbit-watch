@@ -31,6 +31,16 @@ open(os.path.join(DATA, 'classfd.tle'), 'w', encoding='latin1', newline='\n').wr
 open(os.path.join(DATA, 'satcat.csv'), 'wb').write(get('https://celestrak.org/pub/satcat.csv'))
 open(os.path.join(DATA, 'gps.tle'), 'wb').write(get('https://celestrak.org/NORAD/elements/gp.php?GROUP=gps-ops&FORMAT=tle'))
 
+# satellite groups the page can load on demand: served from site/groups/ so viewers never hit CelesTrak's one-download-per-update rule
+os.makedirs(os.path.join(ROOT, 'site', 'groups'), exist_ok=True)
+for group in ('stations', 'weather', 'starlink'):
+    try:
+        tle = get(f'https://celestrak.org/NORAD/elements/gp.php?GROUP={group}&FORMAT=tle')
+        if tle.startswith(b'1 ') or b'\n1 ' in tle: open(os.path.join(ROOT, 'site', 'groups', group + '.tle'), 'wb').write(tle.replace(b'\r', b''))
+        else: print('group', group, 'skipped:', tle[:80])
+    except Exception as e:
+        print('group', group, 'failed:', e)
+
 wiki = get('https://en.wikipedia.org/w/api.php?action=parse&page=List_of_NRO_launches&prop=wikitext&format=json&formatversion=2')
 open(os.path.join(DATA, 'nro_wikitext.json'), 'wb').write(wiki)
 
