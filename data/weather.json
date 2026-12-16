@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-15T22:17:33Z",
+ "asof": "2026-12-16T10:30:27Z",
  "goes": "https://cdn.star.nesdis.noaa.gov/GOES19/ABI/FD/GEOCOLOR/1808x1808.jpg",
  "goesFile": "img/goes-fd.jpg",
  "earth": {
@@ -21,7 +21,7 @@
   },
   "epic": {
    "file": "img/epic.jpg",
-   "time": "2026-11-13 20:10 UTC",
+   "time": "2026-12-13 22:36 UTC",
    "caption": "This image was taken by NASA's EPIC camera onboard the NOAA DSCOVR spacecraft"
   },
   "bands": {
@@ -51,8 +51,8 @@
     {
      "key": "sar",
      "file": "img/sar-front-range.jpg",
-     "time": "2026-11-13",
-     "coverage": 0.42
+     "time": "2026-12-12",
+     "coverage": 0.35
     },
     {
      "key": "nwsRadar",
@@ -67,28 +67,16 @@
     {
      "key": "imerg",
      "file": "img/imerg-conus.jpg",
-     "time": "2026-11-14",
-     "coverage": 0.24
+     "time": "2026-12-14",
+     "coverage": 0.36
     }
    ],
    "spectral": [
     {
      "key": "dnb",
      "file": "img/viirs-night-conus.jpg",
-     "time": "2026-11-13",
-     "coverage": 0.46
-    },
-    {
-     "key": "lst",
-     "file": "img/modis-lst-conus.jpg",
-     "time": "2026-11-14",
-     "coverage": 0.5
-    },
-    {
-     "key": "swir",
-     "file": "img/modis-swir-conus.jpg",
-     "time": "2026-11-14",
-     "coverage": 0.96
+     "time": "2026-12-15",
+     "coverage": 0.2
     },
     {
      "key": "emit",
@@ -104,268 +92,282 @@
   }
  },
  "forecast": {
-  "updated": "2026-11-15T18:46:35+00:00",
+  "updated": "2026-12-16T06:46:02+00:00",
   "periods": [
    {
-    "name": "This Afternoon",
-    "temp": 57,
+    "name": "Overnight",
+    "temp": 27,
+    "unit": "F",
+    "short": "Slight Chance Light Snow",
+    "wind": "13 to 16 mph",
+    "dir": "NW",
+    "detail": "A slight chance of snow before 5am. Partly cloudy, with a low around 27. Northwest wind 13 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 20%.",
+    "day": false,
+    "icon": "https://api.weather.gov/icons/land/night/snow,20?size=medium"
+   },
+   {
+    "name": "Wednesday",
+    "temp": 43,
     "unit": "F",
     "short": "Sunny",
-    "wind": "6 mph",
-    "dir": "E",
-    "detail": "Sunny. High near 57, with temperatures falling to around 53 in the afternoon. East wind around 6 mph.",
+    "wind": "5 to 13 mph",
+    "dir": "N",
+    "detail": "Sunny. High near 43, with temperatures falling to around 36 in the afternoon. North wind 5 to 13 mph, with gusts as high as 21 mph.",
     "day": true,
     "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
    },
    {
-    "name": "Tonight",
-    "temp": 35,
-    "unit": "F",
-    "short": "Partly Cloudy then Patchy Fog",
-    "wind": "3 mph",
-    "dir": "W",
-    "detail": "Patchy fog after 3am. Partly cloudy, with a low around 35. West wind around 3 mph.",
-    "day": false,
-    "icon": "https://api.weather.gov/icons/land/night/sct/fog?size=medium"
-   },
-   {
-    "name": "Monday",
-    "temp": 62,
-    "unit": "F",
-    "short": "Patchy Fog then Mostly Sunny",
-    "wind": "3 mph",
-    "dir": "ESE",
-    "detail": "Patchy fog before 9am. Mostly sunny. High near 62, with temperatures falling to around 56 in the afternoon. East southeast wind around 3 mph.",
-    "day": true,
-    "icon": "https://api.weather.gov/icons/land/day/fog/sct?size=medium"
-   },
-   {
-    "name": "Monday Night",
-    "temp": 37,
-    "unit": "F",
-    "short": "Partly Cloudy",
-    "wind": "3 mph",
-    "dir": "W",
-    "detail": "Partly cloudy, with a low around 37. West wind around 3 mph.",
-    "day": false,
-    "icon": "https://api.weather.gov/icons/land/night/sct?size=medium"
-   },
-   {
-    "name": "Tuesday",
-    "temp": 64,
-    "unit": "F",
-    "short": "Mostly Sunny",
-    "wind": "5 mph",
-    "dir": "ESE",
-    "detail": "Mostly sunny, with a high near 64. East southeast wind around 5 mph.",
-    "day": true,
-    "icon": "https://api.weather.gov/icons/land/day/sct?size=medium"
-   },
-   {
-    "name": "Tuesday Night",
-    "temp": 39,
+    "name": "Wednesday Night",
+    "temp": 24,
     "unit": "F",
     "short": "Mostly Clear",
     "wind": "7 mph",
-    "dir": "W",
-    "detail": "Mostly clear, with a low around 39.",
+    "dir": "SW",
+    "detail": "Mostly clear, with a low around 24. Southwest wind around 7 mph.",
     "day": false,
     "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
+   },
+   {
+    "name": "Thursday",
+    "temp": 51,
+    "unit": "F",
+    "short": "Partly Sunny",
+    "wind": "3 to 9 mph",
+    "dir": "W",
+    "detail": "Partly sunny, with a high near 51. West wind 3 to 9 mph, with gusts as high as 20 mph.",
+    "day": true,
+    "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium"
+   },
+   {
+    "name": "Thursday Night",
+    "temp": 22,
+    "unit": "F",
+    "short": "Mostly Clear",
+    "wind": "5 to 10 mph",
+    "dir": "W",
+    "detail": "Mostly clear, with a low around 22. West wind 5 to 10 mph, with gusts as high as 24 mph.",
+    "day": false,
+    "icon": "https://api.weather.gov/icons/land/night/few?size=medium"
+   },
+   {
+    "name": "Friday",
+    "temp": 50,
+    "unit": "F",
+    "short": "Sunny",
+    "wind": "3 to 7 mph",
+    "dir": "SW",
+    "detail": "Sunny, with a high near 50.",
+    "day": true,
+    "icon": "https://api.weather.gov/icons/land/day/few?size=medium"
    }
   ]
  },
  "hourly": [
   {
-   "t": "2026-11-15T15:00",
-   "temp": 57,
+   "t": "2026-12-16T03:00",
+   "temp": 29,
+   "pop": 17,
+   "wind": "16 mph",
+   "short": "Slight Chance Light Snow"
+  },
+  {
+   "t": "2026-12-16T04:00",
+   "temp": 29,
+   "pop": 17,
+   "wind": "14 mph",
+   "short": "Slight Chance Light Snow"
+  },
+  {
+   "t": "2026-12-16T05:00",
+   "temp": 28,
+   "pop": 1,
+   "wind": "13 mph",
+   "short": "Partly Cloudy"
+  },
+  {
+   "t": "2026-12-16T06:00",
+   "temp": 27,
+   "pop": 1,
+   "wind": "13 mph",
+   "short": "Mostly Sunny"
+  },
+  {
+   "t": "2026-12-16T07:00",
+   "temp": 27,
+   "pop": 1,
+   "wind": "10 mph",
+   "short": "Partly Sunny"
+  },
+  {
+   "t": "2026-12-16T08:00",
+   "temp": 27,
+   "pop": 1,
+   "wind": "9 mph",
+   "short": "Mostly Sunny"
+  },
+  {
+   "t": "2026-12-16T09:00",
+   "temp": 33,
+   "pop": 1,
+   "wind": "12 mph",
+   "short": "Sunny"
+  },
+  {
+   "t": "2026-12-16T10:00",
+   "temp": 35,
+   "pop": 1,
+   "wind": "10 mph",
+   "short": "Sunny"
+  },
+  {
+   "t": "2026-12-16T11:00",
+   "temp": 37,
+   "pop": 0,
+   "wind": "8 mph",
+   "short": "Mostly Sunny"
+  },
+  {
+   "t": "2026-12-16T12:00",
+   "temp": 40,
+   "pop": 0,
+   "wind": "7 mph",
+   "short": "Sunny"
+  },
+  {
+   "t": "2026-12-16T13:00",
+   "temp": 41,
    "pop": 0,
    "wind": "6 mph",
    "short": "Sunny"
   },
   {
-   "t": "2026-11-15T16:00",
-   "temp": 56,
+   "t": "2026-12-16T14:00",
+   "temp": 41,
    "pop": 0,
    "wind": "5 mph",
    "short": "Sunny"
   },
   {
-   "t": "2026-11-15T17:00",
-   "temp": 53,
+   "t": "2026-12-16T15:00",
+   "temp": 42,
    "pop": 0,
    "wind": "5 mph",
    "short": "Sunny"
   },
   {
-   "t": "2026-11-15T18:00",
-   "temp": 50,
+   "t": "2026-12-16T16:00",
+   "temp": 40,
    "pop": 0,
-   "wind": "3 mph",
-   "short": "Mostly Clear"
+   "wind": "6 mph",
+   "short": "Sunny"
   },
   {
-   "t": "2026-11-15T19:00",
-   "temp": 45,
+   "t": "2026-12-16T17:00",
+   "temp": 36,
    "pop": 0,
-   "wind": "3 mph",
+   "wind": "6 mph",
+   "short": "Sunny"
+  },
+  {
+   "t": "2026-12-16T18:00",
+   "temp": 35,
+   "pop": 0,
+   "wind": "7 mph",
    "short": "Clear"
   },
   {
-   "t": "2026-11-15T20:00",
-   "temp": 43,
+   "t": "2026-12-16T19:00",
+   "temp": 31,
    "pop": 0,
-   "wind": "3 mph",
+   "wind": "7 mph",
+   "short": "Clear"
+  },
+  {
+   "t": "2026-12-16T20:00",
+   "temp": 29,
+   "pop": 0,
+   "wind": "7 mph",
+   "short": "Clear"
+  },
+  {
+   "t": "2026-12-16T21:00",
+   "temp": 28,
+   "pop": 0,
+   "wind": "6 mph",
+   "short": "Clear"
+  },
+  {
+   "t": "2026-12-16T22:00",
+   "temp": 28,
+   "pop": 0,
+   "wind": "6 mph",
+   "short": "Clear"
+  },
+  {
+   "t": "2026-12-16T23:00",
+   "temp": 27,
+   "pop": 0,
+   "wind": "6 mph",
+   "short": "Clear"
+  },
+  {
+   "t": "2026-12-17T00:00",
+   "temp": 28,
+   "pop": 0,
+   "wind": "5 mph",
    "short": "Mostly Clear"
   },
   {
-   "t": "2026-11-15T21:00",
-   "temp": 42,
+   "t": "2026-12-17T01:00",
+   "temp": 27,
    "pop": 0,
-   "wind": "2 mph",
+   "wind": "5 mph",
    "short": "Mostly Clear"
   },
   {
-   "t": "2026-11-15T22:00",
-   "temp": 40,
+   "t": "2026-12-17T02:00",
+   "temp": 26,
    "pop": 0,
-   "wind": "2 mph",
+   "wind": "5 mph",
    "short": "Mostly Clear"
-  },
-  {
-   "t": "2026-11-15T23:00",
-   "temp": 40,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Partly Cloudy"
-  },
-  {
-   "t": "2026-11-16T00:00",
-   "temp": 39,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Partly Cloudy"
-  },
-  {
-   "t": "2026-11-16T01:00",
-   "temp": 38,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Partly Cloudy"
-  },
-  {
-   "t": "2026-11-16T02:00",
-   "temp": 37,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Partly Cloudy"
-  },
-  {
-   "t": "2026-11-16T03:00",
-   "temp": 37,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Patchy Fog"
-  },
-  {
-   "t": "2026-11-16T04:00",
-   "temp": 36,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Patchy Fog"
-  },
-  {
-   "t": "2026-11-16T05:00",
-   "temp": 36,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Patchy Fog"
-  },
-  {
-   "t": "2026-11-16T06:00",
-   "temp": 35,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Patchy Fog"
-  },
-  {
-   "t": "2026-11-16T07:00",
-   "temp": 35,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Patchy Fog"
-  },
-  {
-   "t": "2026-11-16T08:00",
-   "temp": 39,
-   "pop": 0,
-   "wind": "3 mph",
-   "short": "Patchy Fog"
-  },
-  {
-   "t": "2026-11-16T09:00",
-   "temp": 47,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Sunny"
-  },
-  {
-   "t": "2026-11-16T10:00",
-   "temp": 52,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Mostly Sunny"
-  },
-  {
-   "t": "2026-11-16T11:00",
-   "temp": 57,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Mostly Sunny"
-  },
-  {
-   "t": "2026-11-16T12:00",
-   "temp": 59,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Mostly Sunny"
-  },
-  {
-   "t": "2026-11-16T13:00",
-   "temp": 61,
-   "pop": 0,
-   "wind": "2 mph",
-   "short": "Mostly Sunny"
-  },
-  {
-   "t": "2026-11-16T14:00",
-   "temp": 62,
-   "pop": 0,
-   "wind": "3 mph",
-   "short": "Mostly Sunny"
   }
  ],
  "localAlerts": [],
  "national": {
-  "count": 43,
+  "count": 102,
   "events": [
    {
     "event": "Flood Warning",
-    "count": 6,
+    "count": 30,
     "areas": [
+     "Alachua, FL",
+     "Baker, FL",
      "Brevard, FL",
-     "Lake, FL",
-     "Maricopa, AZ",
-     "Mason, WA",
-     "McMullen, TX",
-     "Seminole, FL"
+     "Calhoun, SC",
+     "Citrus, FL",
+     "Clay, FL"
     ]
    },
    {
     "event": "High Wind Warning",
-    "count": 2,
+    "count": 7,
     "areas": [
-     "Atka and Adak",
-     "Pribilof Islands"
+     "Central Laramie Range and Southwest Plat",
+     "Crowley County",
+     "Kit Carson County",
+     "La Junta Vicinity/Otero County",
+     "North Snowy Range Foothills",
+     "North and Northeast Elbert County Below "
+    ]
+   },
+   {
+    "event": "Winter Storm Warning",
+    "count": 4,
+    "areas": [
+     "Haines Borough and Klukwan",
+     "Kodiak Island Northeast",
+     "Northwest Aroostook",
+     "Orleans"
     ]
    }
   ]

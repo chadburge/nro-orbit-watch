@@ -1,0 +1,45 @@
+# Publishes the viewer to GitHub Pages: on every push to main, every night (10:30 UTC, 03:30 Mountain) and on demand.
+# The job refreshes the public data first (element sets, catalog, launches, weather, headlines) so the hosted copy is
+# never more than a day old; if a download fails the committed snapshot is published instead. Nothing is committed back.
+name: Publish site
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'build/**', 'data/**', 'docs/**', 'run.py', '.github/workflows/site.yml']
+  schedule:
+    - cron: '30 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pillow
+      - name: Refresh data
+        run: python run.py --refresh-data || echo "refresh failed; publishing the committed snapshot"
+      - run: tail -n 25 data/refresh.log
+      - name: Assemble
+        run: |
+          mkdir -p _site
+          cp -r site/. _site/
+          cp docs/logo-animations.html _site/
+          touch _site/.nojekyll
+          du -sh _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

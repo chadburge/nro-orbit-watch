@@ -1,1731 +1,771 @@
 {
- "asof": "2026-11-15T17:54:23Z",
+ "asof": "2026-12-16T10:31:13Z",
  "items": [
   {
-   "id": "early-crisis-lessons-from-faa-s-ground-stop-whaet-went-right",
-   "title": "Early Crisis Lessons From FAA’s Ground Stop: Whaet Went Right And Wrong",
-   "source": "Forbes",
-   "date": "2026-11-15T17:45:22Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVmQtY3RnNjJxamFyTW4tVXBwRVVWc3NIcm1oUEJNWnI4WGdkQlVTWFk5Z3dUcnRSV3p3UVBxSDNPZENNOUF0ODA2UlpUUFVvNXVKYnkwZE90ZW5pZE56UzZHRVFCaG9XZ3dYajkzRU5hWEpJSXVEcUt0WEs1ZnV1SXRCbFI0WVU2RnZ3VGRuZDVOczJoMXFHT0xZRVoxYUMzR00wNV9sb18tSjVpSE1YMjdLMjFNTF81ZDZuWHFyTGF0ZXdF?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "days-after-faa-ground-stop-ripple-effects-are-still-causing-",
-   "title": "Days after FAA ground stop, ripple effects are still causing some flights to be delayed or canceled",
-   "source": "WZZM13.com",
-   "date": "2026-11-15T17:37:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTzVJSVlfS1pjRE1GMnA0Vy1iQWtSTXdXNjFxNkthdER4TDkwcm1QcDdyVmF4LWk4WG9xS2d1Nkl1UGUzVWIxQWpiOFlRWTNWYTlSV2pVNkZVX05xWmVZYWF4MnY4cDZ1RWcwNURONktMZHo5djMyMDJvcEFQcWk3VXcyZlEtbTVCcmV0ODZJdjBMdmNQRVFsc2FUWG5vVUNEQ1JRRFAxbDlzaU1SLUFPYU9TUWlSQl9Sd2oyUnpTZE8zMmVLQVBzMzB0RzJMZDcxV19IN1ZpWEU4eC1RU2pURmZjQ05WSG9rMWwxNGV5cXpUYzR0Qi1SYUNKa1ZIcFF5TEFFR0VEWlc4dw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-ground-stop-in-photos-how-stranded-travelers-passed-the-",
-   "title": "FAA ground stop in photos: How stranded travelers passed the time",
-   "source": "Yahoo",
-   "date": "2026-11-15T17:18:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2c4cHo2MGFpbDR4U3Uxc041ZlNaa2dCdVNOQjQtOGNTSHNpWk9ZbEliWEtVRkV6Nk9MMDRYYlQ2UHhEZXBVOWU5SDQ3THYxTlNNUzBfMzNKbmVtM1N3UlNRbjUybi1KNUhQV29hUU1Kd0ZRTi15UXEzMVNfZGJzcmlseFVpRnV4dEMwQ0tlbVg5WkZEa0R0ZnFiclo3MU1QeE15MHZidERJR3VuenRxaElrV0Y4Y3dv?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "texas-router-installed-by-l3harris-probed-in-faa-ground-stop",
-   "title": "Texas router installed by L3Harris probed in FAA ground stop investigation",
-   "source": "Dallas News",
-   "date": "2026-11-15T17:15:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ2g5c2ZMWmlfZERpdFRMV3AxcU13dHhPeUhJTVpEajJpbV9mSVh5OUUwaUQwdmFMV0hLVG43MTNDQWNPQmpJR1pMeFMwVEhhT0JDT3VoQ2dTMHBsWlVmY0lkY3RWRlNPU0ZQa1RFRjZ4OHdZbkYyNmRoWUtnM2pWMnlhTXJsdHd2RnRxT1NEVlloY2szWGpLR2lNNEFmakk?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-router-in-el-dorado-arkansas-at-center-of-investigation-",
-   "title": "FAA router in El Dorado, Arkansas at center of investigation behind nationwide ground stop communication issue",
-   "source": "THV11",
-   "date": "2026-11-15T17:15:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTEpEQVNjTzZQeTZheW14bTZsaVVzc3VJek50WEVLNVZ5b0lhWnVpMjgtTGhFcWFmUkk0ZFZ6OUYzTzdYcllaRHZKa3VNUTBqS004M3ZXc1BBV0NPcDRCbzhzZEZtOFlCNkZYUzFqb0pjVm5USHpBdWdfNXhsLVZ4dFFkOHI5NG1oc1QzbkJKWWtHQ0tTM2dvNFZLeGJqMlFCWC1sbzVpZkkxUURjbkJtSDlET2Z3WFVWUUNyRGxCRFJlLW90WHdzb0sybjF0MHhnT2t5cDA3NDlQTUo5VEJ4akEtNjNSWHpHSXMyVERkeXczWFE2cFJEZWszZG93Vy1DVVBuWkRKTks0djNSUlgwS3dUTC0?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "how-faa-ground-stop-actually-helped-utah-s-devon-dampier-cre",
-   "title": "How FAA ground stop actually helped Utah’s Devon Dampier, Creed Whittemore in ‘high school’ throwback",
-   "source": "Yahoo Sports",
-   "date": "2026-11-15T17:12:05Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTjdsUkxPNEpEajRNUFFyRFFJc3FILVQtc1BORmYzaldVd0NzZnRHeGZYSHlrNUxmUjlubjE5bV9SZXB5MTFSNHpQVHR3a2JsWTY2bkNkNWZSaXRGQUNYbVl5LUJFTEEyZ2pvTEVlTFJJbjhOYm90Z0NaeF9kWDBuTHdJRFlJZjQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "nationwide-aviation-ground-stop-originated-with-a-part-upgra",
-   "title": "Nationwide aviation ground stop originated with a part upgrade in El Dorado - The Arkansas Democrat-Gazette",
-   "source": "The Arkansas Democrat-Gazette",
-   "date": "2026-11-15T17:06:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGtvNl9zS1ZDM1ZPSXAxNHRWU0RDOVozR2ZfLUJQeTJYczRqSl9aTXY0NDlSbF91VUR0eUwwYkFVQzlHMUhWLUpNTjJEekNPS0dsVEpSTElYUC1CODZ5Y0xNZGtoVUxDejh3TGt5UldQREp1YU5ESjA2Y0VZOFJsaC1QdF9HenUwOVdoVG03WmVYRzBnMW1YS1NRNm1XWHc?oc=5",
-   "approved": false,
-   "why": "screened: \"Democrat\""
-  },
-  {
-   "id": "trump-blames-biden-for-faa-problems-in-first-comments-on-nat",
-   "title": "Trump blames Biden for FAA problems in first comments on nationwide ground stop",
-   "source": "The Washington Post",
-   "date": "2026-11-15T17:03:45Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU1l1ZzBrNkE5OGY3N1JoZXFIWmF6b0kxSlJUSVgzYVNlQmVJZ3NEMzY3MHNjdXpWNjZUbW9nOFlzYmVOR2FUajE0U0JfQVI4a1ppYVFZS1JOOThOai1KbWpmV3A5X1ZyZTVnRF80eklqWVR6azlTclVYYXZORUxlNVJvaGJkZWtCaGlkT0x5YjhDRW9vOFN6akhDdG9CQ2dXZF9HdE9ibmVaVWl5anVoc3RHMjQwUXVVUXZyNTdR?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "ground-stop-ripples-into-third-day-of-scrapped-flights",
-   "title": "Ground Stop Ripples Into Third Day of Scrapped Flights",
-   "source": "WSJ",
-   "date": "2026-11-15T17:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjFjQVRuZWdRSHJtRkZCS29FSTBmdEpjRWpCMGd1ak1hQjZhaW9XLTU0STZydXltMlBqRkVISno3dEJiYjJZTGI4dndKWXRpcGFNb0xpU1YwV1BicUFVRjFnY2ZVa2JqYlRsaXFIa1RSNnlDU2dsdlg4TzNqWm9yWHJtcS1ENXlFRHRQNGdtRWJZZmx3M19PN3dSYk5Nd3dUOEE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "trump-breaks-silence-about-faa-nationwide-ground-stop-blames",
-   "title": "Trump breaks silence about FAA nationwide ground stop, blames Biden administration",
-   "source": "CNBC",
-   "date": "2026-11-15T16:56:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb0JHamlpci1jZWNpaGxNeDgwXzlyd29tcWF2Rm1IVHNqUkZ0aGd4U2RxSlgtTG1wdENnek9sQm14cWlkRXFYdVJrV2cwT0dMcDUtUDFMMUVSQ2huRTNwR1pJYnNxaDNpZFNCNXhMWkI4ZkdaVm0zMnlHc1FtNEVhT2JrTmdQdjhwUnpwZ1JmdjRmOXBZZldEVTNuT1l2eFlPOEpj0gGoAUFVX3lxTE84M180RjBudmtFRjJVcEo0Z09maUxrR2FZUnVRUWJIcWhHMFQ0dEFkZWpYZjI2N3dWSlBqa1kwY3hIUmhkcUh1bjd0NERfdjdfSWUtallINmRvQzBVa0pfQWxvcW5GSWN6SHJJd1ptQjAzaldmUEswdE5fc1E4SVNHbnZ1YXhuanVqM05wX3VXRGpieVMwMFo2NWs3Z1dGU1VHVmZsQXN6aw?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "us-air-travel-disruptions-continue-into-third-day",
-   "title": "US air travel disruptions continue into third day",
-   "source": "Reuters",
-   "date": "2026-11-15T16:55:37Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSC1Vbm9ZWDVxQWFoSHk3aWN6WXpKVG1vNkRBWEktdnIzUGU0V0lfQWVySGZCNEROMDhHelRDVkhscDV2cm9qVXU4Ty1kYklOWi1hTXJ6b2JVc1ZSMk0tY3FBMGxzQ2M1aGpNbmZ5RC1JVVFqNXZtbFBtTFAxV0xQRkpBbXJmN2pQYjZpdkFIREpNMjF4NmVOVDRn?oc=5",
-   "approved": false,
-   "why": "no impact keyword"
-  },
-  {
-   "id": "faa-contractor-router-focus-of-investigation-into-air-traffi",
-   "title": "FAA contractor, router focus of investigation into air traffic halt",
-   "source": "USA Today",
-   "date": "2026-11-15T16:54:00Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYktXc2pkSzNUTVFvelkzMVRMUXJHVnFCV1lzVWtOMFFNMGpYVFZTZk5od3pwT2Zjbl9FYUVrU1JEVERsTEZ2NFhlSEZLRHhkWFNic00tbUFCVXl1X3RZSVZYYUlkb1hCZHg3VHlsQWkta2VOQ0p6WXNKWXVDV1pVcUhwTTh4bmd0MHdlamZTSHM2VFo5T2F0MS1sXzRPZw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "what-to-know-about-flights-after-the-us-nationwide-ground-st",
-   "title": "What to know about flights after the US nationwide ground stop",
-   "source": "AP News",
-   "date": "2026-11-15T16:54:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbllWRHp3cmxNbThYelRDekVJQjFlUGxCcjU3ckVtZ21RaUdwVnNxclNFdXZsOWFzRE5MSWlKUUoydGt6c3ItZ19xdVdVV2FMdGR1RFVHbldTZFEwNWtjMExHNTVEV0syck1ueGpPWlJOTVE3Q3EwYk1iaDhhdG1sZDlMWVRGbklqaDJnVFk2MmxaQQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "ground-stop-shows-we-have-to-get-off-old-network-transportat",
-   "title": "Ground stop shows \"we have to get off old network,\" Transportation Secretary Sean Duffy says",
-   "source": "CBS News",
-   "date": "2026-11-15T16:52:34Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGQ0SEYyY3cwZkpHaXdkdEZjVGlQbW1USE9RdWZkNTBzTk1ad3JRT19ONTlrXzVEZUR4bl9oTW9NcmE2Q1NsSWtoZkgxZDNwWVlBMVQ5RVZrT3czUkRYVFBfcDY5TjdMYU9UOG54YXJ3dnBwaFF0ZkprYXlDOWpLT1p2YU5rTUJTZlFtT1BSbGJ6dw?oc=5",
-   "approved": false,
-   "why": "screened: \"Transportation\""
-  },
-  {
-   "id": "faa-may-issue-another-ground-stop-in-houston-on-sunday-this-",
-   "title": "FAA may issue another ground stop in Houston on Sunday — this time due to weather",
-   "source": "Houston Chronicle",
-   "date": "2026-11-15T16:49:30Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaDNmNDV1dUNzUE9GTThaQWo3dm5ReFVUb2Uyei1EU1NKR3JadXpvYmZVZlNORmhmT3pGQ3F0OGxpUEs5a3dxa01LU3ppQ0VsSzRMVkNIbWhOck8zeHUwajYwbGF0RjFFZUI0YjJoYklFNm1ZZTJLYnNCT0dzSGJTZkxXUHROLTdZaEpDZkI2VzhSeXlpMm5vM3owWGM?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "transportation-secretary-duffy-says-arkansas-router-may-have",
-   "title": "Transportation Secretary Duffy says Arkansas router may have caused instability ahead of nationwide ground stop",
-   "source": "khbs",
-   "date": "2026-11-15T16:38:31Z",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOemxSbFRDZGFUTTZPbmxIUXJqRWxSRXdldXdqTkk0d0NqcWpRN3JxekI5MTJXQkZuektRTUxXQjdFajc5WTQwNUt1bUh5X0FxdUhXX19kQ01RU3ItSDk1WVNXYUY0LWQ1WThfb1pWdkc5VXRZSlhGT1RCS1pLUjNJRFVUYmV6V2wzdWFBQ2NzWC1tRXA2SDgxbGNqQ3VZN2dYRGxJS0pHV2ZsazdZTzJYUXdSZFI2SmR4QUk3X3FnTU4?oc=5",
-   "approved": false,
-   "why": "screened: \"Transportation\""
-  },
-  {
-   "id": "-it-s-a-very-big-inconvenience-central-georgia-travelers-fac",
-   "title": "'It's a very big inconvenience:' Central Georgia Travelers face delays at Macon Regional Airport after FAA ground stop",
-   "source": "13WMAZ",
-   "date": "2026-11-15T16:37:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaVpkcV9HQnk1eTR4RktNRHJqNjhMNDhvQm5HcFBjbHh6Z0lVeTN6UEVPNUJYRzBkUG4yMGFpLXJSenJ5cGQ5eUYtNW4zWHh6VW1xclVwOW9RSlM4aHRRVVg1cnNBbjBmV05jN2ltX0Yyd2pDYm9XTm04bUhtOUx4VnVhQW5KaTFWWDFvRl9GZUFsY0s2QnRkaVdXVnVBdXhBaFhJSkxoSE1WeFFfVWRIV3l1czVvaURXb0dyUjZTakU5TjRCU1dSVXc0blNxN0N1U3VNNEo4cS1RRi1YQWFvcEtFcnZFQWxzOTNwaEZWUQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "orlando-airport-60-flights-canceled-amid-faa-ground-stop-imp",
-   "title": "Orlando Airport: 60 flights canceled amid FAA ground stop impacts",
-   "source": "FOX 35 Orlando",
-   "date": "2026-11-15T16:28:25Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFpRUjFNOG9fdjlSM19EdElqVnRBLXNybEQ0elNuYWVOUkctV2xXSGUwVW5fcnhBV0ZYUElLYzA2am5paVNBNmtudnlQQXczYlRlbTdYQ29BaHFfYlY4dklEcmFSZWpJdlFrSTdWUm5kdUlDazVCY3VaMXFFVnByZXNiQnV5TU02b0JqWXg3T2wwcVhrWGczS0twREZfOFU?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "buttigieg-takes-swipe-at-trump-administration-amid-faa-fligh",
-   "title": "Buttigieg takes swipe at Trump administration amid FAA flight chaos",
-   "source": "Fox News",
-   "date": "2026-11-15T16:28:15Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR25SbzlIY3hUZUxScFVOYXUwamY1X0ZwaW9UTXR5Rm5hWjVfRy1kMzc0aDFFTEMyLUtITDMyU0syTUd2QmJKeTdOcXhiUWw3X1ZZVXJ4U0FRZzJHVjVGLTZJaU82OGgxUlNaTVN6eXVwUW5QNmRWZW85VENyUkR4RXdpLTEwTFNJaEctLXUwUmhUYnMtemZIWEYwMWp2QdIBowFBVV95cUxQRVBUSVVIX2J6Q1VKM1hneHRpX0hnSWZncWpsZjNRZFNnVzhLMklxX1FsUFZRd0tSVXE3UGd4cW0tX2YwWlBPV1BfQ25INWNVbi03QzB1ZjkwYTVIM0czV21uY1BrR2p1bE4zUXdzcUJ6UWRYeDJxZWMxMEpvSkw2TVNtMVQ5VGRtMzZVTVFDWUtDNXoxdVVzUUNzWVdVNUMwRmhN?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "college-football-ap-top-25-rankings-release-time-date-after-",
-   "title": "College football AP Top 25 rankings release time, date after FAA ground stop derailed Week 11",
-   "source": "Yahoo Sports",
-   "date": "2026-11-15T16:19:02Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkNqYTlVbU0zMWg4OEtGUnhoTk1hY0dqLVNIZlhkYWw1SFhheFRpRms3RE9qaklMVm1Xd0V5R05pRmNCejJFdmRheThGTWhqY2RjaGVWWVpGNDFEUjViYnJqZXBjU191T0RacHFFa2RXOFpJcmZYTWtrVndyeHdBag?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "sec-duffy-defends-trump-s-lack-of-public-comment-on-faa-grou",
-   "title": "Sec. Duffy defends Trump’s lack of public comment on FAA ground stop",
-   "source": "CNN",
-   "date": "2026-11-15T16:06:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1VsLUJteHYzV2VFVDNpZW9kdURSaUpDS3R1Y2V5M3dkck1rWnRlVzFzd2ZiX0NFZUEtX0RQdEM2bHdtQW93RUtZUHdsUUg1V2ZoenFlMEhqM0J0WnBudURlUlBSTV9jVjJscHVFZFdMcVI5RVE4REc3RkZvU0owZU9vNXF1NHJrMUxscjR6UHUyNDZwbTlmOEpLcjdpRmpIWmZGM09R?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "a-much-calmer-scene-at-logan-this-morning-but-there-are-some",
-   "title": "A much calmer scene at Logan this morning but there are some people still stuck at the airport following the FAA’s ground stop Friday night.",
-   "source": "Facebook",
-   "date": "2026-11-15T16:03:38Z",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlExZkJUblJkc0R0VmhwTHJxRGs2Rnh3aDBHWDVmLUg1LWd1eks3bXR0cmNyT0xZZWMxemxSUnNvTE1aTzNhTk5Zc2FRREZGMGNfOWV4UFdlcVE2cVZiWmtmalRMbHFwM3pzcmRMZTFkS3YtWG5yQ0tJcThRN01oU0M0OWw3Zk5sU0pZcUxQYmcwdTJmSGhHeHJ6cmphV3l5WFUzV2dUR0Q2RUxoSUZQSUM4VkhNRGh4ZjkwWmhKVUFTdHVDYWNwQ3ZzbWlkazVmU2tnN0s2QnpTdw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "how-a-router-problem-at-one-faa-site-led-to-a-nationwide-gro",
-   "title": "How a router problem at one FAA site led to a nationwide ground stop",
-   "source": "NBC News",
-   "date": "2026-11-15T16:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbkNfYXV2a09lOFBkY21uYXB2bEdodW5QbjFWRGhaaFpDanZJU0ZIUV9fTmowVkgtRE0zZVNsRnBnZDBRVXVoeGI4NVNyc3BMZG1sek01WXlPY2dna2RyRlV6aUp4QUVjSW0wcEhMWTRMb2pHZmctUFZBM1BTRUxwMlFjVlNKQ0tndXlWWFozT3Q1V1U3Z2ZCNk5nRnR6Zml0SW96ZQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-ground-stop-routers-in-texas-arkansas-being-tested-after",
-   "title": "FAA ground stop: Routers in Texas, Arkansas being tested after outage - FOX 4 News Dallas-Fort Worth",
-   "source": "FOX 4 News Dallas-Fort Worth",
-   "date": "2026-11-15T15:58:40Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEoyWVU3MDBIWG8wV0NUSnhVWS1PRnBmWTdEdU5Ob1NiOFR5bG9aX1VaVXNZRERzMG5FTUhmRFVUOGI2dnBtRUlrOFhZQ2xFamlJeHFDMGRwb1ptSmZfTXFqVmVVRjB5bmtMcDZrWlJvSWZmUU5FTWFxQmxxUE8zSDNnZVVaUE9IYjhoUVg0MF9VS2tlWERrWWln?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "-slowly-recovering-some-flights-still-impacted-at-tallahasse",
-   "title": "‘Slowly recovering’: Some flights still impacted at Tallahassee airport after FAA’s nationwide groundstop",
-   "source": "AZ Family",
-   "date": "2026-11-15T15:58:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQl9JSUJURDY5N3hNRm1ySlBEYnpiQU56a1UtWXdJajJ1d3A4QXYweTQ5eC1SWFRLaW9oSUpSbEthNWROVXRva1JTUXJnNDYtR3dISWotdHcyZzhvOVlDeUh1c3lkSnQ3S3NLdVR6ZFJFZ05DMFVhQjBSc0pGUGp0MFltZDM1cGJ3SlVTYkpqMk1zX0Z1b281cHNUZlVHcW9pampNQUFYT0dHdGREVzg0ZDBTMWxKR2RmdjhvampXZ2pRRFNEWFVLclNhVEt0bnFJODRyTVJYeEw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "upgrade-work-blamed-for-nationwide-flight-shutdown-duffy-say",
-   "title": "Upgrade Work Blamed for Nationwide Flight Shutdown, Duffy Says",
-   "source": "The New York Times",
-   "date": "2026-11-15T15:52:00Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeTRaYmRMM2tYYnJxcUpmYjNRQXpXdzd4Sjl0ZVNXNkRFWTBmTjJQUEFlVTdvWGNrN2FsVnotSnJXZ0RQbE13c1FjLWV6algtb3FmWTI1MGdqZ1d5Q1JFY3A0WnU1U2U1ZnFBRnFXQTVkRGY1eFBrSmZPSGlrd2RLdzA5NA?oc=5",
-   "approved": false,
-   "why": "screened: \"Shutdown\""
-  },
-  {
-   "id": "sean-duffy-reveals-when-airport-travel-delays-should-finally",
-   "title": "Sean Duffy reveals when airport travel delays should finally end after FAA's nationwide ground stop",
-   "source": "New York Post",
-   "date": "2026-11-15T15:52:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaEFBbXJXZnpXdUJ4ODFxTVdQQWlKSlJYY3l5MjZTcTFMU3dEeGJzYVZvNkVMVFFQcnJheFN4aGlEc0xuSE9ZSFp5WGZleTlGQW0xUE5vdUVVdUpXT0hjVmg1OVFlNDlZak0tMlVmMnVTSXIyRWxPUllsbEFMd0toRFVzWEc1TmZkTkJNVktDV3Q2M3pLUjE3Z003aE9VRm8teDhJNnptc3AwUV9IVnJvTHBqbzdKWXhxWWpCdFoySkp6eW5yM3EwUlAwOVVXOHpHQ2ZB?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-s-nationwide-ground-stop-shines-light-on-outdated-infras",
-   "title": "FAA's nationwide ground stop shines light on outdated infrastructure",
-   "source": "Fox News",
-   "date": "2026-11-15T15:50:50Z",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EYzdpQ2lKTC14Zm9yVFp2RllDNGw1NjlRZTRRM29lNnRyc1pCSENRY3FhMVRwa2ZWUjdFZjUzZHNBRVpMQWxOM3E1RzJMMzNlM3F3dW5R?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "router-maker-hpe-pushes-back-on-faa-ground-stop-blame-they-d",
-   "title": "Router Maker HPE Pushes Back on FAA Ground Stop Blame: ‘They Did Not Fail’",
-   "source": "Men's Journal",
-   "date": "2026-11-15T15:50:40Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDdNUmI4a2tvaWdZUEFjSEZ1WkU4Wnhrb2pyS2FUUnVzUEI3TE1qem1Ic2NwOGQ2TVo3VG1TTFlSbWpDeWkxa2I1QzlkWWI0a2daWFRnTkpyd01BU2VBV1pSYnQ1cnZwbFh0b1hlQ2N6aFZSVkhRbHFnZjFPMm1vcnU4V0ppVmM?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "travel-headaches-linger-into-sunday-at-phl-after-faa-ground-",
-   "title": "Travel headaches linger into Sunday at PHL after FAA ground stop",
-   "source": "CBS News",
-   "date": "2026-11-15T15:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTTBHNXo0aklOeFdQWFlxT1NnZVAteHo4RDBWZHZQcHdHc3g2R2h3SHFWRXozN3VycVJvRDRVR3o0MThpckI3X3RxcDVVajdacnhyRTd4Q0w2Nmh4UG5QV2xPZTNGdW9wbzducGdKUUpTR2FGNGlxTUVObTBzaW9fdzBVcFJVb3ZYd2xiRFFrTGxudkVRZ0N2RF83Wjlqamhxd3NjUUZVNHV4X3dE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "travelers-face-delays-at-bradley-airport-after-nationwide-fa",
-   "title": "Travelers face delays at Bradley Airport after nationwide FAA ground stop",
-   "source": "NBC Connecticut",
-   "date": "2026-11-15T15:37:54Z",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTHVGbk04dnltN3Jxa2JUQlExUkxqajlKSW5JRGZUUlRqckdEUVlYdDRkQ3lLLVFzM1ZXWmVLLWNhUlNLWDJmQ3NaY09XOFRVM01uOEFxdld3UTQwNXRtNmhhMG12bUpGQkoybjBsQlhtaHFVT0s1V2RyYnZGeXVtRWFGNUliMlFEeFphTGNJSVRKUFJCRDVUak43enBaMXNtcVFkV0hITm9QWThPNVlXcDQ4WTZYMmtzVVZEUS1MSFFIak5kaTFaT1FR0gHSAUFVX3lxTE5CaEZhallnME5SNkFyZXo5VG9ESWtxMDRLWTFaUGE3QVgtdlVET3dVRGxuTnJ5RWxMS2tSMHhkdkxmYy12Q21fQUFQM0lBRHRjeFVLUHV2YzJqVU1nN0xRVTlGWUZlS3hPd0FIR1dXdmtNSk9Lb2xjMTJqNTJuODhQcDNrWHN5THRmd0d3S3ZENVdLQ1AxY0tDS0dPazVwMnpsWnVyRWJnVm54UVpITWNyTFNmN2R5WW93Unc3NGZfclVPRDVISS04SVZiTUFjTVFZZw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "nfl-reshuffles-officiating-crews-for-week-10-including-doubl",
-   "title": "NFL reshuffles officiating crews for Week 10, including double duty for one crew due to FAA ground stop",
-   "source": "CBS Sports",
-   "date": "2026-11-15T15:32:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMG9zTG9VNlRUcDJDZXlYSWNReTNnTDRzSzhJZ2pQRTBZajFiTU9DUVlhN3dzWU5oOUQybm1lMU9KazBVX0tCcHZQaFVHdjNOYVpTUUVKc0RrSUw5Z1NOM3Z1YTA1Yi0xQUlUMFZIOXd3NmgzbFpCbTdiVjFSM3A0NzVQVEhhSm9hZUFabmtZVDZxb3M?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "snarled-newark-airport-plagued-by-40-more-cancellations-but-",
-   "title": "Snarled Newark airport plagued by 40 more cancellations. But ‘worst is behind us.’",
-   "source": "NJ.com",
-   "date": "2026-11-15T15:32:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmthc3IxRUJKQTlzdEZEcnNpMzJicUlZQ2k2WV80cGZQVnlmQ0hYU0FGTy1tZEo5dF9WLWZLeFdvQWpRZWVzZEc2TTJHNkZKN1JLbG01NE56OGJOUmprdFoyNDV5cnNkaGIzVEZmLW8yYTRfMGhKVlg4UGpWVG1yVmxTeG1EVWVBVUNiOW14elhpT1E0V3oxamRaNVlRc0FZRGFjbDdoT3JaYkNNckhERl9ITjBvZ9IBygFBVV95cUxOSUt6ZngyczZQTTBfUG4yUFdYVjZYYkR6NHpCbFBSbDFSSU1DNE43NkJFbUNKckpwajR3YzhmQVBiSFNqOVIzang5cWZ6akZSREw4X2VqMGswZ3FHTlBPMlVvbkhFZjdPZVcxQmswVXRKTFhsZnBKT2lmMXNhcENaZDlqNGVVMjRFUWdwbEJzeEFZWmxoT29ReFgyMWtOWHZTNjlVMVFwVjJTbWRrSVRjQkU5UENJbG1UQ2Rpby02R0FzN1J3elVzNXNR?oc=5",
-   "approved": false,
-   "why": "no impact keyword"
-  },
-  {
-   "id": "trump-breaks-silence-on-nationwide-ground-stop-and-demands-m",
-   "title": "Trump breaks silence on nationwide ground stop and demands more money from Congress",
-   "source": "AP News",
-   "date": "2026-11-15T15:31:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjU5a3ljR1FocjlKQnRVS21kY1kwR3R4bEZvdUc4VExhbnc2NjZrU0ZfRS1iMkoxcGthaUV4a19MTlNsR2JFMlFqZDN0Y1JiejlNWUFUWjAyWTl3RFNXX0ZvbkNmX0l1elhVZndMd3pQSlQtbk1RYzBMT2tmOTJuaTlwUm5FQmdRODFJQTk4OWV5MlpScVhhc1BEWWotS1E?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "faa-travel-at-socal-u-s-airports-expected-to-improve-by-late",
-   "title": "FAA: Travel at SoCal, U.S. Airports Expected to Improve by Late Sunday",
-   "source": "MyNewsLA.com",
-   "date": "2026-11-15T15:27:08Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2VfU0lvYUVVWWhmMGFKWHRPN25IV1JWOXlwNmZ5WVNUQ3NmSzAwTzdHbURycnNjdndPSVV0SFpZRWthMG5iWWdxaHZ6eXlxYzFjbU5xWTBKUy1lcTlzd1ZnYUtaT2hWOThZUVBBNHZKNUJoYjFWY0o0MjJFMXh4aEZIelYzLVVOM0ROQXp4QUlqMEdOSlNaSk5JQmxsSHc3QUJjdEpWcXNkdjFzTlZybGpNbVI?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-nationwide-ground-stop-leaves-thousands-of-travelers-scr",
-   "title": "FAA nationwide ground stop leaves thousands of travelers scrambling days later",
-   "source": "AZ Family",
-   "date": "2026-11-15T15:27:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRjNESkhqOU5LNnFTYS1aY3NsZHFEZ1VEaWlLbThtT2F3OEtjdVc4aWUyZWtsRFQwRkMwX3cwMnFSeHk2VDZYVWZrcGp1VGgxWDlDUDI1NGZvRGl5Zm9YcUE1Nm5Zd0JQU2hvWmNGU0NkN1BMQy1CWEVkdXRJN2dMLURXZzVXUGIxY3EwSEswbWtyc3VlUF9GRm1lbHZjdEJGQ0oxSzdRR2NtN0h0MjliSzIxak40VDlDTFE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "-snl-s-weekend-update-skewers-faa-ground-stop-jensen-huang-a",
-   "title": "'SNL's Weekend Update skewers FAA ground stop, Jensen Huang affairs, and more",
-   "source": "Mashable",
-   "date": "2026-11-15T15:17:41Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2xxUkg0MVpLRG9qWTFObkFQSzN3UEVTeUdVUjhmM2s0a2c0eFJDcm1LamlROG81VkRtSUlTNjRUVjJVTU92NlZXWWRpVVR1NFBXMURYZXc0c1ZPNm5TX25DLUpCV2s1RDRhdXhzWTRWZUlXRmxwVFA2ZmxzcWRNeWZGaw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "working-double-shifts-four-nfl-refs-to-officiate-2-games-due",
-   "title": "Working double shifts: Four NFL refs to officiate 2 games due to FAA ground stop",
-   "source": "ESPN",
-   "date": "2026-11-15T15:04:19Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWGZnZlVpUmhDRHpfcno5UUhYeU1Fa3h3b011TmdVN21MTlZ6eHkxMUE1OTdJYUV5RlVnVzcySnNnQndXWUd0TTFzbkFxTG04Y0J4ZjU1cVQ3NGtKOUJ3TnNuNHlRVmozd2lnSWR2Sm9zZjExM0ZPZGx0QWJ1X1NERE1Rbk53c3A2MGJubUJhM0FFOXVzcXc3Sm9DZFI?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "-snl-weekend-update-mocks-donald-trump-s-response-to-faa-gro",
-   "title": "‘SNL’ Weekend Update Mocks Donald Trump’s Response to FAA Ground Stop",
-   "source": "TV Insider",
-   "date": "2026-11-15T15:03:24Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQek94MmlvYTFJcDBxdUlWeGxVWERFWnk1MDRJZjVYcC1aQ0RVMFB3ZHhFYTFxMHRHb3J3YWZYU1gyNUlVNDBhMVJ2c0MzaEk3TnhhazBSLUl0SDUtTTV2Q0ZVQll6ek9ER29GS0RvaGVfQ3FjbFgtMTBNdVlLTGhDUUNGdktrVVNKV3ZaNGJXYkVoX1RpR24yQm95cTd6Zw?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "faa-ground-stop-latest-airline-advice-as-more-than-1-000-fli",
-   "title": "FAA Ground Stop: Latest Airline Advice As More Than 1,000 Flights Canceled",
-   "source": "Newsweek",
-   "date": "2026-11-15T15:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUmlpamoxSXV1ZFJlUUJNNFVTazVTQkQ1WmFmTENqUGE0LUxSMm5HZkEwOWJzWG1DWXFxaWhoaFJvMWYwQk5KX0NLUzh3VlBNU3dOQkZQeW5RZWVwNlhyYTlyRDBGZ3RhZUpVM3pDMW5aYnhwNExDeEs4WWRPUGlDVF9mSlF6Q19mOEltS1d4V2x4djI1b0ZV?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "what-we-know-about-the-us-ground-stop-and-what-to-do-if-your",
-   "title": "What we know about the US ground stop and what to do if your flight is affected",
-   "source": "BBC",
-   "date": "2026-11-15T14:57:15Z",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50Z1U4RXVta0MzWTJneGU2YzB5Wk1jdnl2T0E3OE9iZ1B2RVV2RUdNbFBXeVVEaEROZHZlWGZ1U1ByVEcxVldaQXBUMWVneTIwY2hxQkRoZDJfM3c?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "transportation-secretary-says-he-doesn-t-apologize-for-faa-s",
-   "title": "Transportation secretary says he doesn’t apologize for FAA’s nationwide ground stop",
-   "source": "NBC News",
-   "date": "2026-11-15T14:56:29Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa3RIWXBhc1Z1ZzBMWXZHTG5qYkx3dVh2VGFHbmdiMUNvbjFLM2hsaHNWNlZfdDlMZ0VmNERIVWRoekF0Y0gwLXA5ZmtjYkpvTkVwOFNvdERGSlRGZkZXNUpHS2NVWGlMM0dnSTZUSHJsSVJMSERUUlV4Wjg2eW1GX2kzQnVZTGJSSm1RWEJxODVkNGxpNG9RNUtOY1A3YWVKU3VoYS1MOTVkYnpoaFNDX3A0MmNZQ3lfSVlFV2ZBRGRHUDJzWlRHSEtUYw?oc=5",
-   "approved": false,
-   "why": "screened: \"Transportation\""
-  },
-  {
-   "id": "elon-musks-shares-pov-footage-of-starship-after-the-catch",
-   "title": "Elon Musks shares POV footage of Starship after the catch",
-   "source": "Mashable",
-   "date": "2026-11-15T14:56:16Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkdRTjhfOVVaRXJGcW9qNmhoQUdET19jT0dZU0RZb2d6SGJxWmlhS25jbjNibnl4eGdzb1A2U3RsVks0SXp2UVN6ZktKek1iWFJOLVlNdGt0LV9DbnB0RHJFVVU4d2pnQ2M4UnJyWlU0dVJWY2hRWWtPSmVGZUUyUHdHdUNlRGQ2dER0amln?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-contractor-investigating-routers-that-may-have-caused-gr",
-   "title": "FAA contractor investigating routers that may have caused ground stop",
-   "source": "NewsNation",
-   "date": "2026-11-15T14:53:35Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMm9ia3dxdE1LQ0xYb1gwSGdvVVMzR2ZRcXIyUnFmbzN3bVllanpvemZZQW9obXp4UGUwY0VkLVJPMHZWdDM5b05aTzdvZHBMaV84QjZHdEhLQkxJY29kVUNYSGVGZjc0RnFwenhQbFFoRkJzRUZhU053bXB6SDdOV2IxTUdTam0xdWZyTnVOTjVCVmdpWU4tR0J3?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-was-warned-about-disruptions-before-nationwide-ground-st",
-   "title": "FAA was warned about disruptions before nationwide ground stop halted flights",
-   "source": "Cleveland.com",
-   "date": "2026-11-15T14:53:00Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjhFRmRXSFlTSmNnRGFhLUN3dkpRak9WZF8wQ29HZWtoUElhOXc5T1VSUlZWTnpDTmZPWG5abkpRdTVQNkEyZm8zLTN0THMxZk1oR0FJbnlUT3MtQlZIdUxza0lyUHFLMHQwdFNRNWpKbUFnZzhYWXlLOVZiV0taR2JrMlVoNVdjaE1VcnJ5dC03MU1nZmZiampHYjZpQWN5OEpmUDdFMEplWEdLQVhxcld0Nm1QUlRKLVhCaWF30gHSAUFVX3lxTE01YlpLejNFcmkxOTRoQTZESVlXdlJyUWctQnpwVWxqMHRScGNKeGNjR1ZSX0NOVFRJVFJzb2FhYWcyNGVJLVJVa3dMRFAza29nWng4UDZkcEp4SEt0bWtVM2JnU2xJX1FSUTBJUDZCMS1pSk9LeUNlWUtzcE84V1FkOXN5U3psNVYwUkM0RGtteXlSeGtoenFqMG16Wnc0RUZ3dDktalBXZ3VBVTctY2RNSndGc1RsOWJQLWpFR1k0dURkZUpXUElFQ25ETWM3Z2ZPdw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "boston-logan-flights-restart-after-faa-orders-nationwide-gro",
-   "title": "Boston Logan flights restart after FAA orders nationwide ground stop",
-   "source": "WCVB",
-   "date": "2026-11-15T14:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JYWxKVlZzbjFNQmpKb0JTUUltUy1ETGJROHZLU1pMblJncmZublg2UE9qNVNSVXFTQWk2YW5nLXFYQmUzWDJLcGRzSWduTHFNS1FoRU5JcFI4OEF6NGs1cnl4MGNCVmc4YnNmTTFXR0pMZWh6MVpMbFpxQ01XSm8?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "nfl-shifts-referee-assignments-due-to-faa-ground-stop-fallou",
-   "title": "NFL shifts referee assignments due to FAA ground stop fallout",
-   "source": "Washington Times",
-   "date": "2026-11-15T14:39:57Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjNadTdHaVRRTTRHSlRuZFdnN05WUlJFcjZGcjg0T25JZDNBRmdfaUNyT2hDZ3g2R2lEWVFTNVA2TmZCejFxYnhNNy1iUVRsMjVXT2RjUVhoWURfVFRKNjMwc1dGSFVJSzg4SFAzMlZCYVREUU9hcXcyYTdydGtpYjFHNW9acWtOOUViT1ZUNlF5U1ZhMkpqT00xd3EtMmRNZHBpMm5uU2hXLXFx?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-says-air-travel-is-safe-as-airlines-clear-backlog-from-n",
-   "title": "FAA says air travel is safe as airlines clear backlog from nationwide ground stop",
-   "source": "Scripps News",
-   "date": "2026-11-15T14:37:14Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXROLTdKcjF6cUhJNW1YaUN2ZWxRdkdSUC10cy1NMEtrREdUSEVQdnp2ZmpVRDlBNHZDNTNmU0tqLXJaX0drN3hERG12dURDMjNOX3ppYlpBdzVEQUVna2FZN0g4bU90bXhkQjlRQzh5YUJCYmd2SnNheUpwZ29BdTRsUVBsOWpTVThKLVFJTlFFVG9laWNzS1R1OTdZbDhvT1FoNVdEQkNUWlRWYjNEMFhTWmtiNEsy?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "trump-calls-for-congress-to-fund-faa-after-ground-stop-airpo",
-   "title": "Trump calls for Congress to fund FAA after ground stop, airport snarls",
-   "source": "NewsNation",
-   "date": "2026-11-15T14:29:05Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFoweDMwRGF3TlBfVW9EeGpMdTNESUlaRlNVZW14eGxsNlRkWDZXMVhZRzZUOXUyZ2ZybjVGdXJibWlBeW9pU0lUQkh6eUJNaWtiZ3Vtd2FEbU1SQ21Rc2lpejNoei03UkZSU01hVWtxN3ZvbkNGTkphWVBZRGVPZ1NzeGVYMk9SZDZQR1cwbkhUZjDSAZgBQVVfeXFMTS1mTGNPSUNnTlhnUGJuUzNfak9kTHQwaHNzbGR5X1VPVkFaNnJ6QjM5XzloUC1qdFJsODg1UUZTNDlXZ0RBTHlZTFpwUlRhOS1HYzYwUEFkYzhsQ2ZvZjEzTHFheWc3SHVwV083QzdUU1cya013VGFWZm9EZkk1RTBvYkVLd3pJOWQyczFpcC1Cc3MzUHRHRTE?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "aptopix-spacex-starship-launch",
-   "title": "APTOPIX SpaceX Starship Launch",
-   "source": "dailyrecordnews.com",
-   "date": "2026-11-15T14:26:10Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORmdRWXN1QlVoRjBRc0RuR2xrWXd0c19rOEZyTDFCVGhaZkFwWGR3c0plcGdFSkNhT2lLbWhycHhnRElram1GV2dxWmtPQTAxMm5kOE8yamZ0WUlFbm16MzUxRlZxNmJLOUZUbmUwSHJoWXJyUE5wX2xFRmNNTGQ3b3JGVVJhV2VaUjRXNE5wV2w0Rm14eXgtSkNoZ2Fvc0YxSnFFWUg0ODFkUlBSeXI3d1FXNGJ4OVZXbDRkQXJtY2M4QjQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "deion-sanders-gf-karrueche-tran-faces-another-travel-nightma",
-   "title": "Deion Sanders’ GF Karrueche Tran Faces 'Another' Travel Nightmare Amid FAA Ground Stop",
-   "source": "Yahoo Sports",
-   "date": "2026-11-15T14:21:53Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3FZVDZ2azJPWkJUMGZlTFp3QzVDREdEWUlVMzFUSnhCTFV0dEtvTFVwRUR4WHdpVnZ0dHhGWERBTGliRUdiSi1ybENOeEM2bThlNk9WbVlsemVVZE5IejA5SkJldDhXMmN4Y0l1c3ZrRnN6Y0tsOFQxY05aVERiVlo0UlRDdnc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-s-nationwide-ground-stop-continuing-impact-on-travelers",
-   "title": "FAA’s nationwide ground stop continuing impact on travelers",
-   "source": "WWLP",
-   "date": "2026-11-15T14:15:23Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZnVYZzdqNzNaalpMX3FsUE51SEVXTkd5VDhBLUNnT1ZfMFJGekNPR2czbE5DLVFyRE1XbmlwZXZ3aVh3LUthUTRRRUNYWnhZYm9JZXExeHI0TC1aS0laa0hZWUNuR1JFZ3d5X1lhTktnS2xhYnJNdmZvNzFJS1BFdlRCUnRBYXhxUTR4RzdUSnc2bjNVQmlmaVd5bEVRd9IBowFBVV95cUxQQXJWRWVyN3dsekVaa3R2ZnZrbVZ0UWpOMmlUOF9MWkR1dmNOYW51M0wwcVpkT1I1M1lPTmdlMlBreUFtTU1QN3Q1ZTFfLWtyTmNBV1VNNkxQYjY3OGQ3ZHU3amZ1SUllNk0zQlY2aXJjTG00QkhLbFZoMHllMFk0ZkljUEpGcnZPOHpQRVlhWmxhZ0tfX1FuOE9XRER3OWt4dzAw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "-almost-magic-as-spacex-craft-caught-mid-air-why-it-matters",
-   "title": "‘Almost magic’ as SpaceX craft caught mid-air: Why it matters",
-   "source": "Al Jazeera",
-   "date": "2026-11-15T14:14:58Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFNid3VPdnB4UVFhY28wVVZ1dklCQXVfT21YRGZQZ3ZUU2tWeEJaVG5RazdTOVExeDlxV1BraDdCTDhWQUVldlYzN09sTTdtdDliSzg0SjNiSmhmVXd0d1JtRE1BRVJmQXZ3MnRPYXotTEhiNVlpc3lKM0twMGs4V1pCQUxFWFBZYW9seXBvNUN4RXNHYWkyNGhxcVBVZEM1UEHSAacBQVVfeXFMT0dNTVpzWnJqaEJ1N2lfbVZmYl9INXpua3k3SEJwZkt0RllKYm5lOWxJelRSNzh1OTI4SDVkVWxxSTNDdTVEVnRWWGJJZDBMUHVMdUd6Q1QxZy1DX29ZRFBqNDk1MkNuUjh4OVJrYmNjTlc1MjNLeF9nTnBBelZqcFo5VnFRQ29HT2pMc2MtUmNxVkh1U3RZeTBoNHJ3b3JuOHptN29IYk0?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-s-nationwide-ground-stop-continuing-impact-on-travelers",
-   "title": "FAA's nationwide ground stop continuing impact on travelers",
-   "source": "Yahoo",
-   "date": "2026-11-15T14:11:50Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2NBaWluZDBBTE0xb19FQk9HNFFXSVZKdnJQNHgzYXpJYmtDTTlJMVFHZnc5b2ZLbmNTaWNGdEZUc0s3elNaRzlLNGt2OG13eEdVRUszZllCZjYybV81RjVYN1FFZklXbU02UFJBT1NaNzlJcFVrbklqd1RSaUVkUEhEeVh3bFVlbE1YSUFQS3o?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "flights-pick-up-at-dtw-after-nationwide-ground-stop",
-   "title": "Flights pick up at DTW after nationwide ground stop",
-   "source": "Detroit Free Press",
-   "date": "2026-11-15T14:11:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOejVOOVBrQThPWWhrZmlxWHhBWkloaG1pWE96ZUw2YlZaZlhyak0xWHhEQlFpNWU2MkQ3Zk1VWE5RSl9ENG5BZkJrZEVPQmQtSlpPN0hhQlBPYWpVRmhTS0IwUnVrcDlTOW1RTjliWWlPNFAwX0xsYzROQVZLallMT3ZBZFdfUk1Ma0ZBdXNlYVl3OEhOTURaYWN2R1Y4cTBIcGo4bDNfemNaSEtFbWpFaDFQYk8ySlVmcDB3UFhqV3VqZw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "security-breaches-tarmac-collision-exacerbate-faa-ground-sto",
-   "title": "Security breaches, tarmac collision exacerbate FAA ground stop aftermath",
-   "source": "The Hill",
-   "date": "2026-11-15T14:10:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2VIQzlyNWxzZ1RSd3UtU1g2UzZvckV6S1pvbEtLSUVOT2lTclNaQjN1d2E3UHBUdEdsVmVreGF3LUV2RFZxamUtQjVMVE1lZEdQZ3pWV1lfQ1JUaDludFhOM3BVME5BSG5MZ0pEZ1pCU0FJT3MyN005ZTVaX1QtRDVWN05iTmR4MEpjZ001NkZrRUXSAZgBQVVfeXFMTy1ycTYtS3dHRUtHQVp5UnIwQmRJbGo0QmFoOWJQbEFQdzFWZlZjQVhiU3dPLWlTNWhwbjhqZy0zQThLcG9vd0ctUVpnekRMQ19iZTlNOUJaSE1tbFJCcnBxMXZtcUVRNURlWW55aUpRUmFIVC1VLXctWVY2NUR4UTJYUHRZel9YR0RkWG1KVzdCWm9qT3c2ekk?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-carries-out-first-ever-spaceship-capture",
-   "title": "SpaceX carries out first-ever spaceship capture",
-   "source": "DW.com",
-   "date": "2026-11-15T14:07:51Z",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVG5kQzFndkNIZlhDbmNHS05ZU3FRbjBFbHVOSzkzaDgtQzN5Yl9CWXZpNHpyM0xBZHV3SFdBMGpqZVlCQjhsVjU4T3VhMG1Eakd5T0p2MEotbWt6eng3TVV3bmFhUjlldmpWY1owOUxNa20tRER3N0ZpaGRPbmVBU09odDBPMDjSAYcBQVVfeXFMTWZZR0JnSHpMdGpsNzhDR3dlM1UyZHZHenVLODBlWFpHelN3dWZ4ZFc3QjI0cjhMdzBSNzRCdkhkZVNOVjlCUHV4TjM4dHlodTlLWFRUTEp0VTBDN0hXWjhxMTc0dloxakNFZnRZMzBESFhSN0lERFBZMGFSdVFZallsRUVzRjlF?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "travelers-at-mitchell-airport-still-face-delays-cancellation",
-   "title": "Travelers at Mitchell Airport still face delays, cancellations day after nationwide FAA ground stop",
-   "source": "TMJ4 News",
-   "date": "2026-11-15T14:06:34Z",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdGstMnNmZ180R2x5WFp0QlF3UFNDWm9OMmUyQkxrN3BaY051RkhDekhNd0RkVjROSkxKWEtuUGMydE9QSkpkM2VnN3pTanJ0aGFHRlU5TXVQYWV6WkI0TjR2cGZCR3hSMThuWmY4Zlh3TDM5VU5Xb2tOTVpqc3ltQUtIM2RZT2JZbTBURTFBYVV1SUpxNXo1NjRuQlNpQWYyMWg4MDJUR1p4Q0RxOWNWSGlDQWZFLXdVcldETktLTDJoYkFxOEdTOUVUQ3dhV0ZTM183VzhlZ3FYX2R2SHNXSktNcHdDaUdWTy1tM0E5N1h5WEJTYkVoVmFmNm5PZw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-nationwide-ground-stop-atc-outage-halts-all-us-departure",
-   "title": "FAA Nationwide Ground Stop: ATC Outage Halts All US Departures",
-   "source": "MiGFlug",
-   "date": "2026-11-15T14:04:47Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRURJZ0Z2MDM3WktsbkVuX0Y2Umx6SDBLMjhraVhDd1JybUlQRmJxdzNFN00xM3d4b3F4QmNNZVZNYi03NDJERG1HY0pSQnFPLU9nenJ5ejc0Ym9GX0lUU3ZLMGl4UFhoa2ZyWkxxTFVualdqOFl3X0hneXpEaXZ3OFp0MUlZU0l4S2tvek9mcEFmQnJrQUpNZ1pQSUZ5RFZE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "nasa-s-competition-model-2-0-cuts-mission-selection-from-35-",
-   "title": "NASA’s Competition Model 2.0 cuts mission selection from 35 months to 19.5 months",
-   "source": "Yahoo Tech",
-   "date": "2026-11-15T14:02:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPczJaa3ozTVZVSU1kUXo0Wk5wa01oTXhMbGNPWmc4M2FocDlHZXVGTkdQMG8tMUo1M3VLRVlpTmU3aU1KQXFrSjlIX2V0Zy1CODJYUXlMTGJrYVk4ekxIeWZjdVFzZnVOaTBJdnNtXzd6MDd2eW1wX0VpeUV6TUFIcDFLeWppZUxf?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "air-travel-expected-to-recover-sunday-following-ground-stop-",
-   "title": "Air travel expected to recover Sunday following ground stop as lawmakers debate next steps",
-   "source": "Gulf Coast News and Weather",
-   "date": "2026-11-15T13:27:00Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTNBY2hOaVd5VTVQTkd4UUlFQ2V6ejNlQU9XOWpEOTg4a01jbnJYZzlWcXg5d0xqN09ZOGYwMXFienNHOFk1YUY1R2dhM216dzFqUXpiZDZrMmRBVFBRWmpoMFV4d0puTDRvbmlFSktpUXpQTHFHR1E2R2hkM2hMa2ljVGhsMW5GTmdpRjJQMU9SRXhYTFUybWt1Rno?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-starship-from-orbit-for-the-first-time-here-s",
-   "title": "SpaceX Catches Starship From Orbit for the First Time. Here’s What It Means for Starlink’s Costs",
-   "source": "Yahoo Finance",
-   "date": "2026-11-15T13:21:24Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZUxEbmpFVnAzM3EzQVhTdGtoY1ZpUFZ4VlMyaW9Zc1BhTVZ4eUNVZ3NPdktMdTNVTVZxY2NMU3JQbktqVFlnR2Q5UVpQSktVM1pPcHJJR0ZRS1lscDNJZUhyd2piSTJ3ZnNfVG9PRExBSWt6X2hSbEt4M2QyMTBZMWx2NWVsQmhFYzgxaUttRFlCQTB2R3RuazhfNXdSM3JjYWc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "flight-delays-cancellations-persist-as-airlines-recover-from",
-   "title": "Flight Delays, Cancellations Persist as Airlines Recover From FAA Ground Stop",
-   "source": "Travel Pulse",
-   "date": "2026-11-15T13:05:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSm5zMmVTU0pSSnZ5VzkwU0FTdGhBU0ZJcHNNeWZ1VGUtMkl0S3ZWNlRqNDZmRXpESXUwZHhOQWI4NzB6VThpQVZWeXZyTy0wSFcwNE84R0x2VVFsYTBSWGVRQVdIQXRHUUphMHlyaXlDNEJqNXFmUTBCanNkd3FKQXZLR2ZjSVdZU2NGVGR0bmozREE1RHhvcTkzaTRRWTVXSFEyNDZ5dkhQS2xnRXd4X05hZXNFUEVoeXhUT0x2VFpvVWlzX3c?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-ground-stop-lifted-nyc-airports-facing-another-day-of-de",
-   "title": "FAA ground stop lifted: NYC-airports facing another day of delays, cancellations after communication issue",
-   "source": "ABC7 New York",
-   "date": "2026-11-15T13:04:01Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzZORC1ZSjF2Z1NIRzE4Vk50ZEtPY2ZtTW5xODY2dDBUX0lyLW5iN1JJZ1l6cGc5TGwzRmkxUkplZzloNlNsYmtWMmdlVmFUbTRMN3BrRGlPTkZxOU5kYUJGOFhVbHdmM2VISGQ0Z1NvRjBMRU5WZkg0VnBIMVFzOFlXcS1WZW1PTE5JNWJ2MWV6OXU0aUlVRjM4a2dkLVAzX3N0Y3B6WDJnZjFfZ1hyVTRKaUlENG9qUkZXc2x3N19jb05WM0piNNIBzgFBVV95cUxOYXlzQkVINkk3clVUN3NVWmVxdWdHOGNsQVQ3OGtNWWRBRTlWejRZRmFsclR6a19xTmRuckMtNHgxelVRc2FoS21hX1NxN2lZbU9JMllkZE53UkRFYTFTZmpuQlFmSTg3WW9jdU9yWHNKeGl1cjQzVGZlYlZBdmVITnBRN0hSeVpsYzNPdmNPNTV4T1VNZ2pVZ19INlNFb1N6WVpsTkNOS2gwNXFxZm9ISGxibU14V1JTUDZpVzZ5TUVXeTNrcUpYRi1TWG5qdw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-starship-makes-first-pinpoint-landing-at-launch-pad-i",
-   "title": "SpaceX Starship makes first pinpoint landing at launch pad in Texas",
-   "source": "WBIR",
-   "date": "2026-11-15T13:01:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1R1Y1FKeHpacUxTUW12ZzlQX2xCRFo0dThOLWlLeFlTUGdYTG5xN2xJME5iaGlHeHBrU2RMcWFyc0lHaEk3WVl0R0RNUEg3TUh4aFM4NVlEb3Z6Q3MwRUllZnFUUXItU3BuX0ZZdjN2WHRaOUp2LVNOd2tkbnN6UGZGeUZ2OXoyemhDWjJ5OVgxbUc3ajAzNU1EZW1WeXVHWEwyaExUaWZDd3B5bDVjd2d5M3BVQlpDMWU3RHZ3YUdMdmRJR1d1UklqYW5paW9jUV90d2hhY2MtQUdfOWRrcXJ3?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-starship-makes-first-ever-landing-in-mechazilla-launc",
-   "title": "SpaceX Starship makes first-ever landing in Mechazilla launch tower arms",
-   "source": "AzerNews",
-   "date": "2026-11-15T13:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5POEJqMTdLYUxPYl9pQ2tvV3hNUlJ0VE05UGZ5d1NLM19pQmw5dTJxaERLSFFVeEdwUzF5eU5VY0l6OVo1YWRZQmdDUkR3RUthN0VwZQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "-we-slept-here-flight-delays-linger-as-airlines-scramble-to-",
-   "title": "'We slept here.' Flight delays linger as airlines scramble to recover from ground stop",
-   "source": "CNBC",
-   "date": "2026-11-15T12:51:28Z",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KY3UzNERyMENfeU5QQ3QzLWZTVE9XSjBHV2Rfa3dVSk45TzdNWDk2NFVMREpKX0pPV1pncHM1cGllOFVGVnFSNC1zSUVSYzE4Nlk5RnY2V01FakFvYXh1eDdzLVo2UWhLVzhoYkhYbEZEaGNX0gF6QVVfeXFMT1dlM0JZU3FFdmk4ZG1mdDIwR3R2TElLYlJtQllqT1BKZHBta2FjTVE4MUtqejE3REkwZnB2d2VGSVg0UzAyRDdINUJ5bERMXzF0ZFBYVXhFYWlVWGZjNzVNdWd2MzdKeGZzRnFNM1NPNUZIV3MyT3hwTGc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "viral-video-showed-travelers-sleeping-after-faa-ground-stop-",
-   "title": "Viral video showed travelers sleeping after FAA ground stop. Was it real?",
-   "source": "Cleveland.com",
-   "date": "2026-11-15T12:50:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY3dhUDBfOG9YNFJ3MU5VT1VsZS1VeHMxc2pHUFhwZEdMNE82dkxJODAtbldMSFgzYUl2NnRpSmxmZ0YzQWk1dmhFTDlKWVZJcU5wR2dWVlZUc2dWamhPMzNCQWFYTG9hdzRmZGFaRzFHQ1A2VlJjQTdweGNhMjgzNzQtX2FiaXQ2RWNGWTgyd0FHOEFWVWVjc2xhZjNJTnhMMnRBZlZYQXNWNktMVEZDR1phVWhmUdIBygFBVV95cUxPTG9iQU9CRUhTT3lETzFiYmIzRUxIZjVCZC0tNWtEczlRblVaQWhaekFqVVZvaG1MYmM1V2hMYVZzbkN5ajFCMzZrZjBKR3FSVG15TGwxWk5ya3ItdVJyd3NCTW9sZ0dpRl9GQ0JtaFBKS0hGYnZkZDVETG9SYXV0TFV2ZmQxNXB3eDY3Y0xBRzl5eG9aWE5vRy1Pb1M5eXNZV0xmeWlZQ1B6WEZYOFk4U2s4cGs4TmZOX1kxa0d0UGtiVGoxWUFTVGNn?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "ny-gov-hochul-calls-for-sean-duffy-to-resign-after-faa-groun",
-   "title": "NY Gov. Hochul calls for Sean Duffy to resign after FAA ground stop",
-   "source": "Democrat and Chronicle",
-   "date": "2026-11-15T12:39:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYXFhdDFYbVNZTS0tekl5NlpSNVBZTzYtZFdVY2pLYWEwc0hwTWQ0QkdFSC1wV1dQbmE0VWxNYjhUR2wzby1EeUIwNEJpWU9nX09kZk9yUlcwdko5RFppQ01aWTNnd08tOEV6UVlNVnAzS1pHMV9ISi1SdTZhMHNwcm9YNDhOb0xXYUhMbURWLWh5dS1zZGJPM29jSHVMeFN3NHNwUHhBLUVEa25IRHJ2dzFDbk10a2VXZEE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-returns-to-launch-pad-from-orbit-video",
-   "title": "SpaceX’s Starship returns to launch pad from orbit – video",
-   "source": "The Guardian",
-   "date": "2026-11-15T12:38:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOGRsbVBwbWYtZ08ybGpPYnI1dXM0UWk1N0l4RlhteWtaaHIxSWh6NmJnTnkxTndkVEhmQ2dwN1E2YUN3Skw5ZjVTRzFVejBTU1g3cEtKSTVsR0M1RERNS0NwbmpDX1M4a1YzdEFwbFNUdUNsUEo1TV9BRC0yNk5LNmR2bjdvMFZWQTRkbkYxR3Y0X01JSlcwYjZ3?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-says-air-travel-should-be-back-to-normal-sunday-after-na",
-   "title": "FAA says air travel should be back to normal Sunday after nationwide ground stop",
-   "source": "Fox News",
-   "date": "2026-11-15T12:36:46Z",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT3A3aXhZbGNLdV9qZjdabkg4YjFobVY3Nk05aDdmSHhHajdBRTI2UGRTLXdiWUZxZldHbWdLUkl0QUhFeHVsdVR4MmdSdVZ5SmVyV1BvZmdrZTRsdTNlbVJtOHRyemlmV2xIRG5XSXNFeDRjS0sycEE0QU1WZzJtTGoxekF5dU5aRmlIUlEyT2FwR3YwMHVmblVwV2NsaGc3S09oUUM4d9IBrAFBVV95cUxNaHpxLTZHcVc3VktRdmhfSjBTQmFCandsWWdGcDNvMlNOaWZMa0g4T3FGSExlNUFsMk5rTnMxSW1VYUM3akExcTJEcml5b0lvdjJxaF9RZnBWaTFwR29mYXlkYThsTG10ZkFhaWJvWENVdl91ZTdNUzVFa0ZSa01kd01pckhQT1JjTHJpa0NtaExFOHh0UFUzMWstVW9lODRtNGRIUG9BamVnVHo5?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "south-florida-family-stranded-in-puerto-rico-after-faa-groun",
-   "title": "South Florida family stranded in Puerto Rico after FAA ground stop",
-   "source": "CBS News",
-   "date": "2026-11-15T12:32:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb0kyVkFNazZpVUk1SUtteWxyVG40MEh0bnJnX2QwTGJBVzgwa3hnZFN4YnZ3V0RLQko3aHV5UHFLOHhsdTV3VXNIaGdhbnhGcHFsQVdXOTVXUkptMmtDZGZBeVptQTZZT1NsTlBoTUhDdl9qMHRaZmp5aWUzQlA2ak9RTUlvZloyWkxCTHd3SHNYdGcxWEl1WTN4a3lKeGtHeGJrZWN3?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-reveals-cause-of-nationwide-ground-stop-as-flight-disrup",
-   "title": "FAA reveals cause of nationwide ground stop as flight disruptions continue",
-   "source": "CBS News",
-   "date": "2026-11-15T12:29:00Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVNwSzZSdFIxdHZ5SllKcUxrWFpZd05fcWVZNFp2RFR0RFBSRkcyeFdQMmVjbHZxb0RIT3FWODNLOUhUYmNTUjhlN0dobXFDNHdnWFdfdkgzeU1laGFHR2NiNnBOb0ZVMllncm9TVDgwczJvQm5QSWpwT1Nmdi01dENZTjByaC15ZmxaWEhHN3NaaDJ4QWJLY0E2bU9fZS1aMUhTczZqbXdiR2d0ektmVg?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-successfully-captured-by-the-launch-tower-",
-   "title": "SpaceX’s Starship successfully captured by the launch tower arms",
-   "source": "Global Times",
-   "date": "2026-11-15T12:28:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZdFdDcXB4QTk2bUdEUG1lb1RlX1JiZUg0V3RaWjJMZmhrbXFXTWxLaTFZZWx4dlN1MlQ4Si14ZTg2bU8zU0luMXp4Q21GZFBGekNkeDl1YzYxbXJKalBDWUhR?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "watch-faa-ground-stop-clips",
-   "title": "Watch FAA Ground Stop Clips",
-   "source": "FOX One",
-   "date": "2026-11-15T12:26:55Z",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZRUYtTlQ3aGFWY0hZaGNVa3p6QWtmbkdHaXZtd041Y2lsc0FaVnNrS3ZuWGhfUUxjMG81dk55MnVRWVp6d25zMWVleFpfWm9wLUltN2Q2WDNzVUtjYnVwQzFiNmFqTmVyeloxU25MRm5iallJSDZQTHJuVQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-returns-to-launch-pad-from-orbit-for-first",
-   "title": "SpaceX’s Starship returns to launch pad from orbit for first time",
-   "source": "The Independent",
-   "date": "2026-11-15T12:05:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWJGYjMxQi1wSGRvWXpWUnN2WDRKVFowQmRVWUM2ODdkenJRNHlfVmExQVBQZlhuZFdaMkk1RWFsZXA2ZjZYd0JadDFZc3hKVTFDakdGQWFpT3VyVDQ3bnR3MWdIVmdWbjNLNUJsNVp0V0tmYVZyalpnYmxhM3F0NjZlck5YSW5uTEhCQ2NVTTFiQQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "nationwide-faa-ground-stop-updates-air-travel-improvement-fo",
-   "title": "Nationwide FAA ground stop updates: Air travel improvement for travelers at Chicago Midway, O'Hare with 100+ flight, cancellations",
-   "source": "ABC7 Chicago",
-   "date": "2026-11-15T12:02:51Z",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSzNKYThTNWtRckJpRWtDT010WjFYOFNCdzlhMThucE52cnpDQzRoQlRtWHZNTGhXNjhGekhhdVBoLXQxLW5yS0xsZHQ1am1vU3NsMlJwcDk0Yktlb2ZPdzRYS0NnLUVkTWV1SzBSZF80SzlTWkFCb0F1Y1dmY1V4M0REcllZZWZweVBZaHNIMlRxRU8tSUZIaVBSUUNjaFRVWldlZUFZaHNDZ2F0cHlzMEVSak1Qd2t3ejZLalNUNGRYWFdFYjB0di1fZUtyUE5VcUVyUGxOd0FONXVPS1I5Mi1RQ01hSknSAewBQVVfeXFMTXJQSnEtWU5IZzRUOGZ1ejVMQ2ZSYUdyTFRXc3BlM2VFLUxBQ2xqbm5wMEpwUV9URzNsa09BRU9icU0yajlQSXhkdXZJdzhDVlpxU293SWNWNmtFVEN1UG5YNGZpT1prT0hQSHljbEZwSndnZC1RWUsxM24wM1EyekNCendsQXB2ZGloX2NSN0dkNWJWVUZqSW0xZ2syTkk3azZ1c1REX2JGMTlGQUlfUnZ2UlFDSUt3Y0FhUWprd1NCZWo4X3FkWXY4allzTnRGcFdYUmFFMmFiQVJzakRnMEVscjMwQ21RcklfQ2Q?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-achieves-another-historic-first",
-   "title": "SpaceX achieves another historic first",
-   "source": "The Economist",
-   "date": "2026-11-15T11:33:37Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1ZrSG9jcU9OamNRSTQ2ZFNrOU04NlhMSm1QczdrdlhNTzJUaDE1WnAwVHVCbmJudVlMVUxKRXV1T1dGUXhfZXBvaUNnTjZWRXlWd2h4TERSUTJuM3pzcGo1VVdNMlctX2N4OHBCZFlsdXh5TDBfbnBOZmNZNm9IdzNkQWlVVHVaMWMzdlZOWjdZY0thSW5YT256c0E3RXc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "what-s-next-for-spacex-s-starship-after-epic-flight-15-chops",
-   "title": "What's next for SpaceX's Starship after epic Flight 15 chopsticks catch?",
-   "source": "Space",
-   "date": "2026-11-15T11:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeG54TUh4Wm5aVHNOSXVQYV85YUJuaHZ0V29nbWVDZ2JhVUs1a2R4aGhOZjZjS1hGX1JfSGtVcGtYczZDVTFhNEFIY2RRUHpsRWYxT3p6YmdGWlB4S0xIUGxGekdVaEZUd0NCZlFST0lwei1zbUNZa1VDSmZQOTZUQVhteFI0ODdoWXYxTWliNGYxRUZYamQwSkpEQzlta1F5eFVQZ2hVaUl1b0o0Y0NiVWFjcmpRUllQa0dqZmdjS2ltZ3NlM2dtSg?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-successfully-returns-starship-to-earth-after-its-firs",
-   "title": "SpaceX Successfully Returns Starship to Earth After Its First Orbital Mission",
-   "source": "Мілітарний",
-   "date": "2026-11-15T10:18:17Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekdpck9MdnBieUhtN2FORDFjUFJ6RUl1NHJnNlhJUldsdHJycWUxR2Q2ZGpWbWdsTFRmSldjMzRPVzRrclhTRFRBZE51Ym9LUzdBMnZGLUt6QXFJSWN5X0hQVHdpb2xIc0JBZGVlWGh4eFdLSFA1bEVKZEtIUXZneHRjbGxCZXpuT184MnlfNUhDc2hRRXlBclBPaHVjNk8tc1hSak5hY21OS1BaQ1E?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-starship-returning-from-orbit-caught-by-launch-pad-in",
-   "title": "SpaceX Starship returning from orbit caught by launch pad in dramatic first",
-   "source": "Yahoo",
-   "date": "2026-11-15T10:08:37Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkNCSmk0elczMXA0TTNRWExwYncxQ1RlYUlaYzkxSFp6NEl5U3dvZXFLSm5vVkZCdDNQMkFQR1NmeU9mN0xoa3dVOFdGdC1jRHFMZ1ZvdVN0RUx5S3U3S2kxN0NfdGRnN3M4d1ZjbVpCMFRyTjBkakgwaFdyUmpDUkVZb2FISmtBSElXZVN2LS0?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "video-watch-spacex-catches-starship-in-midair-on-return-to-l",
-   "title": "Video. Watch: SpaceX catches Starship in midair on return to launch tower",
-   "source": "Euronews.com",
-   "date": "2026-11-15T10:05:49Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVms5RU1feU9qbTBsamJ1MjZ6eExLeHBRY0tiRERJZGtGLWVKWFZ5b29EeXVReGFjR3J5cmEtMnhyQ3pqamVjRjhSenkxTlBfNnFJZU14REkxYTZ2X2VOLVhmR1ZLUnJwYzc0ZFZ4TzlTR3p4ejVpVmw0cUJCcHlVMlB1dFFLZGJhX09acjhmSGR6WnF5SDVoLVdhN2JvaEwwU0VKOXV3RnB4d28?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "microsoft-outlook-outage-and-faa-groundstop-show-dependence-",
-   "title": "Microsoft Outlook Outage and FAA Groundstop Show Dependence on Fragile Technology",
-   "source": "The New York Times",
-   "date": "2026-11-15T10:02:06Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlRxel9hZWtiTmd6OWV3OHRCZjhpUS1Obm1adXlGcWVnaDlRMi1mcmpuT2xlNUNxbXhJVnMxdXdFMmxnLUZIdFNkZk5uOU5NamEtSGxsMUktaGFlWXZ1Mk9BdmZveDZHcnk3LWVwdDNHeF9XcnUwZGFrelJCTlIwYjFYU1c5TGdTbmJmQ0RVXzNHdWM?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "starship-capture-thrills-space-fans-and-spacex-makes-spacefl",
-   "title": "Starship capture thrills space fans! And SpaceX makes spaceflight history (again)",
-   "source": "EarthSky",
-   "date": "2026-11-15T09:59:06Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTZ2cTlhM1gtMW1kcmVwOGt3Z2oxU2Rma3lXcV9ibFhFQ0d1a0hDU0xpMGFDNUhqZTBpdlBLLTI3WTdsY3RLb0xxRTBBdFpLYU1TNkxyLUZIcFZuekZ0YU9TUWJIMkZXZTk4cTljZ0owb2MwNEZmV0t1R2w1UlR1UkhMSjM5UlkzU2tvWUpOdkZuTENYV1dN?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-starship-returns-to-earth-in-dramatic-catch-by-launch",
-   "title": "SpaceX Starship returns to Earth in dramatic catch by launch pad arms, in photos",
-   "source": "CT Insider",
-   "date": "2026-11-15T09:46:54Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ01uMHN5a2otMGpKLUVEZ0tybXNRa2E5Sk5EZnNqVVNBWWVXT2dqRlQtaXlTLUNSa2FTMVB5VG1RQTlRc0FrNkp3SkJIZzlVYllVVGhxc3lsMURGdFh4amNPS1c1a3NDaU5zeVJ6VG9NV29ibmF0ek5rYlI1OURaaGc5UlNkRHJmZzBoNlBYVFRydGlSY3RvTllkeUE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-makes-rocketry-history-by-recapturing-massive-reusabl",
-   "title": "SpaceX makes rocketry history by recapturing massive reusable rocketship",
-   "source": "France 24",
-   "date": "2026-11-15T09:32:47Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNekdEUzQxSnp2UC1QTzFoZjBKQUxveFhzR2FPcXIxcjA3aEtHWTZtNXJWaU1kVmNzSG1lZnVfOW1DdXVWT25oUWRJZHhlSm1leWZzbTNIQUlqYXNWYzIyRHl0Mk1GYmpNRWJ6eWZZdHd2RG9EdXNzaF85VmdIbzlZTHRqRmJlaFVuN3pWTHFPZWtRZjNWdEhicmFHSkhmek9WU0E?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "what-forced-the-us-to-ground-all-planes-a-router-switch-we-n",
-   "title": "What forced the US to ground all planes? A router switch, we now know",
-   "source": "Al Jazeera",
-   "date": "2026-11-15T09:20:42Z",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3JsSXplR0tkbHNXWnB1TWlEZEFiTHRWaXNtWG54aUNRejRBdUtZb2xZNDg4VUhPOVB0VVBvUFNyODN1dFFLdFF3WUNtQ2pLMmlHcG8wUXhzYkRkSFBHT0hiZ0VfaGdsa1JCV0NiX0VxckozNVFPWEtTWjFfZFBmQ002U2Q2ODNRRUhZVFkzNVJzXzdZcmxEU2JSS0JvTW55RUVwRGtFTHR0dDZFZ2fSAbMBQVVfeXFMTkpzaTFRVmFaR3hVNUVkZkd6cmF0VmFJYnRhM29xUUdCLU0xZjhIc2tsaXpqWXk0emJOTzBmNllETGNIVGVCZ2Vvcng2SVhMc3FlMkg5ODBiZnhmZjlmS2t1U2c4UmtaaFBvSXZSSDIwcG1MeUFVTGdJbFM1eFMzLTJRX1M0Z2tRZ3RRRDdQb1JYa3FoUE96OEhUX0Q1aHNuMDRoQXpDVEJjclJxTUpzRVBuR28?oc=5",
-   "approved": false,
-   "why": "no impact keyword"
-  },
-  {
-   "id": "spacex-recovers-starship-upper-stage-at-texas-launch-tower-a",
-   "title": "SpaceX Recovers Starship Upper Stage at Texas Launch Tower After 15th Test Flight: how 19 outlets framed it",
-   "source": "NewsCord",
-   "date": "2026-11-15T08:39:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd29RZzlXZHFTdFR6Z002eHhLQXRBV1RlSW1kaV95SVhtNTNUZ3daQW1NMUJuVC1mdkhFVnpmbEVEQmZORThOZmZjOUFSR2tkTnVpX0drTFhZLWc5ZTlhamo2YnU2NkdSQ3JjenJFM0VNUmdZM0lEVWlpX1lMSzVNVzVid3QwR090SlRQMDJNRENzR1EwNzQ5b2laY3paWHdlejV4TnZBSXFJcUJwYXBTUUx1d2l6eDVkd1dJajFiT3pZOTJHcUlrMnBHMTdYa0hEU0xseHA5aE1ZV255REt6RURodjdmclFsU1E?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-part-of-its-starship-rocket-in-historic-first",
-   "title": "SpaceX catches part of its Starship rocket in historic first",
-   "source": "Euronews.com",
-   "date": "2026-11-15T08:32:33Z",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVzFjNDJpSFRBeWI4VHdIdkR3Z09NcGtFZERmYVMzVHNZNG1NTjI3eUNON3djRnpJVmhoYzdnRWZVY0FpcldnNGY3RFlvRDNuQVU4TUJEZnZ5T0NTWnVoSXNabUhtb29mS0JOeUVEWDBJU3duR2xSZU1Rb29wVmNMV1U3NkJuN2VYd25WYkhPNldMT1NZLV9sZWhjYms?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-successfully-returns-to-launch-tower-for-f",
-   "title": "SpaceX's Starship successfully returns to launch tower for first time",
-   "source": "CBC",
-   "date": "2026-11-15T08:01:09Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XZFRQeWJMN1N2SFZFMmhhZy05WkNIZU9odlZlVklVcnVLT1NzOWdDWlUxSmdSc0tBUkJQTXg5THRpaGFMZjE1NDlRVkdocWVDbkRYZFJNeC0wQQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-scripts-history-by-catching-starship-s-upper-stage-us",
-   "title": "SpaceX scripts history by catching Starship’s upper stage using launch tower for the first time",
-   "source": "Starlust.org",
-   "date": "2026-11-15T07:45:31Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVno1NHY2YU1jN0NVVTM1al9BdnhXa1hDd2FxbXZhUzduZjZFNDJZTDI0M3ljNjBVUUFINmtWTFpwRXRxZ2ZKUUNqQTExYXJFVW01LVJIMVR5NlZhbzlPV0ZUS29rd3VhbkpnUDdOREwzMDVveWlRUlhOV2RQUDNGdElmUUJ0bFdvT2E4MDMwUlQzY3NXa19DVjI2dWZGRzNmcHMtSHZuVXA2YmJvWEc1UUZ4TVRRNnM?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "company-blamed-for-triggering-faa-ground-stop-recently-opene",
-   "title": "Company Blamed for Triggering FAA Ground Stop, Recently Opened Rhode Island Facility",
-   "source": "Go Local Prov",
-   "date": "2026-11-15T07:30:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1I5RlE4ZXBGc2xkQUEtclQ3N3I4d1Iyd043N1ppT0NlTU1JdGcwU0V2VjZKd2EyX0ZtRXpQLTBJWGE0amthdzRLbDlJekppR3o5T2FhVWFmdkdVSG96aVhocHpGNEhmRmpoVFYxTk90TENvZm1NVGFQd1MwcG5XT3F1ZjcyNlhKN0wxU3puS1B3TU9IWTdBa28xd2ExZGxDZkhSa3Z5c04?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "travelers-stranded-after-faa-ground-stop-may-be-eligible-for",
-   "title": "Travelers stranded after FAA ground stop may be eligible for refunds, even on nonrefundable tickets",
-   "source": "KCRA",
-   "date": "2026-11-15T07:27:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV2prZDNnVnZIUzRET3dFMWJmVG9vU1JvTE1qSWFJN0N2QW11MEdWTEZ0aXVBc0hnQlVEZ2kxTUJVTlNkcm9jaEVoSmtSaVNXTjNRWDR6SzI4c0RSZVZSeWYxVmFBRlRBcGtpVWhfeEhmc01yTG5EVVloRm9PUHZVVEZvbFB6bHNJNmZoNkFtYTBhNlVFLWgxWGs4a2xOU2FFOGxzWVRZekxWSnctb3UzRlRBTVhPNmg1TGxpZUdfdEpjWlVOTUVqMTBxQ1dBZWpvTnc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-returning-starship-in-launch-tower-arms-after",
-   "title": "SpaceX Catches Returning Starship In Launch Tower Arms After Orbital Flight",
-   "source": "i24NEWS",
-   "date": "2026-11-15T05:33:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObnhGdWVvcDJ5eEQ5ZFRyTUFEaVo0VElUc08wNnRYc2xta3NUMUxkZ1NfakEyODBLU3RXUlVQcWFzY093RmJUdUtyYXB2QXJvWXB5bE1KRUVkX2tTa2k5dTVacDZUcVZ1UzZfWDV3bXpDN09aWE52di1ITjdpWG9ydlU3TkIxRVNncUFLeS14b0xaMmVGck82bUY3bGR3UmxzZk5qM19xdjc4Y3JXb2NlbUhxMDB5LWk1dktKX1RHMUVfeDNxdkItU3NIQkJQN2M?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-completes-first-starship-catch-after-22-hour-mission",
-   "title": "SpaceX completes first Starship catch after 22-hour mission",
-   "source": "Israel Hayom",
-   "date": "2026-11-15T05:00:47Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1U3Q0tGblpkeWJiZFlEU2xmSHVEd244bEhsVEVFWV9rWmJaai1QQmIzRUxVZHBLaUhOck1SSF9JbFJ6azlxcFltdl9PV2tQR1V3WTdkaGRwNDZyU3cyNjRYNDJEa090dTNBSUx4YXI5LTBIbWYzOWpqcE5nUlhtMjJGMjhvdXdDYUpr?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-was-warned-for-years-about-repair-risks-leading-to-natio",
-   "title": "FAA was warned for years about repair risks leading to nationwide ground stop",
-   "source": "The Washington Post",
-   "date": "2026-11-15T04:37:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdGhEX0dMOEdKd2dQcXJYV1NJVnZKeUFMTlMyRmVMWXFkZHhaU3hDR0NCM201VTZQRXc0QXNERjdBdGdyX3ZXU3ZlbU42WjR4MW5qLWh1WGtCdk9UVXdlaUlQMTJkS1FuWHhDcUt0MlNmQlRRYTdDSTh0Z3I0RTAwaGlYdzByVG05WE1uZjdyeWhiQlYtRmRRSkwtOVR0WS14X1VOZ25JZzVHMFFJNEhMUW9YWWtKVTM3cG5McHJDbjJGWWFfMTZV?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-returns-from-orbit-and-is-captured-by-laun",
-   "title": "SpaceX’s Starship Returns From Orbit and Is Captured by Launch Pad Arms in a Dramatic First",
-   "source": "Broadband Breakfast",
-   "date": "2026-11-15T04:11:51Z",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTE9IXzNkYmxSQWhWNjNNLTJORnVYTm92T2U5N3hPWS04T080cm9SWDBsdDlnYXZBTmZPbnFhNEdzR2R4MDUxeVZxdWlKMVh1THVERGxhRjRhaVhkU3oyTXRhSjZvcnhFQTZCSjRzSFFBTXlhdUViZ1oyN0g1SkpzTW5XSmYyQV9ONDhWRkQ1RHRvd1ZvWl9GOUE1RlNWem16THdWNU9rSVBzT3JfMGw1ZW9TNmxXa1NEUmVjbkZidw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-has-brought-starship-back-from-orbit-using-the-launch",
-   "title": "SpaceX has brought Starship back from orbit using the launch tower for the first time",
-   "source": "UkrMedia News",
-   "date": "2026-11-15T03:56:01Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNHhZRXYwRmFFaEVVdDY0VEJLTXdVNTA1c0dMUDRIdnJwakdwNHF0WWV2aVZnbEdjcW9LV0s0Z2k4LVgzNDhPa3Zyb0J6UHZ5NGR1dkNuWm5yY1VENmZUbXJScDR2U21WaF8tWXVoY2ZzTlp1Y0ZCWmNYVzlreW11VV9feE5qWEd4Sm9Iaw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "nebraska-airports-continue-to-feel-impact-from-friday-faa-gr",
-   "title": "Nebraska airports continue to feel impact from Friday FAA ground stop",
-   "source": "WOWT",
-   "date": "2026-11-15T03:48:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQlVuYkNueV85cmVMY3JSRW4wc0JRV2lHeWR2cUxrY0MzZzEzNVlHTUVNQWpCTFloTXBkemVIenY4UjlGSUwyODExR0VyS0lKU1gxMkM3a1JiTFNhc0wycDlCcHRfQzVDTEJocFRHYm8wdWRlQ2FUQ2tfZW9Ya1FRUjNteTZjRzJaWVhZcVVUZExNVzBpMVVVTTRR?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "a-timeline-of-trump-administration-s-response-to-faa-ground-",
-   "title": "A timeline of Trump administration's response to FAA ground stop",
-   "source": "CBS News",
-   "date": "2026-11-15T03:16:17Z",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00ZGwtdldoc3hySUwwbUZMbXlHSFRmYS1lU3IwZ3htek4zMmZVd21ESmszZnQ3RDU3clJUS0xCNEh4d0ZQNURUUElaUnQxMXZEcVZYT21IMEd6RTBEdE9fQnhnYnBqTFNsa2llQzE3b0tWXzRX?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "us-sports-scramble-back-to-normal-after-faa-ground-stop-upen",
-   "title": "US sports scramble back to normal after FAA ground stop upends team travel",
-   "source": "AP News",
-   "date": "2026-11-15T03:11:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ2hrakxhMzlfQThwbHlQeEFSMklLYk5Ed3dyV0xGRGEzVlQ2bUR2aW5neWpWXzVEenM2aDkwTEVvRkNKWkNNSmxkd0JMdkEtU3RRZkw4TGpHZHFoc0xBX2FtU2l2UndDR2tDR0JKS2RSVXFtNUpIcFdDUjh0LUNoU1BOd003N1lzTUE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "hear-how-the-faa-s-ground-stop-unfolded",
-   "title": "Hear How the FAA’s Ground Stop Unfolded",
-   "source": "WSJ",
-   "date": "2026-11-15T02:53:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEdBQ3Q1OTc0SElUanJtb20yaS1YS3NVQVBndWZFVVhZTVpUN19LV0dlbm9rLURjOVJXR1I5WnhOQkN3VXlrUWxQV3JHSUp2SHVfM2Q5OWFCMFA4V2hHVTZJUWp0NWNYYWpBRDVMRGFGblJjTWx4WEFvWHNFX0hwMF9ENTJEZkRGUnZnZWxB?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "us-air-travel-should-normalize-sunday-after-ground-stop-trig",
-   "title": "US air travel should normalize Sunday after ground stop triggers mass cancellations, FAA says",
-   "source": "AP News",
-   "date": "2026-11-15T02:40:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQzlDRHBLSTNHTHRtbnpudnNXdXZpYnpEQ1hhLVNrU3ZRM0xRNm9NcUx2NjRIVFVOQVJKWXZGZzZCZ0hTcEdjd1ppTkFIelBlc282aU05SS1YYU45WTNwRUx1RzBCX3hwNW9Ed20wQ1JmQ3hHVmFSUktDSjM1eklkYTFPN3FkWUR0V1pUSjRIMHk3MjJjX0VrSm8zaFJ6a2paSnRwNzVrQlZpZw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "sfo-still-recovering-after-faa-ground-stop-leaving-travelers",
-   "title": "SFO still recovering after FAA ground stop, leaving travelers stranded and frustrated",
-   "source": "ABC7 Bay Area",
-   "date": "2026-11-15T02:37:52Z",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGxwRThSSHRnVkVRamk4ZmpHV2dXTVhXeFlDcU8zRHA4RVNKQ0FxaEhsWExsZVRoWEZQUjJpLUpUSTFlbzYxQ3VvbUJEZ2xjN2pEVDlqX3lqUDdkYWpHVzRzY2o3RUk0d1hORkliMGR6a1VGaFB2OF9kY0Fadkc0NGJSUGQ3bk56VVB6QngxMzRGTTNuMmdiTlBpTnREQjd2QVBtZmlxOFhXaUtaTFphMjNPYVhrdWpyYXEzT2ZYNXBZbl96SmxjdlJXWVhoSUd0N2Ew?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-starship-for-the-first-time-after-launch-from",
-   "title": "SpaceX catches Starship for the first time after launch from Texas",
+   "id": "upcoming-starship-launch-from-texas-could-be-spacex-s-last-b",
+   "title": "Upcoming Starship launch from Texas could be SpaceX's last before Florida debut",
    "source": "Florida Today",
-   "date": "2026-11-15T02:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaGNFUVA1VFZvME5ITTYtMVVUcS1KVzdueXZwUld4anZ2RXdBSHBlUTJxUWljY1FqYi00cGN2TE5HaXBrVlFkdkxKRXE4aEk0QWY1S09uWEFNRkFKWXJYYm9XV0pDVXV1RnVNSnozM0JRQWNkLVktRFhNSUEzNEZLRzJydDBwTWh4UHdhaGNUUVoxN25nUHVlUXBmUExPV2dqTVBiU3dfYkoweUhGcGFYTGQybDE0dl83NmVfbkI0M2R2VVRsZkYtMzRKcVY3N05TTGNHSFRSYXVjb1QtVHE0S3lZMXRHb1YxRTFBWFpn?oc=5",
+   "date": "2026-12-16T10:02:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV3JNYTRQSjVlWXMwdGNISW9mbzg2NFBkclo1NFNRTXV4UGdIaG9PSWRBLXA3eW1PelBTdUJrOUUzRlppNHZDaHhTTG5ZQlFzLUNyYkFSVzF5TEVxMFhWUHFSVlRmaDFUNTlsRlBqaFMxc3UyRGIxNjRuaDE3cGh3UFJHZ1lraC1kMFl1SnBSY2NvclZJRkNzLXJ6ajl3Sk03Qkk5QVBIZXpDSk1zcXprbkZFQm5PVHJ5bzFGOGlsNV95Y2NiME9GNXFxX21TdC03Zll5VXR1dUx3U09fVDlXdFRMd21BWEh6UFE?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "spacex-successfully-catches-starship-upper-stage",
-   "title": "SpaceX Successfully Catches Starship Upper Stage",
-   "source": "Payload Space",
-   "date": "2026-11-15T01:39:11Z",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DR0NuM1c2cTFxU1RoSHU5bWJob1l1N29nWWpVa3NpMzNNNldBRG03M2pwT0N1OFBSdVVzSXBxUXFuT0MzcDJCSEw4U1ZTdDZKYkkwS0JKRm15c2twbTJwUGxJS0tzbWJTc2JreE4zWkUxRzU0T3BuZnExaHB4NEE?oc=5",
+   "id": "-life-threatening-situation-nasa-s-jared-isaacman-admits-poo",
+   "title": "‘Life-Threatening Situation’: NASA’s Jared Isaacman Admits ‘Poor Judgment’ Behind Boeing Starliner Mishap",
+   "source": "Benzinga",
+   "date": "2026-12-16T10:00:17Z",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxObWZIMFBqdUl0d0p6TzJHMGFOU2VjeTM2aFBwTGJjdnNGblhIekVPU3hVb0xHeFN2aEkySjV2Rm51X2pQOGxqQjB3SktvVDNZUUVMblFpSUdna3dSMGlKdFBlbS1DbUVob0lCaEE0dlpORTdtTTQ3cVBfZ25XZERBZ25uN3o3N242MkRZeHJzNElYWDcyXzVIUm1zSkJ6ak9QSldZYjFleEFXS3RheG95WnFwTGs2ZnctdjdBNE5BdWtXMm9vM1pRa0RBYnpJQzBFdS16aGhTNEl4ZXFwSjQ0N1RZeGFFekpfZkpjYmdVYWtaS0hIUnZremhSRW9rR1U0Q05oS3U5M2V5QQ?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "nfl-referee-faces-112-mile-dash-on-double-duty-sunday-after-",
-   "title": "NFL referee faces 112-mile dash on double-duty Sunday after FAA ground stop",
-   "source": "The Guardian",
-   "date": "2026-11-15T01:28:00Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVF6ZWRZdkg0OHBSNVl6alI2UGp5NS1NZktpcXBjODN2STVBdGZybnJwOEVWYUk5NHdSYzRMdXpicHM1WV85MDZzX1lnOVFBUVRwVTJoU3JlMGFlM042YjNhUTVMZ2RqXzlxTFdOODJrcmlmVzl6VFBpRFRVTnVkbXo1LS1xaEQ3RVJCZ3ZGOVVxN004LTdDNjBSbEJPdUtnRnZhYlZycU9ESzlt?oc=5",
+   "id": "fire-breaks-out-at-spacex-launch-site-in-texas",
+   "title": "Fire breaks out at SpaceX launch site in Texas",
+   "source": "Today.Az",
+   "date": "2026-12-16T09:44:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JR0RYZmFRUkZjMWp1djhPdkcyZk5Gai1rREdnNHJYYlh0YnJGdldCcmlFV2xvRlljUzZmTDVaVkZzamRKdC1DdGRnUkt1UFJXMFE4V1Z3a0s?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "faa-ground-stop-disrupts-college-football",
-   "title": "FAA ground stop disrupts college football",
-   "source": "NPR",
-   "date": "2026-11-15T01:13:59Z",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTFItcnZzdFJMcEVsUmlYcEhrM2V2b0VqNDVkYmFCSWxGQ3VRLVpCc2ZneHN5WGFDeHR6RkN3N1ZKYTQ1MnNHcU1kM3pTLUtyYzhmSzQ5MWpHQ2pTUzk4RWlwZ1RfOVl1djBIWnQxOElvWmR3dDB4WUNZYXcxcXpjWUZISGtKWFh2aFJmQQ?oc=5",
+   "id": "spacex-crew-13-will-move-their-dragon-capsule-to-a-different",
+   "title": "SpaceX Crew-13 will move their Dragon capsule to a different location on the ISS—when and how to watch",
+   "source": "Starlust.org",
+   "date": "2026-12-16T09:36:22Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemxQbUp2R3ZrWTNWRlV3LTJfSG1KSDFtTkIxaThxeVBRZDBTVUhrRU1KRWp5MnpmZGxFTkNFT1FLa3BNSHl6M3NUUHgwYlBhd3hUUE5aYzBnZjZjM3NaSTduMW13ZURYMVg3bWlWTVh5SDFlb3BXem5EMDVBaHQ4OTNmOHduWk5CUm9zZkVoTWVfLWpRQjJtdm50MWI3NzUzTUZHcnVlN3RqVXFlaEVaRWVFalJxNmRO?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "cause-of-faa-ground-stop-revealed-after-thousands-of-us-flie",
-   "title": "Cause of FAA ground stop revealed after thousands of US fliers stranded, chaos at airports",
-   "source": "New York Post",
-   "date": "2026-11-15T01:03:52Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUxNOEo1anpSUGt5RDNQNUJ1OTRrSEJMU01yTklyRnNVOXRULUd3bWNCZ2tHR21KQk11YUlhTFk1azF6ZW4tX2JnY3U1bzNHR1RYTUR2cnE5cWUxZkhYcVVpdjBRNGY2QVl1OC03aVlRam5xY0ZQUVh3TmMyQmJtaG16TTRXTWRjeUIxV3BvOHZmMUVxT0dQckZWT084SWNtbHZsQy1UMlBqZFRHNm5qUmxFRWlNbmtQR1RxSFg5eV9YNzQ?oc=5",
+   "id": "a-mystery-in-orbit-rocket-lab-launches-satellite-for-undiscl",
+   "title": "A mystery in orbit: Rocket Lab launches satellite for undisclosed customer",
+   "source": "Aerospace Global News",
+   "date": "2026-12-16T09:27:00Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjhvM1RxSXF1ZTlSZGszMTFfNm1uemFEYk5BU2s1NUlkS19ONUlvNWk3OEhidUFDc09QSUlmRVNwOS16Z3FRbWlKUzdNYVVrcEZ2XzlRUlh3aUlRR084YXdOeG9vUkd3VTVjLVlhLWVhZF9qMjZTaEpxM1dad1EtRkl5cS01TkZ3YXdEdVJIT1RYUXNB?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "spacex-catches-starship-at-launch-tower-for-first-time",
-   "title": "SpaceX catches Starship at launch tower for first time",
-   "source": "upi",
-   "date": "2026-11-15T00:58:24Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXZQZF9mbXhtWjI4QXVoU1NJdnFTY2hBRHE0Ny1EcjZBVGxNYW14X2JEUkVHa01jTURCaFRyM1hpWjNaT1B0NUVqSVh1VWd3SUNtbEpZUVFOLXZnQVdCRUlsMGtDYmdtN3Vvb0hvRWFJcWFQNDNqVjRhTzlmOTkweGFtSTJjWFZpUzFuLWZ30gGTAUFVX3lxTFAxcHliem0xY2k0QkU4dS05ZWl5MlMzR2lWVW40VjhFdVNXQ2FJWUlvTWJVQ2MzQWNIbzV3Y1pUc3R5Vl9tMklMT25ITEo1YlJyRVpQQXFMYXVxNFU4R1NyYWg0a3pQb2NSeUE1MGs2UmlyV1NRNzRRT0w5RmdIYy1JdTFwMTd0Tm5paW9pYlFKRFNVNA?oc=5",
+   "id": "launch-vehicle-stacking-commences-in-preparation-for-crucial",
+   "title": "Launch vehicle stacking commences in preparation for crucial Starliner test flight",
+   "source": "FlightGlobal",
+   "date": "2026-12-16T09:00:12Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT0ZzeWhwV2lDaGdyUVhpY0FUVWNtenhGTHRPNmNQeklhUm4xb3lIYWdrQy1vblowTFVTWHBRbENKaUxmLTFZaFVCY3lISVRZak9nNXcyMGpDYzNDdUdDRVo0MkJXOFltRHpPZDI3aVEzY3dhQmlPdmJ5bW0tZ0hkNERmdnJSSk5sMFhuY2o2TUctTWpCVmhCOVVkbmtLbDUzTWVqMGFxLXZKRWkwRXZEaHdSNFpqQ0VSZkE4RjJZMDRmVEY3?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "with-starship-catch-spacex-still-shows-it-can-dazzle-the-wor",
-   "title": "With Starship catch, SpaceX still shows it can dazzle the world",
-   "source": "Ars Technica",
-   "date": "2026-11-15T00:40:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjNxR3RJODFOUXdTLWVmNHlwVTVqNGVFdlg3TFhMT0pzVjE2YXZEaS1NOUhnZW93c1d6NjR0eHF3UWpDbHlGSzdTSGxZYU1MbGJPZWJ5OVBLMG1hcEdONEw1UjhENjdrd3l2X2VKUkVnMGEyMGZXV2FiT0d4TkpFZWwwaHpjSy1xYVdidkRqR3VrODktNXBDODNYeDhxa3BERVJV?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-makes-history-with-successful-rocket-catch-in-texas",
-   "title": "SpaceX Makes History With Successful Rocket Catch in Texas",
-   "source": "The New York Times",
-   "date": "2026-11-15T00:36:33Z",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbVlRV21FMHRaYk1jOFJ1M2lId2dOaVgyb292em1yUFlLcjJiQnlEOHhzVHVFZzh4TjczMm5aeURpYTZid3FFdS1mQURxRDhGRlVxQWs2UVZ2NEhBS1dvaTdVbDMySTVLeEx3dDhSMEZpWHluWHJtak1kVWFuWHdzTw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-captured-by-launchpad-arms-in-dramatic-fir",
-   "title": "SpaceX’s Starship captured by launchpad arms in dramatic first",
-   "source": "Al Jazeera",
-   "date": "2026-11-15T00:24:52Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ3pDcjZESTJxUDB0bndxZWtKSUhKa3praWV6SFFuT2htZEhlWmJuZGVkME9obTRWUTc4cW5xLXpzQUw5bldDazlSMXljLXh0Y1J3LWNhTHBkSXg1bjlqQlhTZ0MzcTFDUXc2cE9FUGRjT0Y2VUZ0ZVJLOXB4R3ZWemRMNHQ4Y29feTFXMnY2RmFqQ3B5WnRVRnlfMXhXTjNQdjEyaC1B0gGrAUFVX3lxTE0yRktOVWpBQ3lJdExfOUs2Rl9hM0htdV82MWlsMUkyWS15eVd1WDN5RFhfd2J2U0Y0NlVFXzZ6c21vaWNNVTV2cERDVFhqY01lUWpTOURDT1hCVnlQdE43clZNZXR4NWVubmlCRHpZOURSbzRoSHFkQnRDbkl6YmlfNDhwUW5nWFpYY0pRYUY2c0R0anY4cU1qM1FkazNqUlB1N19aSFZEZ3puZw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-pulls-off-first-ever-spaceship-catch-",
-   "title": "SpaceX pulls off first-ever spaceship ‘catch’",
-   "source": "The Japan Times",
-   "date": "2026-11-14T23:52:00Z",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX0JUdUQ3ZjhDc241ZWZ5RURLb2M0Nk1ieVZaZWxILUJlXzRZZGVoOUZvTlQtdTZvanZ5MUZrQno2RzdKalJqRjMzWVM4UlVaTnYxQ01DcUZUQ255N2RmQUM2b3hnQ0l3SEtzdDdRTXV5bkpDWXhFWVFCTWtyS1ByM3BNUEVpSmVnTEdKTW9aS19ZN2hMMk9uVTFacw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-makes-history-as-starship-spacecraft-caught-by-launch",
-   "title": "SpaceX makes history as Starship spacecraft caught by launch tower for first time",
-   "source": "Fox Business",
-   "date": "2026-11-14T23:38:56Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbElmTGNNX2FBOFd0c2lvTXI5Wkktem1rR2xSbXhlUEt5WXh4bXpVOXhjcXpseXdMR0pibHVwVlZGaTVfNWJ4QzFjUW9xSDMzZWV6b3lWLW95LTd2dWsxdDdZcFJKS3BGRXlQd2t2ZExtOEZuT2NJVTRXMWJJSWpXVThwR04tV1duZXNES1lsVVhEeFJUODJ5alN4ZFhyeHJ5ekIxajRmNlVjaU1yNjdr0gG0AUFVX3lxTFBodnF6NUl6LTVuOUxxeEs0WXN1bHp3d25PSXlQOXNodFZiaGY3WURrRnRUTmh2TGZxV0hRaDl2ZGZaTUVNcFBOOE5waGJwOWNCNDhULVBVcVBzZm11d19yYkRzYTF5Z2hUclZVOG5vc2RiUjNRUDM5RVptblE3MkE5YjlpYWJMSUQ1dy1EQUR4RUU5UXNzQ0hLMUY4dXQwN0g5clBaVjc2ODlnQ2U3X3BPY0RqVQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-starship-after-early-setback",
-   "title": "SpaceX Catches Starship After Early Setback",
-   "source": "WSJ",
-   "date": "2026-11-14T23:34:44Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0h5Z2ZOZ3hGRDU2d0RaMk5ocV84cmVmTXhBOWl2dFgzVWhQN3hTNTVuNGhfcFJJbDJhZnZ3aVJFT1I1SnFSdUZGUW9tNFZrZ1ZkQlpXVXlaNDBqQUh0eWxZVU1jM3hSZ01hNEYwV1R1a3p2N2NJOThfTk9TbUNmUmFkZ2RkeTJMRVB6ZVdqeEhVQ0o1ZVozRmRHYVMydlZCWjBKVS1vTDNpZEtIWHpoVGxlUWc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-achieves-first-starship-tower-catch",
-   "title": "SpaceX achieves first Starship tower catch",
-   "source": "Aerospace America",
-   "date": "2026-11-14T23:24:56Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0lEY2J2RnFhalM0MjB4aDgza1liUU9GTWQ1R0YtRHRldHctM1FiTERZQWxQZm52R3psYlhIcVNtTUlNN2tkdFcxYkh4UW5EVTFpWWR6S0dISGVoYUVMb0swczhGWlJZNXVVVzRsYmVIdzVxaVM4emVuZ2lkZldOVUM5SQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "video-spacex-s-reusable-rocket-makes-historic-return-to-eart",
-   "title": "Video: SpaceX’s Reusable Rocket Makes Historic Return to Earth",
-   "source": "The New York Times",
-   "date": "2026-11-14T22:56:48Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUxwM1o2TnNIdDVPdVFrMlpqUHgydXMxNFd3bjdYZXFVZ0RrdHp6bWNQVHVhUlk3VUMtU0hxSnliVURZc2V4eEIyV1oyeV9xS0NjSWg3Tmt4bVdMUFEtLXc0M0F6ZThCdTJZckd6eC1nQ09FRlBuenNPTmZOOW8xN0xndEEzZWZWWkZudW44Z24?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "-root-cause-of-nationwide-ground-stop-is-unknown-faa-says",
-   "title": "'Root cause’ of nationwide ground stop is unknown, FAA says",
-   "source": "CNBC",
-   "date": "2026-11-14T22:54:47Z",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbE9aSm53eUtPR2pwcWw3QUU1RXVhLUxOUTB3R1M4RDMzTUlyNm51YjJ3d1JmamVEUDgtVzJ6bHlaOGEwR19nVEM5STdMZWVhRkdHQngyX3pjZGc4blotU3JQRFN5UmlYMUVKV1o3MHJzQkVrQzRLekhZNkZQNXlISEhCT1psTHh2aFlLMmFRVzFab080NUpybdIBngFBVV95cUxPVFVrSWJ0Skt4d2pjcUF1UHhYYTNVS051OTVNOEF0MTItdEtNVlB2cDVNZDdQMVZ4cWdLeXNEbXA4RnpFU1RyZmd0eVpxRmppaWg5SXplRkQzSjBYZnZWZjJxbFp3RW8yaW84OEFxUUcwaUlHMnpUQlVySWh5Vk1hUm5BME93cGJwVlhRbGVfNWsxWDRQM1dhellXQi1jdw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-after-mishap-returns-from-orbit-and-is-cap",
-   "title": "SpaceX’s Starship, after mishap, returns from orbit and is captured by launchpad",
-   "source": "Los Angeles Times",
-   "date": "2026-11-14T22:54:08Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTlNWTkYwQl9QSDcwbGxVQ1J0cmU0dXBVWk9WbmY2NDlHR2U0SnNYaWZFOTdFdy1obTdwOU5TUTRuSmtnSGRkU1hLcTZrNTB3OWtuRXQxMlcwYzh0b3NwQUVaZXk4ajgzb3I1Tk90Mm9xZ1RuQWIxejZlVF82bXQ3YlVxSjNSM0ZOUVB3YXdTcFctdkVyYWJZV3Y1cnB2TGRwR2paZ05XM1ozMHo0YTNFNV8zRVNHdDdzaVA2WWl1N0N4TmlkcWc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-pulls-off-dramatic-midair-catch-of-starship-rocket-af",
-   "title": "SpaceX pulls off dramatic midair catch of Starship rocket after fiery plunge from orbit",
-   "source": "CBS News",
-   "date": "2026-11-14T22:51:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRSXMwU3lNQ2NFV1g1cFE4WHZVSVRUaWJCV2dDUHNSNkx2REdTYlIxb1dnbktoZXE1ckhRYXZhNy1ycVlCLWlnb21NZDI5ZFhidkVJc2xJOWoxeVlVaUpVVGxPNXUyWTdrSEE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-returns-to-earth-in-dramatic-catch-by-laun",
-   "title": "SpaceX’s Starship returns to Earth in dramatic catch by launch pad arms, in photos",
-   "source": "AP News",
-   "date": "2026-11-14T22:46:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcEh0VnVya3BHaU9jSHEyZ081bW5xN1dHTURidUEtZ1VXTHlZcmtxc0JTODlFenFTaTBwbE1yUmNRdW84alpLVmJ0dEtLa1RMS19qRzFaZkRVaUVRRmVvS05faHBXMmpSV3pQRFVKb0JmNXhGcUxWSEN5X2N3UWVuMHRqQkdQOEVza013eWtxLWstNUhHa3RSUWpSb1lpQlBZU2dyWjN4TElQOGY5YUtBWHNYYUJlSGVYcXBuc0hXUHMzU3pMdElMUFkwYzgxZw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-starship-spacecraft-at-texas-launch-tower-for",
-   "title": "SpaceX catches Starship spacecraft at Texas launch tower for first time",
-   "source": "The Jerusalem Post",
-   "date": "2026-11-14T22:41:47Z",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ING5KNDRhRTBwelp1NzAyMGE4MXlaeFItZXdCeEtkNnQwQmZVY0paRkRwNjBxR1kwU0psMjRUaFU4UDhLaUlTcC1hWmVlQXRtU0ZMU01Vc2l1U24teUFjYUNfdTVpZ0RDUGs5MQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "unarmed-minuteman-iii-icbm-test-launch-scheduled-at-vandenbe",
-   "title": "UNARMED MINUTEMAN III ICBM TEST LAUNCH SCHEDULED AT VANDENBERG SPACE FORCE BASE",
-   "source": "Vandenberg Space Force Base (.mil)",
-   "date": "2026-11-14T22:36:27Z",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObndrWjRibXdKODB3Y0QxRGR4LTZnTlp2YlU5eHZMY2Q3WTNrU25Ccm5hMFRVNHh4NVJkdWdyS1V4c1Y4TTZWZ181VDdHQmJIa0RBS2YyYVkwWGdhNnhMSkE4UHl1dzRHOWttcGh5RzBXQkVhSTNjcVEwaGRzdmE2c0lpYkJiMDVYOFFiS05Bc05ORUVnRzdLYW5vcXl3ODJlbENIbDNhRjlMazVURFI2X1hfbk53R1NESkJVRGJ2UEQyRTJmRkthTWI2djZHNzY4MmU4d0d3?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-returns-to-launch-pad-from-orbit-in-victor",
-   "title": "SpaceX’s Starship returns to launch pad from orbit in victory for company",
-   "source": "The Guardian",
-   "date": "2026-11-14T22:35:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTWNvcDREbHZiSXNEQkpxS1dFb3NzcldSd1BDdDY1aTdBSWtDaXZOSWc0WU01XzJwQU5EWU5iVGVfeGVXUW8zYm0zaVJSeHgxN0FUXzBJOWFLR2pmTElZdnJFbVdqZDktSk5ySmZzQzEtclhobmYwenUxanhjSU5vampR?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-rocket-orbits-earth-and-returns-to-launch-pad-in-worl",
-   "title": "SpaceX rocket orbits Earth and returns to launch pad in world first",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "date": "2026-11-14T22:34:32Z",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTnNNQl9wRE9lMDlQTFI3aldtaHlsV2lXN1lDaUR2SUFjcGF1ZjMta2RkUHFOV0NLLXNHM2g0SlJ5bmQtN2tpeWFvcXhBYXZ2ckdwWVJKbENTYTlZZi13dHNObmwyUlE1bWtRRFRtVldseUdBb3Z6anNNdW1wcWlxUXhPbFd1UVBZWWEwdVdVc2lEbXhRZnJJUVNyR2JKZHVqWS1QYUhqWHFIdw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-flight-15-returns-to-launch-pad-in-south-t",
-   "title": "SpaceX's Starship Flight 15 returns to launch pad in South Texas after orbital mission",
-   "source": "ABC13 Houston",
-   "date": "2026-11-14T22:24:31Z",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2ZQN0thaXkxNUJuX2dsb3EyQm5ON3pOZTFEWHhyU2N1SllqRWE3WEEzLXRYcE9hQ25OOWpFUnZ4Qy1GbzFESXByZWFyLVlrb0Rmb2Q2SExteVFYei1oWXNuMjBiQmlSbTV2R0tRSVZROW8xLUxpVzVrSHplNDh0dUZnZTA0Qjc3dXAwWlZJeW5OVFFzRWhmMG5zZHlMdE0xMWFYbHJKMDRYSWNWa2tJ0gG0AUFVX3lxTE9wNk9VTnpSZWQ1dEZCelFHazEzNkhiZmwtaU83R1BRLXdTb1F1ajFRb2Z4MUZwYlNsbzd3aGJ6Q2xUeFF5VEo0T09kejM4em8zWWZ2aHMtVE5zaDU2WXZ3UUh1WHYwejkzT1BzSHZrcG5OeEdJeWp5dmhjcGJyRjVhQlFMaG10RUtRTldSbnRpQXRxc3R0X1IyU0hEZG9hYk9HeWI3N2N2WG15Q1c3NHdfTC1Jeg?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-successfully-catches-part-of-its-starship-rocket-afte",
-   "title": "SpaceX successfully catches part of its Starship rocket after 15th test flight",
-   "source": "NBC News",
-   "date": "2026-11-14T22:16:47Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOVd4SW5RSE9hSUpKVDN4Yk93RFdWRkF6WGZZX0xWSTFJcmFhbjZOd3lhUFFzZC1QU0JEZElfZmVpcXpBTU9SVVIzZ0F2Q19PU1pvVS12YkdyYkE3Z08waDA2ZWRUV3ZYWHBuU19qNTJTeEp4cmp1ajlSbDRJb0h3OU9ZMkk0ZHNEaUx3YWFzN01TbkFONGdYWG9NU1hMalpkTHVqdmdSYVhMRXZ1YnJkamVLWEdjSmZIOVJKVTd3UmwxOW8?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "trump-kept-out-of-sight-as-f-a-a-issued-flight-ground-stop",
-   "title": "Trump Kept Out of Sight as F.A.A. Issued Flight Ground Stop",
-   "source": "The New York Times",
-   "date": "2026-11-14T22:10:42Z",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWdETG85RE9IbWFnRl9RSUFLOG1DU1dwekRIR1doWGJhdVNEZUNldEFWN2czSnBEdzFjWlRvMmpaMTc3VDdncVNVOUw5bGJGMUdRcW9aUTczNEZfVmZGZEtnN1RUdnhJdVNPZDdVNlhjMS0xZlRNdGoxV3BFbHVDbDVlLUo5aFVZei1EUDg3MFVWbnhj?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "starship-sticks-landing-spacex-returns-ship-to-launch-site-o",
-   "title": "Starship sticks landing: SpaceX returns ship to launch site on first attempt",
-   "source": "MyRGV.com",
-   "date": "2026-11-14T22:05:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWV9mallxN3d0dnBTZ2V4QkZMWVpudkp3ZmtuV3pxbDBJT2hJVXN6U3FsTm1iSUpZcTY3enRyWTFoTVFzVVVXdGY5bXZ3ZHFHc2Q4RU9wYVZPcFEzTHg4SGV0b1h6SWlleUNNZ0FuaDF3TC1pZzFhUHRFTG9rN1VMeDd4Tjk2b0lqSUhnelNYS1ZiVUJMZWVxSVpRSWM2NnZCTlVxV2pNUEJlNGxnZmYyTGstY0FVYVU?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-lands-starship-at-its-launch-pad",
-   "title": "SpaceX Lands Starship At Its Launch Pad",
-   "source": "NASA Watch",
-   "date": "2026-11-14T22:04:52Z",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZcGZyM1BGVzlrb2p5YUpTd1gxeXIzZ2huV1BRVVVHeTZrT2U1ZGxtQ04weEctSlNwRkhoOG9WTzZMempZcVBrb292NW40Y1pYLWw3V21VVzVMMUdtcHpzUjZ1R2NlS24yUUR6RGJWMmY3U1lCdlhydzhfNk9QZw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "-now-everything-changes-spacex-catches-starship-upper-stage-",
-   "title": "'Now everything changes': SpaceX catches Starship upper stage for 1st time ever (video)",
-   "source": "Space",
-   "date": "2026-11-14T22:04:24Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeEYtcEJwRGh1MXpQTG5SdTFMdXFJOGw0aklDa2hSc3NoSmEzN0dwVHQ3a0JkYy1SWW1qX2JZSWdYZVZ0TUlROWhVc2w1ZVJ5aFE0blpvdkM0WUE3eVRENHFLNjdjR2hpLW1waFVudlZPeDNMNXRQRnR0WjhjSWk3MndOV0swNlg1TnpRVlpZSjJtTmhtZHF6M0xCeExkZ2FkckZMVjY2Y3NGSk9QNU5Za08xQ00?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-starship-in-midair-at-texas-site-after-space-",
-   "title": "SpaceX Catches Starship in Midair at Texas Site After Space Trip",
-   "source": "Bloomberg.com",
-   "date": "2026-11-14T21:56:42Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOTdNZU40cFBlcGlnc0ZwckIzbVRuOGw1bjJya0dERkotVVRBVjN2ZmMtanZFeVJyek5SQ2VUdGQ5ZENXU2d2dW02eE8wOFFYQmZYdnR4UnRYYndTbEtzUm16cGdtejdyQjZWeTVSQ1dJYnZNSVFiNjlFemowWE9qVmc5QlUyMkQxMm01RXRtRTVpTENkSFh4Ukl6R1ZPc2lzTVhOaEJTZ1NOek45Vm1aWQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-starship-spacecraft-in-historic-first",
-   "title": "SpaceX catches Starship spacecraft in historic first",
-   "source": "Houston Chronicle",
-   "date": "2026-11-14T21:55:17Z",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlVIazNtdVYxVWRBQUZuOU1ESWlVMmhTNjd6bWk2cFJNalhsOWE1Mm94Q043R0Y3UW9FYVExSVpOVkJVN2dUalZoMDZQODd4Nm16UnBRd0JSemRQSkEyS3dhVmQtc0NJTGpwY3ZHNFN2MmR6VHI0ZVViQXBqcVJYLVFGSUxBdHhkR0FCOWw0UDB1UklBR1dHb0p5SzBSbFR6Znc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-a-starship",
-   "title": "SpaceX Catches a Starship",
-   "source": "Space Policy Online",
-   "date": "2026-11-14T21:53:00Z",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zQU01U3l3QzNGQlZPOVJTbFh1LTlHSTY3MVNuSHpTUG5wRnU2UjI2THhyOUxZOHN1TW1ZVl9YZldndmJsU2VudURLUnBsRDZoRDh2TWtuQVFmdXlqb3Y2andfSTNqdGFSb1lzT1F3?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "airlines-report-additional-cancellations-after-faa-issues-hi",
-   "title": "Airlines report additional cancellations after FAA issues historic ground stop",
-   "source": "Scripps News",
-   "date": "2026-11-14T21:51:29Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXBfUDZJZnVBTGdfTEVYUlVjYWlNV1JvaW5wS0ZMdUstdHZ2V0JWbnRHNnlSZTZXOEE3YWluMjR5ZDhadWlsNFQxaDNIX2RlUDFZUkkxcXFOX19PbkNuOWZ6b05nb3F4RzlqRDdWM0NObGR6Z2hfZjV6TW9yVDcxTzhEWmo0cmhnd1dYOEFPQjc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-makes-history-starship-caught-by-launch-tower-after-2",
-   "title": "SpaceX makes history: Starship caught by launch tower after 22 hours in orbit",
-   "source": "Ynetnews",
-   "date": "2026-11-14T21:46:38Z",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pVDc5dHZvVjZFOU9BVTFzVlpGN28teUJjZ1l1QUZUZ3h2TUVRWUprOGZta0NENkJBb3NIT0xtNl8yaVhpclVKaTJRanhQX291QTgzeUdEeTJaYmFGSlFaSnBn?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-successfully-catches-starship-and-makes-history",
-   "title": "SpaceX successfully catches Starship and makes history",
-   "source": "NPR",
-   "date": "2026-11-14T21:42:41Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkcyZTZfYTNaUW1HemJBRUtfYldKd1cteXZMcHdpdGtySk1nRUh6SFhHMlRlTUh4eTRaTDFaYkhibDJnZTRmYlNWLUUtUmo3NlNWcTh0dEpEMXhGdXNxaHE3aU5kWEZMSjFrQ0FYYnJPMkZRR2ljak9vNGxXVmRQMHYxay1YdHREcGJxa0dmdWJaM2hQYkVjRDBZWXdsUQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-starship-returns-to-landing-pad-from-orbit-acing-test",
-   "title": "SpaceX Starship returns to landing pad from orbit, acing test for reusable rockets",
-   "source": "Reuters",
-   "date": "2026-11-14T21:40:00Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3BNak83bkJ3N2NOejJudW5NdDlHQl9tTmZ1OUFSak9iRTZmMlo1OFAyWVJnU25GdjRLbVNOSllnekdvdm1tcFlxbnJRY2RnRks4WG4ybjZlX3dnNE1HQ3E5S0dpVGxwNDZqLTVwM3JlLWJmMDYtNjhZVXgycFJjbzFPME50Z0ViRHNWTDhYSmdfeW80UDl4NlduZGdLR0R5ZmpIa05B?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "baby-she-s-back-spacex-catches-a-starship-from-orbit-for-fir",
-   "title": "Baby, She's Back! SpaceX Catches a Starship From Orbit for First Time",
-   "source": "Universe Today",
-   "date": "2026-11-14T21:40:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTlmVnREemMteS02Tmg0QlJ3Q0Zuc052MW9MeUIyTEhaT3hwSnRUN1Z4Q0xsU01GY1ptTXlPMkZ0cTByYVpQWVFJMGI5ZkpvYkNlMEF0Q1lsa1E4XzNOWkNxNnhQWUdzLW1Zd3R6TC1EYjItMXk3YlpWZTdPNmhMbFpPZ3FvVFlCeDQzVzRQeUs5aDN6ZVBpN0xVNGYwY3BFZHBpVVBhSUg?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-successfully-catches-starship-after-launch-for-the-fi",
-   "title": "SpaceX Successfully Catches Starship After Launch For The First Time",
-   "source": "Engadget",
-   "date": "2026-11-14T21:31:40Z",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2x2U255WVhZdHVMR0d4VElLSGw4R05zSjFOOUFiald1RkV6UUw5dnpmb3JrOTBZbk9meEhGNjZnTG1Hdm1kcFBHcFVnNDRRZmw0LWJkeWJNUWliU0hmdHdsYTR2Z2lYTjMweDNmUldIRWQyWG9CWjF1QkluZ3gzYnJ1eGk3bHF1ZEpKMnhhWElYTnJ1MVFqSVZDcTRnT0pwdGt2T1c3M0VGTE0?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-catches-upper-stage-of-starship-rocket-in-historic-fi",
-   "title": "SpaceX catches upper stage of Starship rocket in historic first",
-   "source": "CNBC",
-   "date": "2026-11-14T21:14:46Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGFvOUM3TDc1a3hvVXppS0tjbklLX3MyS094bGRNVFh2dGxVbGRLRFRJZmxpS0VHa2hQRHNBMHJqZ2Fxd2wzMzBOazZPQzJ2dEJtRThqYW9yV0VzTUVrVWFDbmtVYUVjTElyUnB4U3pOaG5qaTdGOUxSWTJscUpOMzBmeWUybXFWc25WdU9tT2JUOF9qZGpid0I0S0hrR1pyWVlZcUpB0gGrAUFVX3lxTE16S1ZpTnRzaHp5LS04QlVFOXNLNmJhNHk3SXZsendHTHJacURRcjFFWVUxT3d2UDhpa0tVeTRXMXdUcGNIV0VacUZDbHdYR0U5MmVtSzlKZnVyNFpRQ3I5Q2RuOFBzLWNJQ1VXVHVYNlNfQVZYVTdJVVdqaFotNEF1MG1rN3ZPaW1DVEZ2dWlIQ0QtOFBrYllrU3NTekpDNVh2Nm5UUE9xTXd6QQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "us-aviation-shutdown-blamed-on-l3-harris-installed-router",
-   "title": "US aviation shutdown blamed on L3 Harris installed router",
-   "source": "Reuters",
-   "date": "2026-11-14T20:10:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEQ1ckJVbXlQSHI5ZHU4VEppWVVZbXBYa0ZRWjdDdFNGWWxSdHF5bEtwR1Q2OHRxN2plYXctMm5lTU5TV0hzb2xQazg4U09MNDhyRnpOalhGYXJWN01mak9NR0dXWG0yR0k5WUtycmNhdkdZZkpYcXp5N2w0N2RQSUxEX1F5aEY1TGhDTzV5ZXl3dWR6QmdabDduOFBBWTNPdXBvVVY1VlAwVW1XYnIyQ2FwU2ZOeW5x?oc=5",
-   "approved": false,
-   "why": "screened: \"shutdown\""
-  },
-  {
-   "id": "highlights-from-the-starship-landing",
-   "title": "Highlights From the Starship Landing",
-   "source": "The New York Times",
-   "date": "2026-11-14T20:02:18Z",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BT093OUoycHhZN0JnemhHbHlvQWZQNWVoX1NKcUZ6WThOcm1FWVNkQVlGSHNua1RtMGIwbE4xX2NtY3BJYUh1WVdqdDNvcG53WWxZM2VVal9MYzA5VG1hUkVZMTNyVDd0MmFBRlQ2aVF2c2gwVmxZU1Nn?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "what-we-know-about-the-cause-of-the-nationwide-faa-ground-st",
-   "title": "What we know about the cause of the nationwide FAA ground stop",
-   "source": "CNN",
-   "date": "2026-11-14T19:16:40Z",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rZWdfank0eHF1WGZYVEtPVlF2ZVZIRDlicFBrdTVPblphdnJJOXQ1YWRicHdGZFpWT3ZmWkozelMtMXF3YXdBMkhMVzJCalhmMVBORWNCSG45dkNJWnhmWjUyWnVvZ1lRMVYwcmlHY3VXNG5JTjl3?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-nears-end-of-15th-test-flight-and-return-l",
-   "title": "SpaceX's Starship nears end of 15th test flight and return-landing attempt",
-   "source": "Reuters",
-   "date": "2026-11-14T18:03:17Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ25xZHF6NVM2ekhIVmRFejZfdVZ4MVRwMTQ1QjBFeFFQQkN2LTh6eHRVeDF2QzhxMmlzdFg2M1drVm9Sc0lCeWJBZDhwUjV1Vm91TzF4ZzgxczY4RlppNGc0WVJxU0t4dFV3OHIyNWJoREpaWGNweGVoY25XNzBzQWUxUk13RDJkSDZzZXVtVVRKU09admlYMmt0RGFyV3ljbHl3elp5TV9NMmo0ZEVMUENvQTFSTkh0ZHF6U2c2LVpWdE05YlJ4Xw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "setback-for-spacex-reusable-rocket-system-despite-successful",
-   "title": "Setback for SpaceX reusable rocket system despite successful launch",
-   "source": "DW.com",
-   "date": "2026-11-14T16:59:22Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdC1nQTZfeS1mN3Bkd0g4MlpYMGdhNW0wTTdDWjQzbWJ4ODF3ZF9hMFJLV2JSUWNiZ3ZzN2Z4YVR3eTJnNGVUX1pYeG9sN3NqN2FRcDNTdWx5Wkt2SFZmQWR1ODdMTGw1ZTM3VDJWTU55MHpSUFJ6NU8zZ3BoTVRXaTl1d3NZRGhkYkp2a0N2WVluVTTSAZMBQVVfeXFMUDcySjViSFFIUW5hd1NFNGtnN1VlNHVfZFVENURud3ZBbEhLVTQ2cGpmVy1iNGRLd2Fyb1k5NWtGMjkyeFdGMXBFa2xYeDdIdjhyVFJpZzNJaVIxaEN0ejlqN2dvTXF3QUVPMnRxcmRuRmxzeWI3VGs0U1lvdllySXh3aTN0SHZCdHM2YVZmOURyTG5z?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-blames-friday-s-ground-stop-on-equipment-issue-during-te",
-   "title": "FAA blames Friday's ground stop on 'equipment issue' during telecoms network upgrade",
-   "source": "NPR",
-   "date": "2026-11-14T16:53:04Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdG1OSjVCbFNwcWFVRmZzY2E1dEl2R1dpZzhnaXRMdW5kZ2F0RDBHMHd0cFFKYzhDX0stTjhqckJXWmFlN0hFUkNfMkVleVpSTUJCRmVqTXVZMms4Q0pENEVxWUpzRHpWWG5wbDNTZk5BcmkxdWVWUWI0R0phUzlYT2pB?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "ula-back-to-try-vulcan-launch-again-awaiting-chance-to-help-",
-   "title": "ULA back to try Vulcan launch again awaiting chance to help Amazon play catchup to SpaceX",
-   "source": "Orlando Sentinel",
-   "date": "2026-11-14T16:51:33Z",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeEFZZE1mZmw5akM2eWozTWJqeDhLLUdZbGtCTXFDOEdkWE53b21ONF9kUFVDenpiZDM1TTBYUmNhb21qMTV6dXNDaGVZTzlfS0VhV20wUUJsOEZzUG9leFRkNmJVM3RiU3RwcHlZNmZzX094aTNKV3FTNnNDaG9hR1lDSURZZTZiOXBaNmc5em1OUndMai1XbUM2dm5UYnNDMkdjQjVoRUloYXBzWVpwNmpobGo3Tjl5SFlR?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-starship-landing-livestream-watch-the-catch-attempt-l",
-   "title": "SpaceX Starship landing livestream: Watch the catch attempt live",
-   "source": "Mashable",
-   "date": "2026-11-14T15:51:42Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaGE3V2ptSmVUazFjeWxDMG5FSzRub3RyVnBrNTk0b0thNlRTN1NFYVhqQmZrSFdJR2JuRVhyUkhldFdydFVvd1FPVDJuLUFnTXdfeEMxUnpIbDA5ZDVUMm0yVmVPbUF5OXd2amZFSU9YczJjeW5mVkxnX194cHZNRURYQQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "flights-expected-to-return-to-normal-by-sunday-night-after-n",
-   "title": "Flights expected to return to normal by Sunday night after nationwide ground stop, FAA says. Here's what to know",
-   "source": "CBS News",
-   "date": "2026-11-14T15:36:00Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTUtiSFpPR1BkenVINWZVT2xVV1NzamxSNnUxel9kNUd2MExkU3VWV284bmh2ekNVSzlvNnNBWHotRmlVaF9obVFIWXRVZmNlTmM4dm9yTGZ1Z3BWNWMxZmIyN0ZJY3VraXBwbWJhYzZhb3RNZ1hCU3N5cFViU2xPaFMxSFQxZ3FwZk1oNmpR?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-says-starship-flight-15-booster-aborted-chopsticks-ca",
-   "title": "SpaceX says Starship Flight 15 booster aborted 'chopsticks' catch due to guidance issue (video)",
-   "source": "Space",
-   "date": "2026-11-14T14:53:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUmJBWWVWaXJISUlFUVducUpSWnRCYWsyejhzeFpnaXRvU2I2SGU3TlNzYUZZX0NnNzdSbm11amNQQ2hoV1VtY1NqVHo4SGNhbXVRMlZlNUo1V0tfSXNqcGY1TDNMV2ZvU3REUEIwUGVvMTFUSll2R2RvSUR2RVdZMm1LcW1HNVZtY0x1ekx4dkw5elIwckdrTlJWU1JYUEpBOFJvblNtSnpVNEZLSU1palRwczNpT0pKZHoyNTdwOGlUSWtqc3FxaDhQd1NwTzcwbWxyM2Q5U3gxRk9WV1hoZmtOMzRiYzNlbnN6eW83RC1uQnFTSUNTbVhBclZTVlZSWEE?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "on-this-day-in-space-nov-14-1969-nasa-s-apollo-12-astronauts",
-   "title": "On this day in space! Nov. 14, 1969: NASA's Apollo 12 astronauts launch to the moon on a 'pinpoint landing'",
-   "source": "Space",
-   "date": "2026-11-14T14:51:27Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOXV6MlZjYWx2d3IyaFJEUGd3MkxzTzlnVTVVU1V5SXJoZ3BVbVhNUWZ5TzZHUlVKdUppMVhpM2tlX0RrZWNKcVd5ejZqaXBDZ1pHa2ZBc1ZBeURCUXNabW1Ia0s2cTN5Z2dyUlVXVFhMWEtfWTRQTlNNUEZtZ184UHJJcw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-ground-stop-lifted-why-were-us-flights-grounded-and-what",
-   "title": "FAA ground stop lifted: Why were US flights grounded, and what’s next?",
-   "source": "Al Jazeera",
-   "date": "2026-11-14T14:07:47Z",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2haeC1VNGJNSHlpaVA2UllKREpaR1RUMkhBdW80YzNBd3BrdUdLVS1pTHhjOEpVSFRjUDIzcHc2ZFdpWW9rUEE2VVNsRUR1bXN6U00yZmR1OURaSHo5ZUtLd2VUbFZoTVRocmVDUHBkYXpRaUpVcGlFTWpMLUhLbDFBRVgyUVFyRnFUaHk2bF9GeXVremZOZGZ3Zy02N3BLZEtvUlVZbUd3clNU0gGyAUFVX3lxTE1aR0thX3VWS0JkRVRyQ2NMWF9kNHFnVjFTTnU0ZllkSGtLVHhTRHl0UFI5UDBhdVJKUmltdU1EdG1XUW1wTXlxcUtWRkNqdTRDaTRoODVFc1hWdWJ4VjdsSWd1NlZLMnFicUtSYjdKRXJYbUxfRmNld1ZEclJuQ3NCeW5KaDg4UG9zU00tUUNOMm5weTM1STZnV2N4d2l0d3FjYzdOS1c4N1NFX3JDQ1ZCa3c?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "united-launch-alliance-satellite-mission-again-delayed-after",
-   "title": "United Launch Alliance Satellite mission again delayed after failure to take off Friday",
-   "source": "WKMG",
-   "date": "2026-11-14T13:33:23Z",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV01fTzVCR000ektoMWJ2SkxseER3UjNHU012aXRscUkxV2hpN0lZbVVDSGN0b3RMN1RkeTd4anNvaHJybDRqcXRjeWJia2tZd2Vtc2JmcERkSWxLZnk1azBlVFAwYVhMTHNNVERqbW5JQXFMbmQ0Q1FHM2VPaVdtRmpSZTI3RVlySjhPcjdyamVwNlR2UnJkLUFtXzNVVnFSWGNHSlJaQTZNX1FUQjdZY1NXU0JvZnFUUDBBMUdONHJWdmhTWXc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "nationwide-ground-stop-lifted-after-more-than-4-hours-as-tru",
-   "title": "Nationwide ground stop lifted after more than 4 hours as Trump administration blames old, overloaded tech - ABC News",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "date": "2026-11-14T11:23:08Z",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjZESEhXTWRPNDJEOGZqM0ZUOUdHeHJlVndERnFVejFBYmNfbnV3OUVIdTRFUEI2eHdqTkhPOWJ0OHY5RTd1WWh2VzV0YS1sVk41QVZfSXpmcmdvMXM2dDVNX3dnQ1l5VmRfOXNrSGUzVzQ5VkJnNDl1OUdXN1ByUDltakdoTVp1b2t0ZE5R0gGTAUFVX3lxTE80VGZ5dW9Tb3hkTDNXTHFnNmxnWXhER1RQbGpWMjB2cEZBX0E5a0xNRXVjNVR2czRCbmVUTkJxRHlNUmFlRXBMWlVEOVNnRHZVY0JNeUx6aDdqalZnbUFpYVZ5WXE5Ukl1RFhvbU5lUGpuRXZ1WFp0M0tBWXU2a3VFenBFTVVPbE9lNGZfUi1Oa3ZkZw?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "spacex-s-starship-set-for-return-to-earth-after-booster-catc",
-   "title": "SpaceX's Starship set for return to Earth after booster catch aborted",
-   "source": "Phys.org",
-   "date": "2026-11-14T11:18:54Z",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMTEZDSmIyZGNEYjc4X1NNdTZ0UG9OMVNHUHBsUUQyRzEzS2VBa0ZJTDdiZEdiTjVJNVN1U3NJWXZzY09RNnduV0dsTmpDcjNNY3VEQVVVNW5renBnQTZrMEZiRnBzUGZ4eVJvVERyVnRVNml5U2ZpbmJfTlU?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "rocket-lab-hits-100-electron-launches-fastest-commercial-roc",
-   "title": "Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone",
-   "source": "Rocket Lab",
-   "date": "2026-11-14T07:19:25Z",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzlCRk12QmNDU2p6V3ktUFBqR3dkMTVMVjRfdGVnVFQzWVNGTUVvNnU1cEU2TWZQZC1NblF2bkU4X3kyMVVjbEIwd3h6T1FSaUxON292aFdwWVc2R3F5ZXFpZGI4Wjd4MWxXbjJzaGE5Mi00NG1mVDE2YXprcjE3WnRHeF9SWnhfNTFTUEV5ZmhUOEZhdklMTDdaOUlxczgzSWUyeWo0M1FCbWpnMTVhdmlnMzVtLUZtSElKYk5n?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "100-launches-rocket-lab-sends-earth-observing-satellite-to-o",
-   "title": "100 launches! Rocket Lab sends Earth-observing satellite to orbit on milestone mission (photos)",
-   "source": "Space",
-   "date": "2026-11-14T05:46:57Z",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaHRJak5LbWpldzc5ZGZSWXQtdzVCN3ZPU0dHTW9fQ2k4dDJLeld1QnNMZEphdS1lT2ptTm9TcUlLeVJWU2stYjlfbkluUzRfU3dOSkJfTDhGTW5RY0hzOXlHWlY4alVDbTdlRHBfOG1icnpxM1NIWkFsc0FmUmlyZm1mT0MtQXRDa3JNcW4yaXNCTkNxZFhtWF83am1KZXpyZEd6WWpvWFpzQXNITXhaeQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "trump-administration-blames-overloaded-systems-for-ground-st",
-   "title": "Trump administration blames ‘overloaded’ systems for ground stop after FAA lets flights resume",
-   "source": "AP News",
-   "date": "2026-11-14T04:57:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeFBta25Rakd3c0VBM0NUWjJzbmV2ajZwTWRtUFVTcTVzZ2otRGo0cXZSWWV0MzNBSXdmMXNzdm9SU1d1blBBNnktRlNqQmcwVUVxQzhCNERGel9ETDBHZjJwb29IYmhGX2VPNm8xeGwwU0VNajFzZnpIM19lejBOVTZrRVVjb2t4SDh3emhSZHI?oc=5",
-   "approved": false,
-   "why": "screened: \"Trump\""
-  },
-  {
-   "id": "faa-says-it-has-lifted-nationwide-ground-stop-that-snarled-a",
-   "title": "FAA says it has lifted nationwide ground stop that snarled airports: Live updates",
-   "source": "USA Today",
-   "date": "2026-11-14T03:02:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWhZYUtOTmlFM1RhRmo0Z05tUXJuNjBzUXNhTFRDOWs1TlFoOG1LZ0FfeVg0LVJVN1psZHpIZy1mZnRBSGpYY1J2RlVUQW5fZGNzQ3dDcGhoZWI0T20zVlU2LWJZeHhzZV9GUXdUanpPRndFRFBNQkk1TXB3SFpINTZrWDVvWjRNUHdpbHVJdHVfSjZvSUczamdmRFpHQWpiR0RSOWl4UlN2QThUODBaVWV6Nm0tNDZYUFlfdUdsOWxCR2otOGxB?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-soars-into-orbit-after-booster-explosion-p",
-   "title": "SpaceX’s Starship soars into orbit after booster explosion prevents an unprecedented double catch",
-   "source": "AP News",
-   "date": "2026-11-14T01:59:00Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEJSd3lrcThXUUdyRWY1M1JSVzRrdG9OcFVQTUVRRXItcjlnN19uSFdqV1BJdEVFelI3anBNZm9lZkpsREYyTXNUVG5ndU5tZmlGY0ZtaGs5RHpQX0pVSllTV0M4RnlMeTFubXBydjVqN0k1V3VpeEZ1SEtVSUwtVkNIOWw5RDU4bWpJWmdwaHR2R2s0a0hR?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-ends-hours-long-nationwide-ground-stop",
-   "title": "FAA ends hours-long nationwide ground stop",
-   "source": "Axios",
-   "date": "2026-11-14T01:37:12Z",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01Tkp6ZU5mbXpwMENHSzNRSVB4ajBZUGNoYS1maDFvUTVJbWhiMFlXM2dvUHZCV3BISHVSQ2VSUzNNMmVnbHBueHo3R0NJSE9uNGVmLXZUN0c4RnJvX2w1OEVvZE1pSjZMYkdv?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-starship-soars-into-orbit-after-booster-malfunction",
-   "title": "SpaceX's Starship soars into orbit after booster malfunction thwarts double catch attempt",
-   "source": "PBS",
-   "date": "2026-11-14T00:20:20Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZXZLZklkUHg0MjhYb3dYUEVxWVVRNUZST0oyTWcxaFktYmRPb2NNTS1aX0k2ckJKdm1yODZXOVI0cUdONXRDVkhEeHhBcjZCY2h4MTB6Q1laN3g4eHFPN0lyOGpRZF9CSVhiYndJVFRJeHh3YUJnbG9aUmoyRHRTalg1aDJqMXNEelRRN1o2NGpOczdYWTVkaEtxOGgwWll1cXh5ZGRhVmRQUE82dXl3YnFiTkQ4b1lvbGNESnZOdl9id2PSAcgBQVVfeXFMT0VLamhXUF9BczFDN1RpZEdJTGJiNVNqZThJQmk3QUFoMzNkaVZqWGhYZ3NtQ0gyQ1psN0UxUDg2QXFjNnJjSHljaHo1WmF4bnVLS3czVjdxWWpNeUNLVUxILUptSHNraWpBNlBZbDYySDZBTUR1bk5DMm11bnNfcmhTTW84RnhXSkp4ZjJrdnJNOE9adzF4SDBlZWRaeWNQektJc0prbFBjOG9MamIwVGJkelNTVGRwZFdsaUg0RlhVYjliSjdETlk?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "us-national-weather-service-says-its-radars-operating-normal",
-   "title": "US National Weather Service says its radars operating normally",
-   "source": "Reuters",
-   "date": "2026-11-13T23:42:59Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVd5T1hBd3pUa3JPeW5ob1VrRV82TjhsN2t2UEQ2MFhZc3hqNU1LeHVDOEN2Vzk0cmRWRi1lQUtkNjJHakRFa0NTajMxRXlybnZtbGhPU0hXUVVFdlpPUEhpRWxyemNsUXE2cnVwSzJiSFZORFE1N1d6Y2sydFVxaTh0Vy0tQ1VqdXZYbEppdXVWVFc4Q0VxczNDQjRtblRKSTZ0ejlFY1ZFYTVmbTlST2pqMEhXUWFlSkpZM294ektYZw?oc=5",
+   "id": "blue-origin-s-versatile-multi-destination-spacecraft-blue-ri",
+   "title": "Blue Origin's versatile multi-destination spacecraft Blue Ring is now 'Raven'",
+   "source": "Starlust.org",
+   "date": "2026-12-16T07:18:45Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOam1iU3hVMEdON2pOREpuNUhaaFNYTXljbzBCQTl5STUySEV2bzRlT0ZXNDlJcm10XzBGRW83ZENHN1ZqMEwwa013TDZ4bGVvU2QzRDQ0UjB3ejFvR1hlV0NvRUpwYklIbGcxSmZ4Q3Y5Y3M0NnV0Rk42SlZ1dHo2al9kYy1iQnl6aFVTX0c1RXZSVlhLemVPdzhWTDk?oc=5",
    "approved": false,
    "why": "no impact keyword"
   },
   {
-   "id": "spacex-s-starship-launched-today-no-booster-catch-might-hurt",
-   "title": "SpaceX’s Starship Launched Today. No Booster Catch Might Hurt the Stock.",
-   "source": "Barron's",
-   "date": "2026-11-13T23:39:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN2FMRnlaa3hwbWR5a1pDVUJKN09OS1ZMNXdnMkRnN19uTzlNVXgxdVhrVWQzSUxoNHBOdTZVTTlmNE0wcTlDd3YyRGxOUHpSai14X18zY0dQRnlWQjJCN1d0Vl90UThCdXZUQXFqTy1XSmMzRmtkTDE1X2VNMXJ5MGtR?oc=5",
+   "id": "-no-danger-to-public-spacex-after-fire-breaks-out-at-starshi",
+   "title": "'No danger to public': SpaceX after fire breaks out at Starship test site in Starbase; Ship 45 is safe",
+   "source": "Starlust.org",
+   "date": "2026-12-16T05:46:14Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONXUtYlpRWWdLb3ZsVzU5ZDJENkJFdGtIZDdqWjhWWnVEa1lKRXYzVk5iM2xxRG91Rm5yZEtZM01RRlItdTA4NUg5OXI5MXNLWmZBaE4zY2l2Y1lNbGFfRTFpaHRDdXdoNjNDanlIZjZsZjktZXFZck55SXVHaFV0ZDRXYmdvNGJLRWpxYmpxdGU1Zw?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "spacex-starship-megarocket-blasts-off-before-expected-return",
-   "title": "SpaceX Starship megarocket blasts off before expected return for reuse",
-   "source": "The Guardian",
-   "date": "2026-11-13T23:38:00Z",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd21SdDNmejMxdk5kZEkyMzRFT2ZIZmk0ajhJSWZTZ3c4bV93VzNTVGJwZVFybXlYZkh0Z0NhZ1d5X0pWM1hBVTdjSG83OGF1TTlUNXFDTFh3ZTBLTnFzVzdUZncwV1BoN3JpWUtWV2VfU1BRRUhsTDRnVE85OWJSUkpqSmkyUDJaV2xLeHkweVRjUEExOFZKRGJTc2lWQQ?oc=5",
+   "id": "second-u-s-space-force-mission-this-week-to-launch-wednesday",
+   "title": "Second U.S. Space Force mission this week to launch Wednesday from Vandenberg",
+   "source": "Santa Maria Times",
+   "date": "2026-12-16T03:30:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSHhJbWRidmFQbTB3WmN5TDM3QXVNYWNzOVgyRWIzbHFrZjk2WkRmSWRTbDZXaWJ1ZWh0N2RGT0gzOFJNQTh0VVFjYlkwNDdNdzlENjFISzk3SGRkVXNCYV9RaXhMWXdOdk9zdjYxaXlSZ043cldfUGpUclhsb2R0eFZkWVBzM2Zkd1QtRE4zdlljZWNoN3pwN2d5MnJ5dVRkZTRxaXgzUDM1eUJvckFfQldIMUdIeVFqSTFzbk5yeERWT0lxYkUxeHdqYUQ5U2dBTzVVcURRSDB0SmlEcHZpYnhqVXNwUW1LVVl0UkRLT1B6WDFwYmpXZ0xYRm9FUmRQdXFKWjcwbGtkT3h5RVNyWC04OA?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "spacex-launches-starship-on-ambitious-22-hour-flight-15-test",
-   "title": "SpaceX launches Starship on ambitious 22-hour Flight 15 test, but aborts booster 'chopsticks' catch (video)",
-   "source": "Space",
-   "date": "2026-11-13T23:20:03Z",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcEhQWFJRdTk2a2oxdnBsNm1ZUHdjSUdDNUtuQnloQjlTdHZIdXpVeFlQeTNNMk8xeE9uXzhpamdiTnZHaFY2ZFZZbmViSEhBYUxGTENfNXVtZ3RHY2Z2SGlqSXU3cEZNRmtZdDFUc3VHbERUbWFiTEFNUk4wTHF2TVBJblIxUFc1UnBSY1lJRnM5VnFLM3hfYVU3VEpvWW44NmxNSmtUa3pUUXdxUEFHWV8tcnpkUE52MWFOX1pLZjNldlN1?oc=5",
+   "id": "nasa-opens-comments-on-earth-venture-orbital-draft-research-",
+   "title": "NASA opens comments on Earth Venture Orbital draft research call",
+   "source": "CASRAI",
+   "date": "2026-12-16T02:24:23Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNUk4NFI3OTNLWkk4STJkQS1SMjhEYmtmdzQ1d1RwTVROWGtGU0tRcWdZNF9zWEstQ3FmZ2tUQlRJUFUwSkRrTkRIcmY0Ullfck1sYWhPU0VkNWItUUlONU0teml4MnJ1TEZrbkNoOExTa0IzVU1ZUzNVV3JDN3JUQXl5cEQ5ODVGSmZB?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "spacex-s-starship-flight-15-takes-off-rocket-lab-preps-for-m",
-   "title": "SpaceX's Starship Flight 15 Takes Off, Rocket Lab Preps For Milestone Mission",
-   "source": "Investor's Business Daily",
-   "date": "2026-11-13T23:12:00Z",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY1o4UW9WUTN5NEsxRmE5bWJWMFNCY29uZzBneER1OTJHREdoUzJmSjRhRlNjX05WN3NPdWtSLS1IWmxmdDlVSWtHQkR2QTlrV21lSE1NQmhnak1iUktyLW42NWlRbzQwQkdxZVh0ck5HRWhoVWpHQXRzcVlsejU5N3hRSmRpSkg0bWQ4MXY4V3ZTVEFTOGVRYkg4QUpQLUNLb2RPSGwzWWQxQ0hGX3czbl9WZFRWMXpTSlh2Rmx5RVY5RWd0cFY3X3l4NHE?oc=5",
+   "id": "possible-rocket-launch-at-wallops-island-expected-dec-16",
+   "title": "Possible rocket launch at Wallops Island expected Dec. 16",
+   "source": "WAVY.com",
+   "date": "2026-12-16T02:01:19Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREJldzRLdTN5VEpXU3cwZG5mYmJPcXUwMVQyVG05bXdLaG1SOHhTMC1jaFBRTGFuWHZudzZKTzYxZGhXSnk1Zy0wUDQzbzVOZkhzOGxaRThocHF1VTA5MlBSbFFZQ0plcmdBWS00RFNjVkFzMExKdkk4UDNaUlN4dkZydlpnTndHejY00gGQAUFVX3lxTE4yLU95eHZvcmxicUQwTDN4WXF4RjRhWGlCeTVpZms1OFJ2bXMyQ0toelIxTjRNV2F5eFhyMzBCNE4zZ1pRTk02U05wVEFIckdLRXhIY0ZVUHBUcUhnVi1nUmFCZFhVMTRNcW9ZaFlZWUIxSkhtRGFYb0lISkFsWHlkMk9Nc3VHeWhmS3diRldHQw?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "spacex-launches-milestone-starship-flight-to-demonstrate-ful",
-   "title": "SpaceX launches milestone Starship flight to demonstrate full reusability of orbit-class rocket",
-   "source": "CBS News",
-   "date": "2026-11-13T23:03:00Z",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSZjU2emJ2X21oRkFSWllCbXlQSVBWMVJPLTdqMzJ2V0VFVmxsOFN1anZZblpZSFhxZ2xjSE1uU2psLWFQcFcxUVhZNExCS0Z2X2Y0WkpSNk1MemVSNExKRndCVTBEVzRzUEJ0SUxDbEsweFBGN0g4?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-launches-starship-in-key-test-flight-of-massive-rocke",
-   "title": "SpaceX launches Starship in key test flight of massive rocket",
-   "source": "CNBC",
-   "date": "2026-11-13T22:50:16Z",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2RDOFRVRzlYRXd2UzRoU2NsT2loVFJOS3RKTWtsVlZrNm54WWhoREdoelVzai1odkR4VlZyLTN2V093VlJvSlhUTlFDMUJVbDRmQ3F2NV9IbFpBZmRlaUNoaWtuQ3h3eXdWTXFfWlI1YW1LbmhQaHAxN21Ua29fOVNIMS1uQklmdGYwU2JNUnQ4Wl9jdVl5OFpLZTZDdmvSAaQBQVVfeXFMTzdKdnZ2WjdnZFJEZWJVR2tPWHZSQjdXcjdtMzZBNnIyZUdEM2dEU2NWZV94d0pFeXZPZDFlcF9MOHkxLTlNdlZHUTFRR2hBa3hWb3cwa2lRUi1GMm1rQTVycmh6eVBpaFJUZllYOHZPT2J5UXZaNDFfamdNVks1THFnaTl6RWhpUngzYUZMUzJhZDIxTlFzb3cza0NWaE9RSlZDTUg?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "old-tech-blamed-for-the-ground-stop-that-caused-flight-chaos",
-   "title": "Old tech blamed for the ground stop that caused flight chaos: 'It got overloaded'",
-   "source": "NPR",
-   "date": "2026-11-13T21:55:13Z",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc2kyRDhXUVQtNGF4QmxZMkY5Z0dhNFdqVE5DM2FCdGtsNVVZaVJYLVRJcVVBSlZsRmQ5TzlOekhxaEQ2dm85aTNjdWFTc0puQ2xDTjVQdld1NVRpcEtDeHVYODZ1MC1nbGhhbXR6OWwyV2E0Q3g0cWNEajVhV0F2d09IQy1Ydw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "thousands-of-flights-canceled-or-delayed-saturday-after-faa-",
-   "title": "Thousands of flights canceled or delayed Saturday after FAA’s nationwide ground stop",
-   "source": "NBC News",
-   "date": "2026-11-13T21:09:00Z",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFpNUWJMU2ppemowM1BHcmRhZTc0YkhQTjl5ZVdTX0VIVlhwOGJESXdjcUhiM1lkbWZHUTJManlCYWRWc3FGWVpIUUNSSWhNeGM1TDN6UnJKSUZUUnlpS2Rac3J0M1RNcTg0WmRGYXlfRjlLTmtwd1FXcmpCU1hBX0sxUW4xbTczY1BOcUt6RkhyMzN5Y2x2TTg3MkJlTzBFLWxmdlNQbnlHVkRPeHg0TEI3VWg?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "faa-lifts-ground-stop-after-more-than-four-hours-but-flight-",
-   "title": "FAA lifts ground stop after more than four hours, but flight cancellations will stretch into the weekend",
-   "source": "CNBC",
-   "date": "2026-11-13T21:01:17Z",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaSWNTSW04MGV3d2hOSXdvNmVnRC1lemI4eE1jMy1KcWdKWlYwUTgtTjhaX1NJb1I4MGxmYXFTeFZlOGxtUlNZaVJpY1B5bEtEb3dsN0VPa1FqVC1vSnlPSEp30gFnQVVfeXFMTnZoYjh6WHJtU0UxdzlLLUpaeHpaQ1N3WHpHRm9NSWRpZWl0RVB1NHhpYzZCUU1feU1iVGp2LTJzSXIzMzZzWm50dTVWQ1J4dXhEQVBqbnZ6QklNLVdwV0NMbGcydFVPOA?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "instruments-on-nasa-s-roman-space-telescope-get-in-sync-for-",
-   "title": "Instruments on NASA’s Roman Space Telescope Get in Sync for Science",
-   "source": "NASA Science (.gov)",
-   "date": "2026-11-13T18:54:51Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORjhSRE1mN0w2SzJONjRpTEwzZVZrN0F1eVNQa1Bwd203cnB1RnBTSnVOc21wTGMyZFlYT1JHZGZOMzRaREhhQlR2cVZzSzFLT0FRYUFpODFWZE9PdFF4SWlkNWIxSXdERmpxY1Bra2UzUHQ4NzR3WHpEZklLSXRLRnBCcDdYbEJXWS1xU0NGNWFtUlA3QTB4bW5JU1lZQ2xYUndhUTlabUxaTGpaNmd3bkY4VEdYdw?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-next-starship-launch-could-last-a-day-and-you-can-w",
-   "title": "SpaceX's next Starship launch could last a day, and you can watch it all",
-   "source": "USA Today",
-   "date": "2026-11-13T18:27:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUxXOUJpcDVWeFVVam9fRk16cnJudkJUZFN6cVhPRms3V2plZnpiMERpbFRtbVR0RWNuV0Q0bTdaRUJJdkF3ZGZPZG8tV1ViTERsSXRwUkFHZmt2VjJNMjIwemhoYVNmcFBlZUVCZVVKTXc4NTJKQlE1T0x4Z1lPTlZTWHlsMnBuZ0RGa0tsLXhxcWZyeFdTUkM5Um1jQ0VEZ2h1UGdmaEtmd09iTmI5eG1QVGp5aFlQOUsyRnhfVzlXZDA?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "watch-live-spacex-s-starship-flight-15-plans-to-return-to-ea",
-   "title": "Watch live: SpaceX’s Starship Flight 15 plans to return to Earth after space launch",
-   "source": "NBC News",
-   "date": "2026-11-13T18:10:03Z",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU08zbWJ5RWxJUkFHYjdyNkd1WFVVaHpQOC1PbjlrZFVzUjI0NUw5UDAtY1oxRWRTeFZId0p5eFBYS3gzMlJoQ0FIZXd0bUE5Rlk0RVBvQl85QUVxc29MMk8xTTRBcWlyb3RoaVg0S2F6VU4zTlpDcktSMVdSeElrV3h5TWcwX0tDc0lSMjJucEh6S0ctU2xlT25RZ2pHeENm?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-faces-key-launch-test-tonight-with-double-catch-of-st",
-   "title": "SpaceX faces key launch test tonight with 'double catch' of Starship and Super Heavy Booster",
-   "source": "Yahoo Finance",
-   "date": "2026-11-13T17:00:32Z",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQazk1NmNOT05GMDNaZTlTWEY4NDU3dmpmclVsaU1QNnRoSnRUWmtNWUxxNFRRV3BoN2NmQWt5ajN1cXpxZlFycFJ5Tk44NFQzMzc2UVNoY2hZSHZHcmVnMm1TMVBuN1hNTnZoNnd5dFBqSlZTdGJUUTN5OUVWZTBVbkJlaXhjRFNzMlBZS2NXVHpaMGx4VmdVQk9qeUJJNXEydEw2eFRnVXZCLWxObnA0bEYwUlV6WkN6V2J0XzAtMjRYVTVfNWdrMmFzQVpvYnQ1bElSdEtjRGtsY09KQ3NGWjBRdVNwdWppT2c?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-s-latest-starship-launch-skips-attempt-to-catch-the-b",
-   "title": "SpaceX’s Latest Starship Launch Skips Attempt to Catch the Booster",
-   "source": "The New York Times",
-   "date": "2026-11-13T14:30:31Z",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU19QSDFZQkMwb3l0cGRXMmIwYnN1Zm5hVEZXd2J2X3BOVFBCeFZrRkMwSHVNTi1rT1FYMWUyOGRqa091UTBFRnJvckdpaXRqSkU4aTR4Qmp2bTFLRWk2S1RNTmoza3NJaGJrd3VjS0JoYmJHaWYzMXdLcVJoVDQ1ZHhNUlVESE44SmVj?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "double-catch-drama-why-starship-s-flight-15-is-so-important-",
-   "title": "Double-catch drama: Why Starship's Flight 15 is so important to SpaceX",
-   "source": "Space",
-   "date": "2026-11-13T13:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeUF0OVZiVkVsSWtMRzRWSDRmNkpwaFVGQkNYeFdvekE3WUFZN1FRWE51ZVFDZU5JTHNKWnZ3NGVQb3NUVGxpWWFqbXdDbWlHQW9xRzlVR0NYa0VXTk9OU1FqY1pFUlkzSFV0bWpMeXFKdWNQaG0wSkt1dWpOVUtVVlJjbV9hZEc3TVozSk9sVXZKLWcwcjh6amZKSURKU0VSc09HdS1wSFBacUdDUmwtQW5YSGFxcjRGMG81NFJ5T3NZcnpVSWlB?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "rocket-lab-books-515m-in-neutron-launch-contracts-incl-us-sp",
-   "title": "Rocket Lab books $515M in Neutron launch contracts incl. US Space Force",
-   "source": "Dealroom",
-   "date": "2026-11-13T08:21:52Z",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUkZhazk5M1R2MVdiUG5xWll0ZG0xYWE0WWpVRnZQdmUzd19IdlJGQTVHQUNBSEVTWDQyMG9fcWhySDRpaE1pdFJDUnJYSDIzNVNrTGNBbmFfWEhUZnp5OWxMMTE4YU1HMmtkdU5kczhQZnNJSE80Qmh1SThvSE9QdTVuYWtWU0ZFeGJib3d5Q3lLOTFjT09yU0YtQW9lZWV1SHRrWUdn?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "launch-schedule",
-   "title": "Launch Schedule",
+   "id": "live-coverage-spacex-falcon-to-launch-data-satellites-for-th",
+   "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
    "source": "Spaceflight Now",
-   "date": "2026-11-13T08:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wZWpVZlVKQjVMSmhRMDk3M2xBNlQtRXZGOTIxd0V6dmljZmVBRk9HNFlrMzN4eUUxdngwU2ZJSjU4RjhjaFVGZjdTdm1ZYW9xZXE5X0p3?oc=5",
+   "date": "2026-12-16T00:40:49Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5",
    "approved": true,
    "why": null
   },
   {
-   "id": "starship-flight-15",
-   "title": "Starship Flight 15",
-   "source": "SpaceX",
-   "date": "2026-11-13T08:00:00Z",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vNXBfdXhzTnJReWZSYkJuczA4ejRpc3NlRE1VcEZlcWFUQTlIWjJGbENNSXIzVmhqVTFRQW9ZbjZLbW9hR2NHWlB6UFJMdkxDbUh5NFZUS3F5cnBjbG5Z?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-launches-classified-mission-for-u-s-space-force",
-   "title": "SpaceX launches classified mission for U.S. Space Force",
-   "source": "Defensehere",
-   "date": "2026-11-13T07:59:56Z",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYzNnendqRkxjOTNCdHpaVl9rNEZGWXA5RllCVURfWDU1eXktZnBKOGRVMjdkS0EybzJwYW9YaHRpNGY2cmk5dXViVkJnb0FPMnNpQTdpakdMZjEycVlJNFQxOXF1YmtzendRZ3JnS3FrSllYOXFfZ1NlTU1qTnUta1V0LWxtSHJIU1E?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "watch-spacex-attempt-a-historic-starship-launch-and-double-c",
-   "title": "Watch SpaceX attempt a historic Starship launch and double-catch landing today (Nov. 13)",
-   "source": "Space",
-   "date": "2026-11-13T05:05:00Z",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNHFNbXFIdVRRLUtmNFBVVk0xUlU2aTJMUG5tdUIzQ1ktT3ZuRUVuUlhpSlBJdkRTNEFLYmY5YUZ5QlZPMGdIY1FLZVZJWXRET2FRQ0xzdlA5SDlyVVU0WW9PSEJhb0pNX1R0OEp1bEJmczg0ZHQtUXUtUkJFZ2VtOVR0dFFTcVRaaVFraFNlMGFQcGtSbG5tSExsWVg0MmFSa2cxVE9icmJiWTFGVUVjYzVkYlI3cXU4OFBhUjc2OFZQNmN4UlRlTDQzZkY0QWV0dW9XcU53?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "vandenberg-supports-75th-launch-of-2026",
-   "title": "Vandenberg Supports 75th Launch of 2026",
-   "source": "Vandenberg Space Force Base (.mil)",
-   "date": "2026-11-13T01:21:02Z",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMV82eU5XRUhfaWl4dlpxaGlYeGowNmhxZWROeDl4NnlRVjRVS3BoMUxVUU5kMXdzc0FvY0pZUFRyQTRhUHF4TkVrUnVWU0wtY1hiQ0Y3S0FuRWdfLUJoeU4xVDFyMjJVeUFVX1lCUzd3M0dRTzZSTkpzdzFaSWVPTm9IQlJvNHlmNWlPX3QxQnhPUk5qUFR6RXhDakx6ZDVRSWpYT1djWEhDYV9IRHBITHlLRzc1QQ?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "spacex-launches-starship-flight-15-c-span",
-   "title": "SpaceX Launches Starship Flight 15 - C-SPAN",
-   "source": "C-SPAN",
-   "date": "2026-11-12T23:42:04Z",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcUFyeE9Oakg1bUstcjgwNU02UFVhRTBmTVhGaUJaU3FfRFZDZ3RVWDhiMW9ScENHdDZWUVJ1VjYwbzM5M1A5a1d5UzZ5ankxZURWX2tPQzFjT0dldXBfLTZYYTUzMktpeTF5QmF3Ymt2WFl1RG9ZaGItbkRoT2EtRUc3ZVZqQ0FPTWtRTlQyTVNmNV9UNXc?oc=5",
-   "approved": true,
-   "why": null
-  },
-  {
-   "id": "air-and-space-senior-noncommissioned-officer-ceremony",
-   "title": "Air and Space Senior Noncommissioned Officer Ceremony",
-   "source": "Vandenberg Space Force Base (.mil)",
-   "date": "2026-11-12T22:36:45Z",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOG5KVUZZdUsyd1E5RWFUc0VLZFhDRUN6eXZVaFRlWnJDYjZDWTJMei1OTThFWHVrWEtWVlA3c0FJNmtnTWlLdHVjMFdfU0owallaUk1wTUpXaUlJWkpfWURYR2pJaHpjY3YzRU1oYXhCbnFMLTl3YW5obTZKRXdHVkdVVVhGTllLQzRQcHp1SlVfNzkwV1NNbTNXblZDVG03MXd3cjNOYS1ybEV1U3NINmVWdEF2QzI5VUNkMUt4TTBaRmR4NmVDSQ?oc=5",
+   "id": "making-an-impact-johnson-recognizes-fall-2026-interns-and-me",
+   "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+   "source": "NASA (.gov)",
+   "date": "2026-12-16T00:30:35Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3piRF9JYUpyYmlSeUs5Z0VKQ2lmMmtsOTNUdjF1Tld2YWhpRE5KLXZBTjNfT2d5eUZNQWZGTUhrSWJJMHhxeHNZVG1HX3dveTFMdEFIUGI1Y0lfSTFoTnVkMHBucDMzTTdvdVNwRlRrMXlkZFVHU1lzQ2VJS3U0X2pmQWQtbmhVaXowUHVnMVhiZVR3WXExTTRqaGdQQl9leEhqN0dGZFUxY21FUERFWUxXM0tMaXdLVHc?oc=5",
    "approved": false,
    "why": "no impact keyword"
   },
   {
-   "id": "nrol-136-mission",
-   "title": "NROL-136 Mission",
-   "source": "SpaceX",
-   "date": "2026-11-12T20:51:54Z",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkUUh0cUxWZWp0UjJtQTBpZ0NudTh3OWRHUTdLaGNJdmZtOEUtSjcyZlJiZ0dfNUVkbUo0eE41VGhJdFhZZkNaRHJQamoyOUlr?oc=5",
+   "id": "nasa-s-roman-space-telescope-turns-off-a-star-in-stunning-te",
+   "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+   "source": "Science Daily",
+   "date": "2026-12-16T00:20:03Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNY1Itclo4SU9EalE5ZnE4Y0NnSl9aRHhVa1dSZWU3M2JMakt6UU9vbGVSMk44MEhpV0pjNkpNNmVZOEZGNXRCMzFUbGR0M1pvMFEzYjMxRVd1UXR4dER6STFYeWp0aEFTSTJTc0JHUQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "blue-origin-renames-blue-ring-to-raven-after-nasa-taps-it-fo",
+   "title": "Blue Origin renames Blue Ring to Raven after NASA taps it for high-speed lunar support",
+   "source": "WESH",
+   "date": "2026-12-15T23:03:11Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRDFubW9sc1VZUzd5YTBDWlBQLWg0UVY2em1fNlRrQWJ0ODRGd3VBOEUtY3FpUEF3SlVHZWwwRGowQzB2aGZxVGNjZlhRMFB0VUY4REVCWGxIdjB3bHcxUXRBcHFHdWxIRDRaZjhWam1zU1lqRUhPNkNVR1FLQU0zY1RrMTF2SmtSS1RGQ2h4WTltVVE?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "fcc-clears-8-billion-rocket-lab-iridium-deal",
+   "title": "FCC Clears $8 Billion Rocket Lab-Iridium Deal",
+   "source": "Broadband Breakfast",
+   "date": "2026-12-15T22:59:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHp5RDJhVWZzbU52dk5fbDV2ZGdjTW96bzdORXUzbGxFRS01QUNTSG5LdnpzcDBXUWRkYVhfSGRhTFU3eE1Hc2JIZDJDOW1RYm44Ul9XSXpScEoyUHlPMHhCam41ZTRULTFwU2pKZF96RDVzUkpnWHRHUUlVTXhEZ1Nn?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "fcc-oks-rocket-lab-s-8b-acquisition-of-iridium",
+   "title": "FCC OKs Rocket Lab’s $8B acquisition of Iridium",
+   "source": "Fierce Network",
+   "date": "2026-12-15T22:50:34Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVhIbFZKQ3JEZHdEeDBDTWpyTjJCTldfSC11S0Q5S0VEck8tZTJacWVTaUNOYkpFZzQ4bzhHYWVCaG5xNlFCbjcwY2FGT0ZHYzBQM0x0YVZVV0xjNU9MTTBDSjZHX0lxcnRpQzYyT294RGZOaENIUXZBUjZ2MnBMcmlzMWlvNmh4TEE?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-musk-plan-double-tower-catch-for-starship-flight-16-m",
+   "title": "SpaceX, Musk Plan Double-Tower Catch For Starship Flight 16 Mission This Weekend",
+   "source": "Investor's Business Daily",
+   "date": "2026-12-15T22:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHZPXy1VX2VDZzdJZGJFSFlDcFRpbkxjZENtMXlqdjBja0JTUWtwd3JZOUdPdGlzVnhHajFSQkZEc09MRnB5VlZrMnJOVHFaV2RQd3pxalZYcm9HdHpXZU5IVmh1cWY3QWRqSG1ydklUN1Y5UEZXelQwODRKRFBPUVdZYXNvNnRmanRJR21MU2pGZmN5UWZNamVBSW1NalVzekkyOVpUV3E?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the",
+   "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+   "source": "Space",
+   "date": "2026-12-15T22:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanZIc1JCZElHOEtqSHVzSFJVYjhCMklDbXZCd1RET0lmMUhSWkVsWG5KcXB4UEoyZVByamVMdDNuWmpRT2FUMXN1VndIZm1feERrMnY0cUkzR1lWV1hPWFA2X211eE1UaUJTQndzSzdtcW5xMmVKTUYxWXZ6TjRYLWtsNTB3VlZ1aXlBWFFrYnhEdktyOG1oZnBZQVZPODBNNllycnY2LWFVam5zQ2ROb1ViUVFud1RIS096cEluaEl6Zw?oc=5",
+   "approved": false,
+   "why": "screened: \"dead\""
+  },
+  {
+   "id": "3-dates-in-2027-that-will-decide-where-rocket-lab-stock-goes",
+   "title": "3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next",
+   "source": "Nasdaq",
+   "date": "2026-12-15T21:52:00Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNWpKVkl0T1huZ0xZOHVBSVhMN2VvN1JUMm1RU3NvdjkyQXNvS1ZIdm01eDk3ZWtGc1dhOVBGRGg5RC1RendGd2xLTG5IdWxuc1p2bHJPY25jM09ub1hyNDc3NkpDUzV2SnlJSWplMXQwMFlwWkJqZVVSRllCZU1wYnZCb1lWMmRtYmtzeVIwWnRfTFk?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "nasa-sets-coverage-for-crew-13-dragon-space-station-relocati",
+   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+   "source": "NASA (.gov)",
+   "date": "2026-12-15T21:26:50Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnNKc1Z0UXFmVHZHeGkyamtpbEhnS3psYU1ZdU1qX1I4OTEtWDM0YmRnSncwR3oyZzV6U0ppcGRvYldUWFFkYTFMX0lRX2ltSEpMbElObFJzOEptOW1PV25zVE9BUkt2Z1NWVGVoLXlNNG9vM1dVN3ZFOGNlMzN5WjdMYTdLY1pOU1VRRnFYNktzdWtiVk9LM1Y5cjNVQQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "nasa-eyes-january-2027-for-uncrewed-starliner-flight-after-a",
+   "title": "NASA eyes January 2027 for uncrewed Starliner flight after addressing past mishaps",
+   "source": "rocketcitynow.com",
+   "date": "2026-12-15T21:22:41Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMDRpdjNyTFdhUElocEVlRHd2RWpMSkhPTXdZNldadlR6MzVvU1NMcnBvVzQ3cFdxM3dycnhRV0o5QjRKNjhJWldBci04R1k5Rk5mRVFwVDdSbnN1Z0F6RjB6U3NzclpTa01JMEdPejlhU1huczFXbW4yTXkxZGtOdW11WHdkMGR3U2xBZVRLaTVuSHNBNWVuSDJjWlFoSGN0QnBBdzMzMVJkMFU5Tkl5YkdISXlmRERQVnhuajUyVmptMTRoemZPUlVIMTJtRTltSzFBSjVMWGN5REJ5cFBmT0tyZlAzZU5CaENKVFRLTjF0U09aWEV1cVBtUFdFQnF4Vk1qVGo3cHpVa00?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-targets-dec-20-starship-launch-in-bid-for-full-rocket",
+   "title": "SpaceX targets Dec. 20 Starship launch in bid for full rocket recovery (SPCX)",
+   "source": "Seeking Alpha",
+   "date": "2026-12-15T20:45:42Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWHVfS18tb1BBbnk4c2YydlBRV2xINjR4WldlVHRyRW9nMUxBSmJDQnJPOEFEVVdJNzBqQVh3cVQyUzZLb3pJdlNqOUNwLWpLdXpqY2loTjdTVVFRWThzUVpuME9rYzNKeF9lYl9CS25jYnYyV3BsYktTbk5ldUlIamhHT2YwWXJxNFNIUnllZjdPc2I0Wjdpckhqa3N5ZG91U2FmVll0SzlNYTg?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-sets-20-december-target-for-second-starship-double-ca",
+   "title": "SpaceX sets 20 December target for second Starship double-catch attempt",
+   "source": "FlightGlobal",
+   "date": "2026-12-15T20:39:00Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ0M1aUFWTng2NkRSWlB4QjVBekRGTGVCeFhuWXBGdnc1dnhadjhoZFduU2dXVkViRHFwblExeDdUS1JkZFNXNDhISUlackoxNmh5R1ZPaHJrcGRLcVVvcUFqZDNhcVQtRy1paHplU3lTQVg1WlZ5djdneXlZWDJTY1hxQU9tQ2RXZlltT2FlUzNOeVBxSnotbmNXalpJWDF1SUVLNWlrYUpqWEVLaUF1OWZ1eVFiQQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "you-can-add-your-name-to-nasa-s-dragonfly-mission-to-saturn-",
+   "title": "You can add your name to NASA’s Dragonfly mission to Saturn’s moon, Titan — Here’s how",
+   "source": "WBAL News Radio",
+   "date": "2026-12-15T20:32:35Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZnFCamp0X1U4eVNhckFsWTU1a0RqRU0zNGVFRHlxUF9CUG0xWC1WcnZyUEpWVHhXNGxlTE4xVVFSZXR3Mk1SUkQwRUF1aVllMXR6cDBhY3pFTTlWbkZlbmIyTF80QnhpLUVDVzlyMTB1RjlndUxIRjlyVDBscFJBWjRDd2s0eFpocnVucGw0V1RqR2RULXdIVHUwUGhsWUFOM3Jj?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-rocket-launch-should-be-visible-in-phoenix-this-week",
+   "title": "SpaceX rocket launch should be visible in Phoenix this week",
+   "source": "Phoenix New Times",
+   "date": "2026-12-15T20:30:33Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHlHbWliUlRQbFczQnZMZzhTeDZ6alVxYURDQ2RpQS1YLWVpMzNCQlpJQ1FmdjRGajQ5RTRJVmdyaVBENFRWN1lUNUNPcmhXR1FJSnpuRXhxa2R4Y3VkMWJCNDZ2R1VfM2JHOVNfSFR4ckx6TlY3cnBROF9QMXdCOHVxV0VJNTJhemxmTi1xUVJJVm1oUXNERl93aDdGU3pVM1Q1VS12SFJTUDR0?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "ussf-491-mission-set-for-wednesday-evening-launch-from-vande",
+   "title": "USSF-491 Mission Set For Wednesday Evening Launch From Vandenberg Space Force Base - News Channel 3-12",
+   "source": "News Channel 3-12",
+   "date": "2026-12-15T20:22:20Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOODlvenk1R3ZBZEpxRE9vSHJWNDhGN0MtQjMyUjhialVPU250emhrRlh5ZGNnSHV2amZpSFdZVXpGbnNOaUJRTllicHJNYWdDT3Fjc2Z3andabEZUemdZeHgxNzBwN01fbkRYc3dTc0VYWklQZGtkMUVfMEZlbXBWZHdEZjM4Zjd4amdVLUN3bm5DYjl0bmhJcmhPTnlvYnRmTUN3VVEzQzBIeGJQaFJIdm1KeVVXR1VkUjkyODdDcXM5dXo3WXNuSC1hRnNLdw?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "starliner-spacecraft-that-left-astronauts-stuck-on-iss-prepa",
+   "title": "Starliner spacecraft that left astronauts stuck on ISS prepares to launch again",
+   "source": "WKMG",
+   "date": "2026-12-15T20:03:32Z",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmg4ZGRFdzE1Nnd2eHRwQ1NXQWQybjJDYm1JeWFtSWt3dGRJeXl5aHlWN2NUeE5CYjlyb09pWDZIQ0lnZXBkeXY1WXNXUktpT0lCem00RWx2TXRqVURIMUVDLUtCc3o3UVNzODg3cUZSUW1yaTE4VFAzT3RiekUxbjRqSUhRdVphd0VGQmNfd3dsNlpnd3pyWU5OYzFhU3dKUzNqazNVZllQSzdXR1pfLWtzaDFVdDdENkFmd0g4LXpBckh4TjVZN2JyeEluMHJPcEE?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "nasa-s-muse-targets-late-2027-launch-assembles-key-instrumen",
+   "title": "NASA’s MUSE Targets Late 2027 Launch, Assembles Key Instruments",
+   "source": "NASA Science (.gov)",
+   "date": "2026-12-15T18:43:15Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTZQZnRDUzRqNXNQU3ZfUEdzekg3a09zRW5aOElpQ2luRHBmOWR5UUtUbkFmcEM3SGhwcWxDOEFJcXEzZ05ieHJncTJzRDc2VnVsMVYwbEpfSE5hTndwVER1eUxORWpNcHh1U0NiWE5CenBxa2pMYU1rb3JDazcxVXMyYXVsYXg4RXc4cGRmd29yaS1CX044d0pBaTJCRk1hTzRkQjdfRURzNjIwU1E?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-is-ending-2026-just-above-its-135-ipo-price-here-s-th",
+   "title": "SpaceX Is Ending 2026 Just Above Its $135 IPO Price. Here's the Price Where I'd Buy for 2027.",
+   "source": "The Motley Fool",
+   "date": "2026-12-15T18:15:01Z",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS1hpZ3dwVkJscFFuUlpsWUdJRFVITDNHMWhuQUt2RUU1MlNoRVBRVDRjejRodG5QV1ZNQTBkRFVfOW5HWWxHamFyTDEwVzVfeGg5ZmxvRERNdDFrRlRGeGZrLXA0SnU2UXdJaGFtYUMxRnlPazhCcy1sZDk5SEp2X3QzQy1wYWhYX3JXZ3lHTEI5OWU4cnNXdEt2UzBfQnAzdFE1YS1tNGZZQklxMThTU1NFdUNFWjBBeUt3SXFtOVRUZkZkbExrbkFuaFZZSHRiTGc?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "rocket-lab-stock-jumps-on-record-23rd-electron-launch-of-the",
+   "title": "Rocket Lab stock jumps on record 23rd Electron launch of the year",
+   "source": "TradingView",
+   "date": "2026-12-15T17:03:25Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjhmSTlKTHlmaWdreUxqTDNQVV9SMmFxVWZxeWxEbkJ5S2w0VGtkXzRJeDNDc1RlNk53OFM0Rjg1QXpnMDF3UkJMV09FMTVpUEpieVFCYU9EbnJLQVdaZVkzNzVLc2UyVktQZDd6Yjc1WWNpbG9yclk3LTdpNkc4TmtiTkxmQWRURWhuUHZtWUYzR2dEd05ta0I0ZmtveURNVDlpUm53T1ltTmZTYlR6dnc2Y2REb1psMVVta1JZREhZQkE?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "white-sands-missile-launch-inspires-the-next-generation-of-s",
+   "title": "White Sands Missile Launch Inspires the Next Generation of STEM Leaders",
+   "source": "Army.mil",
+   "date": "2026-12-15T16:30:50Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMW1tTXN1aTk5V0thOUFuU3BPTXR6LTE3WXZkbzRzMzJGaVY4dmtwMlI0V1dqdmlHWnFVRHJoOFI3b2J0Zjl0ZmRSMEZlWDNZR2k0TzN5T3NTUmZMcnhla0Y5ZGZiYkhUVGQzU1VCOE1ETnBnQVhnSkc0a2VlVHVXWUpxRWpUUjBIR1IxYjlOckg0QVRDaE5WQmMzZWFleDNxemh2YjBacFp5ZWvSAbABQVVfeXFMUHZiS1RlVERpLXd2OHE0aWlTZTBQbzZLcGtWVTlHVGtXb20tTGk1VUdJX1AxQi0yYktYZDM1UENQRFc4RUdpNGNOUTI1OUdkREN4Ym1RaWlVVUdBVzd5a0owbmVLNUdhZnozcUNXSVdpTEJuX3Z5UUE3S09JeTZiMG52ZGV6Mmp2ckVQdzlpeGtFT012a2c2R1JkYTdiLTM2N3psTTliaHFtUTJtNzFoOVo?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "why-elon-musk-s-orbital-pace-could-push-rocket-lab-to-111-in",
+   "title": "Why Elon Musk’s Orbital Pace Could Push Rocket Lab to $111 in 2027",
+   "source": "24/7 Wall St.",
+   "date": "2026-12-15T15:45:00Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM2RCY3dMbklsdE9sNUIyTUR0cWZHSVdTNnFDTGpUVXRheW9rQ25QQ2kyNjRzV2tmM2daRnI4NmJHTUpQVEkzckJLeGo0bkk2SEJLUE50SURVSGNjeWE2TGhDRjVUSEwwRmZsOVVjMzNCZV9hVkNQTGxkZndTaDdLTUkxQkx4aWdKYVFFUC1OVlNnc1hZWlR0UFRKM0hELS0zZjRncnFWT2xaenVq?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "after-2024-issues-nasa-and-boeing-clear-path-for-uncrewed-st",
+   "title": "After 2024 issues, NASA and Boeing clear path for uncrewed Starliner flight in early 2027",
+   "source": "WESH",
+   "date": "2026-12-15T15:42:00Z",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVhXclhhVlJiNHZvVzZTOTFvd0k4c0JFbEZaVzM0MDVLQlJmZVJOR0xtdG5fYncwRGFNaDZhblQwV0hrb3gxZGtWenByMkNZVmpZUXdFT3R5TFh1Zk9qdTUxUjF4aXdFN1VDdEd1bjhHVkkxYlBzekxNWXRjNWlKT2NOanY1QUE?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-licensed-to-launch-starlink-services-for-syria-nation",
+   "title": "SpaceX licensed to launch Starlink services for Syria nationwide, Damascus says",
+   "source": "The Jerusalem Post",
+   "date": "2026-12-15T15:32:54Z",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vc25Xb1RGQWpPR2o1a2tVSlNCX1hac0RuOVlvVWpmV0NHczJDajJ4M25yWmFNWURCeGs5Z0lHWk5iU0hqc1ZLNTJfTXN1U2NuYkZfUHFMSkhhS3FlRHg3bU1hZk81WnhQOG5aMw?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "starliner-1-atlas-v-stacking-begins-for-2027-launch",
+   "title": "Starliner-1 Atlas V Stacking Begins for 2027 Launch",
+   "source": "TalkOfTitusville.com",
+   "date": "2026-12-15T15:12:04Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdHpLVmpKY2ZBX0tLTmozazlTeng5S2xQYTVDZGc5RXRTd0cxUzBqaGNlSW9RT0RJSDJZS05wV1FNUEtEeDJEM0FQRnNzTmJUWGNDaHQzVnAxN3VlN282cEhnWjVlODh3QW1XV19pOHB5eW9BdjJ6VXlIRTJ3Z1R0MEhzVE4yR3ZnUGoyVEN3?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "usps-nasa-launch-commemorative-stamps-into-orbit-to-celebrat",
+   "title": "USPS, NASA Launch Commemorative Stamps Into Orbit to Celebrate Nation’s 250th Anniversary",
+   "source": "USPS",
+   "date": "2026-12-15T15:01:15Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObS1sdUtKdm5hdVd2Vk1oc2gwdXJBUS1lR3pyZlJKWHNWeUNkY0ZWUHdsbWl3NGozMS0yeUhQQ2xxZTlMaHd5RjBjVU1KVE5kdW9rVFc5MzZtQm1KZjlqQWhyUnZUWk9tWDdJbmF4YXpPQlZ6TTllVzdQbGlVR2gxbm14ajVsVHluSmxJMHEyTzZMYmdPbVFHTmU5NjRua2tEd2pwRlhQMkMxSjRrYmw0eUF3?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "the-satellite-launch-market-is-broken-how-might-we-fix-it-",
+   "title": "The satellite launch market is broken—how might we fix it?",
+   "source": "Ars Technica",
+   "date": "2026-12-15T14:55:42Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWYzSmowM0toSDhhY0RYcUIxWE1SUTdiQk5TRkU2MWZVSVY5Uld6amtjVDZ4MmpySkdabF9aOHBjUndXZFlKS0MzTUR4NVpSeXFYWk5iNklCYnR3dm5vQ3hOanBtNVQzUmt5N2FsbEhNMTNFcnhvN0RLUUYxTnlXUGhhZkRpLVlXMFlURDBHV2FzbDFBdkE1cFVBelBkd1RGdndMVWdrVDI?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "here-s-when-spacex-will-try-again-for-historic-double-catch-",
+   "title": "Here’s when SpaceX will try again for historic double catch of Starship, booster - San Antonio Express-News",
+   "source": "San Antonio Express-News",
+   "date": "2026-12-15T14:54:37Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRHNpMEU1WkotS0VJTUl1RUU4X0JOOGJIYno2YjJodEU0YVdvcDR0QlRPd082eFB1Z1dEeU1HU2lVLXdVczFMTVo2c2lfc0ZqYVN2aFR0ZXFGeF8zTDRabEZtMU0tbW5fWGZJNDd5NFlMM0dpNHVnUy1EaGV6VkFaMy1saVVEMjViZDJZc3NheVhoNl9yV0NRWUFDc0VjM1VB?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-sends-space-force-tracking-satellites-into-orbit-from",
+   "title": "SpaceX Sends Space Force Tracking Satellites into Orbit from California",
+   "source": "재경일보",
+   "date": "2026-12-15T14:26:36Z",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TTVZpVEpKR0EzTko4dEU3ZS0xQ3lkMlpxRzZiMHRsSktrZWpVQVl6NXRSaFA1M2pJbXFVZUxIMkNILVRxa0REWEdldVQtckVHNXF0T1kteWdJdnV6SGZjRW53?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "nasa-plans-new-mission-for-spacecraft-that-left-astronauts-s",
+   "title": "NASA Plans New Mission for Spacecraft That Left Astronauts Stranded",
+   "source": "Newsweek",
+   "date": "2026-12-15T14:23:00Z",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMk41cDFOZWxZNDJmdFpVeG9BbGFETllUd3hwR0FaOWY2NGxGdEd6S1R5SzM0Sm9VbzFfdUROdmtrUzVMRjdFdWlteEw5MlFOQ2xqNFluQkRuRHRDOTNNLS15NDljSUFKTk5iYzFDSV9UQzRGMjA3Yl91UDZOYlJTTXc4ak1TQ0Fkcm1hdVZXU0RDQUFSUVlPaUFUdUdiQQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "rocket-lab-flies-its-23rd-electron-mission-of-2026-lofting-a",
+   "title": "Rocket Lab Flies Its 23rd Electron Mission of 2026, Lofting an Earth-Observation Satellite",
+   "source": "Nature World News",
+   "date": "2026-12-15T13:46:30Z",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeHhMZUFrSFFESjJFVjNQT0hQci1yMXU1a1lDM0NDQnAxdGFQN3FXZmRUb1RBQzROaWpKSUR0VHJvOXBhVjV4NXFuR1dYNHcxbWJuZHp1c1EtRnRfbnYxRmU3TW5hNjBXVllCa2RYWG9obzVLVFp1V0xObkJ0a0hLd2w5RVBqQmVFdUY0bndJbmJSdkxzNnBYTnRrdG95YU1OOXI3UklEdDhndXFRQmdBNnZXRElnbEYxbnFlUlQybEZibVVGc0pxT19oc2lWczQ1bkl2QzVoZXNsNFE?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-launches-ussf-321-from-vandenberg-for-the-space-force",
+   "title": "SpaceX Launches USSF-321 From Vandenberg for the Space Force",
+   "source": "Nature World News",
+   "date": "2026-12-15T13:17:25Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGs3c1B4YlVFWENRRU1ISllEclMtT2dCdVVXNTl6ZnltcE9oYVA4bTJyNHBBdGh4MEdRb29qVGJlQ0tlTDFjVEFNd3dnUk8zS3FQZ29yOUZBcTVTcmVqMnFUc2V1Q0ZJTkFpdVhHSW0zX2hndXQzZklGSVJ1RnFVNXNIRWtnM1ZZYTgxZVdQdE5IdjYyaXk4akJXUjNtcXhrZU1pSk0zYUE5LVk?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-announces-starship-flight-16-launch-date-what-to-expe",
+   "title": "SpaceX announces Starship Flight 16 launch date: What to expect next?",
+   "source": "Starlust.org",
+   "date": "2026-12-15T12:25:11Z",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUnMwZ25rNFIwNTVmQ09xbThySWUtdkt5LXR0c2hIbnFXbFVEajVkOGF1LXVPdS1DRTVSTExSYVVqN2VabXlmOWtZa3VWb3JuR1FlZUgtMlF5WUpXM2lDXzlOSDQ1a2JIRXhDd2ZDWjUtUnFlbXpiNHMzbWRLRmxCYWpEOGlUS0oyVDM0Qk4zRzRubTRkMVUwbUtnUVRmU2w4?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-plans-30-launches-a-day-on-louisiana-s-coast-texans-w",
+   "title": "SpaceX plans 30 launches a day on Louisiana’s coast. Texans warn what’s coming.",
+   "source": "Louisiana Illuminator",
+   "date": "2026-12-15T10:04:28Z",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wb1BIV1JuZmtKMVpjUmJlMlZmRldLYUUyUktUVjh1SUs0czZSYkJXZHBnQlRZWUtGVTFQaElOanpWcWtnOTFJMUI0ZTg1YUdqcFJzc3dhYnpjTVdqWnFvUFRDWHNRd0U?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "coronado-high-school-launches-space-force-jrotc",
+   "title": "Coronado High School launches Space Force JROTC",
+   "source": "FOX21 News Colorado",
+   "date": "2026-12-15T04:46:03Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTG40YnRqS0pXV3VVNFloeVJSWHBFUnFNNVgtOTdBc21tZC1SUnJjSUpwUURzQzZfYmZxcVhzU18xZENZd3NzRjMzMDE0dzRFS05zbmpMZjBoNWZfNmwwanptWW5oZWRzejNOTFdlcGxGM2YzamtROUNzall3R0M3X05wUUZrMVFiblN2Z2pn0gGTAUFVX3lxTE54V2ZEU2VnblI3MmlIOW80cVV5aU8xQVpieUxsektXeUNkaUJpUlFIV1JZc2c1RTNUU01HbDhDM29fTDFzREJVclJlbzdTMWZHN3VqaG1BWWlQUlltTG9WbGFVQ0QwUUtEZTNLRU1kazZtYmdNNThxZDlfbUJmd2Rzb25YaXZUZFZoMk9vcVlWN0lvZw?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "rocket-lab-neutron-launch-date-none-until-q1-2027",
+   "title": "Rocket Lab Neutron Launch Date: None Until Q1 2027",
+   "source": "shattered.io",
+   "date": "2026-12-15T03:06:45Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VaMllfR2ZsemdKcWhPVWlyVnd2VEUzenhQQTFOdXNCLWVuQmlwNEdUdW1ENDliR2VnQ3FsWDNJWkIyV211a0EybHhqUnBabmppaE9qTFM5bFJFRWJTcDYwbEhnTG9vSDBJQ0piNGt4Z0hDOHNtc1ByYzFXdUdhb05xNDNkc0RVOHh6VDlFeEt5dms?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "commanders-in-the-field-catm",
+   "title": "Commanders in the Field: CATM",
+   "source": "Vandenberg Space Force Base (.mil)",
+   "date": "2026-12-15T01:24:55Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkdyaUNlVDZxLWZySW53WEFqQTRpeVNpdUtFX2xoWHlLT05fcDVCZF96a1VydmJXTld2aThxLTlqN1pqZGVhNVRYa0hZbGVoeFdLLTVpanBPMW12T2FjUkRteHlyLVMwZWhCVE5TaUhpUlRGaVo5ejFRdzl2OEpkb25GZkk3OGdDcER6NjNPVlU0dw?oc=5",
+   "approved": false,
+   "why": "no impact keyword"
+  },
+  {
+   "id": "vandenberg-military-families-receive-holiday-support-during-",
+   "title": "Vandenberg military families receive holiday support during 20th annual Bikes 4 Kids distribution",
+   "source": "DVIDS",
+   "date": "2026-12-15T00:36:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcklKYXN1ZnNxYmNpdGJTX1VOSUxhQm56LUs2djJ0TGpzS2hycWRZY01hc18tbHRtc05lMHM2VUQ5SEdmc1JET0Q5RVFzUlVDcV81WDZ0SHM3RVNremtZSXo2WU44R2lhSTNfUmJ0elpHSThFWUhMT0FjQi1yOE52RW9LcXdnWVN0MjlQcFNDLXJ4dEl6UDFpN0o2MzRrRWFEWGJrcVBaajlKSHRUbU5HZzJxNEo2X3dweXBSbVh6OHpXemZvdFpaZ19VcDhXSTQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-sets-december-20-launch-window-for-starship-flight-16",
+   "title": "SpaceX sets December 20 launch window for Starship Flight 16; Here's what could delay it until 2027",
+   "source": "Starlust.org",
+   "date": "2026-12-15T00:03:09Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3pzRmN4ODgzSTVMemY0SnFuTmxGUDZvbUYzRUhEVWtPc1BnTENlX09rc0N1QnRkd0dmUG9UMWdZUWJ0VHMwME5Sc3MtOVFLUXBqUVhUcDBzSTY1bWw4bzJGaWZHOEd5bGtITXZrTnFXcUJJVU1ZQUNDRzVhQl8tNnFMSXIycXdaT1RJSk03STdrY1ItLVpyZE15TUxienVQYzFHeVJISlN5NDZCNktKdFpKYlhVVkR4Wmg0?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-plan-to-buy-texas-state-park-faces-key-hearing-amid-w",
+   "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
+   "source": "The Guardian",
+   "date": "2026-12-14T22:37:00Z",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnpOZENPRkEtTThZamFFM005S1lVT0ZPcEd3dkp2VmZZZi15RkhMd25Oek1tcTVaMm10Z1o4aWNHaW12a2JSNThDZzRqaU56dW5aTkxYTzJwX1RqckcyRXltSGJMeFlObEpGYmpNZC12aHRQSGZqOTJ0WVllSDgzd0F0MGZLTjZVTmREN0lB?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "nasa-invites-media-to-boeing-s-starliner-launch",
+   "title": "NASA Invites Media to Boeing’s Starliner Launch",
+   "source": "NASA (.gov)",
+   "date": "2026-12-14T21:57:31Z",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZW14YkNydjdQVVRNcmg4TzNEbzZiWUVKYWRDc1NoUS0zdlFtLXV5bXRaSVJZZjcxU0ZCOGY2YWhZVk9DczI4endWMHZsemowNlFYNDBucngtbEZuNmZTdVgyQlpzY0d6bG03T2JVU2VOdXRYVDNDVHRpQmdhbmNram5WWTZEbmdq?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "rocket-lab-pulls-off-surprise-launch-of-earth-imaging-satell",
+   "title": "Rocket Lab pulls off surprise launch of Earth-imaging satellite on its 23rd Electron mission of 2026",
+   "source": "Starlust.org",
+   "date": "2026-12-14T21:53:28Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ0NJRzhDa0xzT2lvc1lCM2tneUxscHA2NUlWUVFrNlFzaG9IbW1WMEM1RUhzcWFQamFMWi1KTFp2QjV4cFgtWVN5VXJhT2xZN2c3RVFWRVVERVZwMjBmdHVnWVF3eVNCMlE1Y2lXN2RrQzQ4YXNKSEhZb25qcGhRQ01nSE5YZERrY1FuTVd0ajZZOHA3dkxvb2U1WFNyamlTbmM0RHlhd3FDXzZqRzNaN05hM0ZkQlBxMjlENkNqRQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-s-next-starship-flight-will-shut-main-engines-down-1-",
+   "title": "SpaceX’s next Starship flight will shut main engines down 1 second earlier",
+   "source": "Ars Technica",
+   "date": "2026-12-14T21:28:02Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYk54c3YzMjRmQUpyTzAwN2VXeFBoUm1JTG5FTy1kVmlfRmg4dFBUTVVyajVsMURHT1g4VDhLbVpYNUZYNmRvX3dxREh4UUxLdFdmVVo5MWNKZkVGTlZwdDNsNW1RWXlraXBKenhVcWN3dlJvRkVfNkhHcVBEX05UejYyTVNkMUZjQU1GQlQwWGJKc1hsVkYyV3NFWm93Yk5YNDV2NU5Rck01VnF6WjJfdA?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "space-force-considering-inland-sites-for-future-launch-range",
+   "title": "Space Force considering inland sites for future launch range",
+   "source": "SpaceNews",
+   "date": "2026-12-14T21:15:09Z",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQW9TN0ZSejdqdlJURkpWV3pZMG5TRjdvNWlPYWtuVnM2dXNoZFAxYU5WVm9ENnV5NzFaOU03c0VsQ1dCSVh6TUZvV3B1NlBKWHVqalNvc0dobDZ2X3ZleXRtSHpManZhRGRFampOdHdLV3drNmdUY3ZLSFNTeGJadmkyRXFYcGtCeXpZ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-fires-super-heavy-ahead-of-starship-flight-16-welcome",
+   "title": "SpaceX fires Super Heavy ahead of Starship Flight 16, welcomes different booster to Florida",
+   "source": "Space",
+   "date": "2026-12-14T20:36:19Z",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS2kyWno3clBGbUxVLXZOWEJueE5fUmxsSjYxcExieW1mR2FsS3NqLU9iaEE1UDE4SUd3amdQcjRtYlphQmxTVmtxSjM3MVJWR28tNC1ta3ZoNEI5ZUNNdjk3ay1yOEZVOUZsemJkTTZpc0hnMlFaRGFMWE1EZVFGeWxacVJwOGlqUHJGbllmclI5cWsyemdpR1ZpeWFPVk42MUFNZmloMkVFcnFsZFI1ZHRiVnlJdHg1YjVwUzduWmZQbkVDdm1MbnRvWC02UVlWUEdTX2p6T0F1X2d6aEE5d29Nc3Z1Rmw4Z1libnAxTU5XNGNQV0FycTIyMXJDTXlDRGtwNw?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "ula-team-begins-early-atlas-v-preps-for-nasa-s-boeing-starli",
+   "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1",
+   "source": "NASA (.gov)",
+   "date": "2026-12-14T20:26:18Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYXg0cXRDaGlmRDgxUXlXUEFuNHN4b1Yxbzk5TlNfZHJpb2NsVTlJRDVveDZDbnVyYmRZQVdyaDVlMnJ5RUxWZmtBM1NqeERyUjhPRWEzS2FCeVFSa2tReE1NbU9wMXM5ckpISkZnY0JWbm5HOXhnQ2dfN1JfRjd2RW1pcFAxdE4zZTJMbzFJTHlMTmYyOW9jNnI0SmEwckFfbzlnSGxTZ2l0WFVWQVQ4VjV1RVdjdXgzTVE?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-sets-target-date-for-planned-launch-at-boca-chica-bea",
+   "title": "SpaceX sets target date for planned launch at Boca Chica Beach",
+   "source": "MyRGV.com",
+   "date": "2026-12-14T19:27:00Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWFkQXBha09zM0xMenhQQ3RhQ18zUlNFZ3gycGdERWV0b3ZEUDZ3TU5WdWdWY0liUnNfMzR2SUJuZFE1aG1zdHpXbXYyZ3oxaGtoSkhyU0lHbmVtQUZmd2tZNzc2ejh2Z0JObmhSUFBFaXVETkZmUlVheDZBQXQxWS0zOWVqbzhlWFdYeTY2ajI0UUIxZEpXWjRyZHBOWWlRV1d0U3pR?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "surprise-rocket-lab-launches-mystery-satellite-for-confident",
+   "title": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
+   "source": "Space",
+   "date": "2026-12-14T17:06:23Z",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGFuNlZ5RS1pbDZpeDdVeEpyVi1jN2RrdWxvbnp0VHQ3SWphSkczQktNcUFBTXBkck5tS3lEVnRiWTR5QXR6X1R3U2NqcS1qQ0xac2JjWWI2WENlQ0lFQmJoU1dPT25fWlhoWHdNeWRSVC1LUFRHa3BTeF9rNFYwMGI1eDlxM205Mlc2eHhsQjVac3Nrai1Yai1wTHVjaGxVZ0ZpNTltQlZsQnpVM3RGQ05FbnNHWm1Pa2wwRkFjdU8wSDFIQzF5b1VMV0NNMnFDWl9WdDhrY2dsdw?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "rocket-lab-won-t-set-a-neutron-launch-date-until-testing-wra",
+   "title": "Rocket Lab Won't Set a Neutron Launch Date Until Testing Wraps Up in Early 2027. I'll Make the Prediction for It.",
+   "source": "The Motley Fool",
+   "date": "2026-12-14T16:30:01Z",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdGV1MWREdlhJUTYyT2t4RlJZZUw2SE5fWVdldTFMWVhINjBLNVJSSnI2WVVtQ0Z6aFBQdkpPbXNNOU5DTjA5UHV1WjBsWkd5ZVF5SnRIOWtmZDd5OFJ6dGZ4eTNsX2Z2ZWhzRi1pNW9YNFhhT3A0allIYTZ6LXRCWm1XMlFtbjJ4UndkaFZwYTlOT19Pa3VzSlR5QUR3MmtzRERkV1NwTjFGR3hUVEZ4UWFid2J1X0Y0YTVVWUhBQzlGcGdPbG1vSE1ReWlUMlRXeG4wYmRyZkJaQkRCTW9pYzNpRzNmdk0?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-plans-2-launches-from-vandenberg-this-week-see-schedu",
+   "title": "SpaceX plans 2 launches from Vandenberg this week. See schedule",
+   "source": "Ventura County Star",
+   "date": "2026-12-14T15:00:11Z",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWFRzZVhjRGczLTl4RFk4U3NXTVR2TVVXVG5uejhRaWhJYWZKSVdWWDJ2Y0VVQXk0eWl5eUNsUXZvVjl4M1BHdUk3SmlZc3dZT2JxN3pwa05OU2MwX0NwTDgzcUk4dGwtVGZycm0xX0lUcWVoS3NCdjhfa2dURXBCRlh4d1JZV0k0R3N2a201cmd1NWtNdDNuNk9wb3F2V2FaSmd3RlMxSnZtdDN4dV80M1V5Rjh6alAtV1RtZW9iUQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "rocket-lab-sets-annual-launch-record-with-100-mission-succes",
+   "title": "Rocket Lab Sets Annual Launch Record With 100% Mission Success",
+   "source": "Benzinga",
+   "date": "2026-12-14T14:58:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3BsNzBsS3g2UXktSmFiZ1pLd0RVWVNkNzBibWQyTGpMVzhEVGM5OTNZejhCbGpIY2VzX2l0X295UVBiVTZHOUd3dGNEdGhhMWJGc0FwVkNkTnotbjlna3hsblZOVXdJMTRkN3JHdEFTU3ZlN1FkMlNYMVFhVXE5dHJXdlFiMEtyMTJLR1BhZkFRZEF3UDJjamlETXJyQWRiY3ZuR2dGcWU5VFNiWGdRM0YzbHhFazVvNnFN?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "nasa-data-to-discovery-challenge",
+   "title": "NASA Data to Discovery Challenge",
+   "source": "NASA (.gov)",
+   "date": "2026-12-14T14:44:48Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ25KUm9tNXJXWUdiMFBxY3hEVm1PT2oxbzRLTFZsVkhkRkppU3QxeFJxYzRKNGZSZHRhTzFMRVpKalF1NC1qUFBlNzIyZ2oxOElkQU51Rmp4NTA3MUxUSDFFMVNuaEpfb09fbzNrQzhnWmN6M0VVdHhnR00tTW8xRmx2NEFObnJEX3pJdHN5eDNvaFVYNXhZUi1DRjhfdkZ5NUZfVkY4WmNmVTkwNnZIS0ZB?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "rocket-lab-selected-by-viasat-to-build-160-satellite-buses-f",
+   "title": "Rocket Lab Selected by Viasat to Build 160 Satellite Buses for Equatys’ Global Direct-to-Device and Advanced MSS Connectivity Constellation",
+   "source": "Rocket Lab",
+   "date": "2026-12-14T14:26:35Z",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92anlXckk0aXp2VnQ1SGp2N2ljWlE2czBxcmJELVhXbXRZZXhObnQwLWM1VEhwNGlQWGdkNlBMWGlPOXJ5bGVvUkVDVUlUb29Rb3I0cmVsNWpLVEpYLU4zOA?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "mission-success-rocket-lab-launches-102nd-electron-mission-a",
+   "title": "MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026",
+   "source": "Yahoo Finance",
+   "date": "2026-12-14T14:02:00Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMjQ0SU5POXBvWTJEQkZnX1ZHcFpsZ3VPTEI4TEZpY1B5em9zQUFGNVhxZlIyLXM5Tko5eEsxSTh4dHVRZjl5WEw2SXNMcDB0ajhQUERMdS1ZbGJDZTctU3JsZWRDZ0FZVDl5ZlI4T3lhNlZPS1Z5ak1sQ2cwQk5sOE5zdTBFNk9iSWNaTUtKc3NkRTJ3d25YckRUSWc?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-plans-2-vandenberg-rocket-launches-this-week-visible-",
+   "title": "SpaceX plans 2 Vandenberg rocket launches this week visible in Arizona",
+   "source": "azcentral.com and The Arizona Republic",
+   "date": "2026-12-14T14:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV1lTSEZia1lFXzZ5b0RsYnVPRjhIdV9CTG9kVVNyaS1pZXdtR1dNQVNEZ2ZrQTQ1bVBybUdoV3pXeTZLbmlET2c4SHZQYUdxdUNoYmt0V3o4dWVJOWRBRUxmR3RYeHZUU0kyWVlWaVBodW1fUVBxemZWVno0QnZGRC1Vd0FFaExUbnJaSnJDc0E2c0pfRjBjZ3M4WGZLeVJJeERpLTE2c0NLWHo4YWNuaENYUEtneVB3enlLbmpSQUM?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-plans-2-launches-from-vandenberg-this-week-in-record-",
+   "title": "SpaceX plans 2 launches from Vandenberg this week in record year",
+   "source": "Ventura County Star",
+   "date": "2026-12-14T14:01:00Z",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXBiNFdTQ2Z1ZjE5MlNpS0QzRVdEX3RFMWl3VUlwcXdxU0xxb1RmUG16ZlJWZjlBY0thcUJQdUN2d3pGSnY4WlFkUXBZX2FETUpGbVpaVGhfR19Pbm5HM2ZnZ3NtNm1Hc1RRbl9jWnFtTDNieE9ya0tva2lpbU5JRzM0T1Fjb21oVmNSZ3pJaEMzNTBHaUpqenFwTk5WVFpFUFdPajhtTzJja0R0cTg2enJOYU9aTTJWSndXMWNqeFBBVGRpeUJqQmZJREI?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "italy-and-nasa-formalise-agreement-to-build-and-launch-lunar",
+   "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
+   "source": "European Spaceflight",
+   "date": "2026-12-14T11:57:58Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3RIekZQb1UtOWdyNmNUd09OSkhrdnphUVFaVU52WnhUbmVhRUEyLUtCbFZjTDZsUzl6ZWZfalBHTXpERGY0ZkE3WTh0OUMzcUNwNlhPbUczX3lyZ2VIWnh3RjdKSWhhamdaSmlQNGlmcmU2TTRPSGZoTGF5OTVOUm11Zl9ScGltQ0o3bGxHa044Q1R4LVF3VFRsWV93V0hLVXlv?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "ula-begins-stacking-atlas-v-rocket-for-nasa-s-boeing-starlin",
+   "title": "ULA begins stacking Atlas V rocket for NASA’s Boeing Starliner-1 mission",
+   "source": "Starlust.org",
+   "date": "2026-12-14T10:02:34Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeW9Qd1RqdUNXb09zWlJ4U0JtV0hlN29QaXpBbHJvV2VuUVdPVlVmTjZIbXI1QmJhalpJWnRGZ05hczM4VTBrU0RFajhqelV4X0NLUTZtcEM2d0Nhcm5NaldjRUp0MjhBOTZHRHNsZnNDSTJfNF8wLWk4MUtLTFRhR3FFUjVPMnY5cEZNZUtSd3VNZkhxTHpBWA?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-launches-classified-ussf-321-mission-for-us-space-for",
+   "title": "SpaceX launches classified USSF-321 mission for US Space Force",
+   "source": "UkrMedia News",
+   "date": "2026-12-14T09:23:06Z",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZzRFOU5nV1RvZnh5WUNHb3hrazc0YWljY0o2MnBvWDhBc3Z5SEZ6Q253V1ZUeHR2Zmh4MDBZQUdkLWxXX0VBb3FjTXVtd2RGTE5CV3oxMHFsMzNiOUZ0Vmx2bGVHbGFSekRZSlJ2cHNkcXFFTkJyYUNFLU5yQmJvbzZnVVpQblhMa0E?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-prepares-to-launch-military-satellites-to-track-airbo",
+   "title": "SpaceX Prepares To Launch Military Satellites To Track Airborne Threats For US Space Force",
+   "source": "Arise News",
+   "date": "2026-12-14T08:29:08Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXJaV2p4eUZzMzBabHdpb1NROFEzYkxncGNYMnVoVG5PSzBfb3ItWHZZdzkzX3p4aGlSNzJWLUVuTlpPZVZ4YnRuZVJwRU56NnJ4RWMzUUt2MmVEbVVxTHhISTF4SGloLXg4WkMxbkUxUklHOTlZRGU3WmxEOEViVy10NXhFNlZnYzdDZUIwRFg0VkRWOVY3eXJ6aHd3Nnk3YWowSWtadmtwcEdob2w4ZzJn?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-starship-flight-16-delayed-faa-s-notice-to-airmen-hin",
+   "title": "SpaceX Starship Flight 16 delayed? FAA’s notice to airmen hints at new possible launch date",
+   "source": "Starlust.org",
+   "date": "2026-12-14T07:21:56Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkNCMVZkaU5SZlY2ZmhDRk91UnlHQlpZV1NBc0dWMllYXzRvZXd1VEJFemMyMWtkQ2FUTFhYZXRkTEpWd1hwd0lGOE11ZmZtQnJyTlZ4YXpZUFpRbk5hbHhjWnNBZFFLQ05hSjFoWFhhNXV5VkJjMmJHenVneGdoMVFZMzlNaDd3WXV0N09LcWltOTZKMWFkdFllSGdVVFB0SnNPRjdodThwN0FocUU0Mw?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-launches-satellites-for-the-space-force-to-aid-tracki",
+   "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
+   "source": "Spaceflight Now",
+   "date": "2026-12-14T06:18:28Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-launches-classified-space-force-mission-from-californ",
+   "title": "SpaceX launches classified Space Force mission from California (video, photos)",
+   "source": "Space",
+   "date": "2026-12-14T04:25:23Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREU3M1VzcXBkY28tR0VLM0xsUF84YlB2eGNVNGt6TE1obFA3MEl5QTczcnlyZmJtZnh5Y0lGRmlTWVg0M2tPd3VCUEhJZXhxeU1ZbUhJY0FSdGNGWDc3S0x6YjQ3RVM3bldZOVY2UHpMR3c3cVhwbVd4N3BlcXVZbE9WazVySkc4QVI0NUlucm5CTWRGcnJTbXA4b003S3BoSkpqQkhaRk1YdXkySjdZejZMRXA?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "liftoff-spacex-launches-classified-ussf-321-space-force-miss",
+   "title": "LIFTOFF! SpaceX launches classified USSF-321 Space Force mission from California, sticks landing",
+   "source": "Starlust.org",
+   "date": "2026-12-14T03:57:23Z",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zODR4SE03YTljRlZlRlBVRGFEeE96clA2T0x0aTJwaEpLY0x1bDVJVEQ4WmdzLWdlRzNfVE5saE93Y1JTcUhYZ05UT2RYRkV5QkdUZw?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "vandenberg-supports-84th-launch-of-2026",
+   "title": "Vandenberg Supports 84th Launch of 2026",
+   "source": "Vandenberg Space Force Base (.mil)",
+   "date": "2026-12-14T03:17:09Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTQxbzNHNnBuQ1RrYVpkN3JjRmRnVVlRRUM5Q0xpLVJMaEg3QmNxekppWkFFX3hEN0c1OWVwNzhHajhTMV83enk4NUJwVXhrTjJHaXB5UHFGSm1Xek1yVklyYUdCXzBwX1JwdGp6Yy1hQ0VkZ18tZXdTTHlsY3FvOHFXYlFXOXRZbjhrUVVta0FSWkhyUmxTM2NaWklhdVBkT1Zvb0lucWcyS0pjeS1nUFRHNi1OUQ?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-s-starship-super-heavy-booster-arrives-in-florida-for",
+   "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
+   "source": "Spaceflight Now",
+   "date": "2026-12-14T03:15:41Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGQ4dkg5U1NxT2RBblZUajdYX21kMDVNTmg3QmloanBOT0hDNGhpSjV0VFBFMlZmUDlkRHRwSXVmS1RzYnZ2bnZQX1pEM0phYld5ZDJpM0kwUllyTGE4UUR3aE41bXBEUk1RaERXTXZib3VpM014MUdPTjRiNzJDUHMxTnEyNTFHY1dxVlNFLVlkQlFlSkZpOERWQk9KRzVPVWtEUWJETkg2ak4tQlZhYVJnTmJ3ZEwt?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-falcon-9-ussf-321-clears-t-20-countdown-milestone-at-",
+   "title": "SpaceX Falcon 9 USSF-321 Clears T-20 Countdown Milestone at Vandenberg",
+   "source": "BASENOR",
+   "date": "2026-12-14T02:11:58Z",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQThjbFRkOC1GSU5xRHhjNi05NUdNR1VQZlZ4bTNvbUl2aElLTG9zaE9Xbjd1YkVncmdDYXZKbllWSkNRSldaNlIwYi1qdExFS3VZeWIyVk5nZldQMFhadkZUWnp0ZHp4UGY2Q2NHRWpaM1pEcDg2SXpDaGU5S1VyMjA0NWw5WEROQ1ZJRC1ROUJPekZ6M2tUakJRVUlBOE9YNEVnWGg0Wkc?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "watch-live-spacex-launches-falcon-9-rocket-for-us-space-forc",
+   "title": "WATCH LIVE: SpaceX launches Falcon 9 rocket for US Space Force mission",
+   "source": "Fox News",
+   "date": "2026-12-13T23:48:49Z",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaZTZpdXAzYjAybVBkV05WM3lXV1QtVlFEZGV5czI2TlV3VS1rd1p5TGhZN1pDMFhMaVdUQ3g3UllRR1lQd2NneWpHRjZMcWg5VEVpN1pB?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "super-heavy-booster-brings-spacex-closer-to-launching-starsh",
+   "title": "Super Heavy Booster brings SpaceX closer to launching Starship at Kennedy Space Center",
+   "source": "Spectrum News 13",
+   "date": "2026-12-13T20:46:00Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVEN6d1VaSnRYaTNUNXdsUGt3b0VQV0lfNFZqdTlONENDRVZQN2pabGlZZ3JReUFFMGVFbVJQZmlzQ2RTNHI4X2ppZlA5REZPVHdmbG5oNXVPQ09YV0NnYTBDdG9fbVFjMU9jWU9hckVxVHFINGR6UXFZdFIzT0w0elJYR0dfVGF5Zm5rZkMyeFpyZWpiTUYwX3dpS1RvTVZaSUZSSVBzVmEwZ2QxUEhwQi1ZMjBlU1RVeE1xWnZPZ2RhaDFYOTZR?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "kazakhstan-joins-artemis-accords-as-nasa-reaches-record-sign",
+   "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+   "source": "NASA (.gov)",
+   "date": "2026-12-13T17:27:56Z",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWg5dWZicmN6Xy1LMVZiLXNjN20xdnRoUkQ4T0l4STg3Y2s2azJwZk1lS2NSdnlYd3EtZHdVYXFlUDl3NVpzazdPdWp4TGsyQ3o3elhxNU1WUXBlcFlEMXZSbjgtYU9ELWJrbnJ2am1Sc1ZrTkdWSkVPZEY1WlM4bnNVTFJ1dkFLRVNGZjdhWUJKYzY0RDVoTXdWbTRWWl82ZkJwdW5n?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "falcon-9-at-vandenberg-today-4-11-pm-pt-4-hour-window",
+   "title": "Falcon 9 at Vandenberg Today: 4:11 PM PT, 4-Hour Window",
+   "source": "shattered.io",
+   "date": "2026-12-13T15:56:13Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQktva0dxQ2ltMGFKV2ZqeDl4SldYT2FtZEU3N3ZteEVvSF9iWGNFOUNCTkRGMjJycjVBYWtWelNBbUFpc1hZZ2ZQS1BhcnBKdHhiNnN4UU5tUEVZcllNNGExSGZqLWVpVFVzRVhhUHpEUGVMY0t3NE9BM0VKUi11a0VJYkJxUmVSaDNVd1NEN0JWdmlnSFpR?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "spacex-falcon-9-to-launch-today-at-vandenberg-time-date-how-",
+   "title": "SpaceX Falcon 9 to launch today at Vandenberg. Time, date, how to watch",
+   "source": "Ventura County Star",
+   "date": "2026-12-13T14:00:00Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHZOVHhPcE9VN3pwUG9OaUV0c3piSGotVUZYcXcxZmJ1LXgyVEktcUNza2FWMUt1ejMzLXRNVlpSRmtqdE1nWk1KYVJNcWFITnVSYWpiZGZjMkxFZ2tPS2xER19Ca0MtSk9XWnN3bnkzZWdnbGw4blZNbWVhd0Y5NUFlOEtHZEs5WTlpeEJDdUJCaGFVODUta2hjcXd0b003Z3JXLXV2ZmVHdzlGNFZXYWt1RjAwdFdia0FNVA?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "watch-live-first-starship-booster-bound-for-a-florida-launch",
+   "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+   "source": "Spaceflight Now",
+   "date": "2026-12-13T12:59:40Z",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTFKczExa2ExZDFBS01Ia0FkeUFsSXI0YWJhV2tpdkFtdTRvWUUwQWRZOEtqT3dXdVJZZkV5dlZVc2oxNGVtVUVFcWE2T1dJOUxHVFRhMmczVE4yMVdvOTN5LTRSdThXc3RLVXlHY2twbE0tMG54X3loWHpGXzVjRDRIakI5MHotNjNXbk83bWlXTEVoS3czSWVldFhDVUFNSER4WXhjRk9meURaUmxDM2pkejlpa1pCcnBBYw?oc=5",
+   "approved": true,
+   "why": null
+  },
+  {
+   "id": "cape-canaveral-space-force-museum-pitches-future-as-major-at",
+   "title": "Cape Canaveral Space Force Museum pitches future as major attraction",
+   "source": "Orlando Sentinel",
+   "date": "2026-12-13T12:00:22Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcktJMUk5VFd1ejItLUJuU0VTOWx6S1ZBSGx1NEJFYS1JTVFQekttbk5CRXdoNkM2SDYtbFotMWJvSmtWQkR1VmxjdVJoSmo1ckU4RmhiTlFQbG1EbVF3bXR2cmI2bDlIb3JqMU14V0draTRidGFfcE5oeHgtMzBRb3ROOTdQMDU2TTN1VzNCZS15Sy1YQ2h1QlVWSmNFZ1AzVW1VdVVYdlhtUjZEUTRLSWhR?oc=5",
    "approved": true,
    "why": null
   }
  ],
- "major": [
-  {
-   "topic": "FAA nationwide ground stop",
-   "headline": "What to know about flights after the US nationwide ground stop",
-   "source": "AP News",
-   "date": "2026-11-15T16:54:00Z",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbllWRHp3cmxNbThYelRDekVJQjFlUGxCcjU3ckVtZ21RaUdwVnNxclNFdXZsOWFzRE5MSWlKUUoydGt6c3ItZ19xdVdVV2FMdGR1RFVHbldTZFEwNWtjMExHNTVEV0syck1ueGpPWlJOTVE3Q3EwYk1iaDhhdG1sZDlMWVRGbklqaDJnVFk2MmxaQQ?oc=5",
-   "outlets": 46,
-   "stories": 61,
-   "others": [
-    {
-     "title": "US sports scramble back to normal after FAA ground stop upends team travel",
-     "source": "AP News"
-    },
-    {
-     "title": "US air travel should normalize Sunday after ground stop triggers mass cancellations, FAA says",
-     "source": "AP News"
-    },
-    {
-     "title": "Travel headaches linger into Sunday at PHL after FAA ground stop",
-     "source": "CBS News"
-    }
-   ]
-  }
- ]
+ "major": []
 }
