@@ -1,0 +1,7 @@
+name = "r5-viewer-scores"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "SCORES"
+id = "0b820a8658834a23a3be4668cfaa5d9e"

@@ -88,3 +88,27 @@ groups are parsed from TLE text into ordinary objects (`extra: true`) and pushed
 the point buffers grown on demand; they get no footprints or paths and the Starlink group moves on the Keplerian model so
 ten thousand satellites can update together. Sensor looks render the scene into a texture and restyle it with one
 full-screen shader; the HUD and detection boxes are overlay drawings, and the lobby mixes all of these in as slides.
+
+## Sections: menu, Collection Planner, Orbit Designer, quiz, Learn
+
+A second block of `template.html` ("sections") adds a start menu and four sections on top of the explorer. The menu
+draws its tile previews on small canvases every frame instead of shipping screenshots. The Collection Planner computes
+access windows by stepping each imaging satellite through the next 24 hours with `posAt` (SGP4) every 30 seconds and
+testing the elevation of the satellite from each target; a window opens above 30° for the optical satellites and 25°
+for the radars, keeps the moment of best elevation, and is marked unusable at night or under cloud for optical, or
+outside a target's time window. `gameEval` scores a set of looks in time order: a satellite needs a slew gap between
+looks (the later look of a conflicting pair is lost), each target pays full value up to the looks it wants with a
+penalty for looks less than three hours apart, and extras pay little. The automated planner is greedy on marginal value
+followed by iterated repair (drop a random share of the plan, rebuild with a little noise, keep when no worse), run in
+24-millisecond slices so the page stays responsive; the same routine prepares the lobby's planning slide while the show
+is doing something else. Playback filters the catalog down to the tasked satellites (`GAME.only`), runs the clock at
+about a thousand times real time with positions updated every frame, and draws targets, lines of sight, rings and a
+tally on the overlay. The Orbit Designer never touches the catalog: it keeps its own Keplerian element set, draws the
+orbit, two ground tracks, the footprint and a marker on the overlay, and derives the readout (sun-synchronous
+inclination from the J2 node rate, eclipse share from the beta angle, HQ passes by sampling). The quiz and Learn are
+plain DOM over the data already in the page: Learn reuses `diagramSVG`, the infographic builders and the program,
+site and fact content, with buttons that apply the same layer and filter changes the lobby's explainer slides make.
+
+Scores go to `tools/scores-worker`, a Cloudflare Worker with one Workers KV list per board (`plan:<scenario>:<level>`
+and `quiz`), best 25 kept; the page also keeps a copy in localStorage and falls back to it when the relay is out of
+reach.

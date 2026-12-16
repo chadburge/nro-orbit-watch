@@ -28,6 +28,17 @@ Chad Burge, 2026. All rights reserved; see [LICENSE](LICENSE).
   night vision, CRT console or noir looks; a tactical HUD adds brackets, a longitude tape, telemetry and a reticle, and
   detection boxes tag everything in view. Share copies a link that reopens the exact view; a crosshair button locks the
   coverage view on your own location. These ideas come from the open-source God's Eye View project.
+- **A start menu and four more sections.** The Menu button (or M) opens window tiles for everything the page does.
+  The **Collection Planner** is a game built on the company's own line of work: the five KH-11 optical and five Topaz
+  radar satellites fly their real orbits over the next 24 hours, every block on a timeline is a real access window over
+  a target, and the player tasks looks under daylight, cloud, slew-time and priority rules. An automated planner builds
+  a greedy schedule and repairs it over and over; the score is the player's value as a share of the planner's. Auto-plan,
+  a hybrid "fill around mine" mode, three scenarios, three levels, playback on the globe with every look drawn, and a
+  shared high-score board. The **Orbit Designer** shapes an orbit with sliders and reports period, speeds, node drift,
+  the sun-synchronous inclination, eclipse share, swath, passes over HQ, mission notes and the closest real satellite.
+  The **Quiz** asks ten questions a round from a bank of forty, four answered live from the data. **Learn** lays out the
+  show's explainers, infographics, program files, launch sites and facts, each with a button that sets the globe up to
+  match. The lobby show gained a quiz slide and a collection-planning slide.
 - **Self-maintaining.** The server refreshes the data every night and the page reloads itself when a new build appears.
 
 ## Public copy
@@ -86,7 +97,8 @@ build/*.py             pipeline (see docs/ARCHITECTURE.md)
 data/                  inputs and the merged data.json; curated hist.json; snapshots (launches, weather, news, social)
 site/                  what gets served: index.html, Earth imagery, img/ (credited Commons images), vendor/ libraries
 dist/                  the hosted build (CDN libraries instead of vendored ones)
-tools/                 capture_lobby.py (4K60 recording), play_on_tv.py (DLNA push), build_exe.py, usage-worker/ and feeds-worker/ (Cloudflare relays)
+tools/                 capture_lobby.py (4K60 recording), play_on_tv.py (DLNA push), build_exe.py, usage-worker/, feeds-worker/ and
+                       scores-worker/ (Cloudflare relays: usage log, aircraft feed, shared score board)
 .github/workflows/     site.yml: nightly refresh and GitHub Pages deployment
 docs/                  architecture, data sources, getting started
 ```
